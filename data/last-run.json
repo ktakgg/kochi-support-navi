@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-01T09:44:22.658098+00:00",
-  "visited": 129,
-  "candidates": 51,
+  "started_at": "2026-12-02T16:35:59.281053+00:00",
+  "visited": 128,
+  "candidates": 50,
   "errors": [
     {
       "source_id": "chusho",
@@ -50,13 +50,16 @@
     },
     {
       "source_id": "kochi_pref",
-      "url": "https://www.pref.kochi.lg.jp/doc/2025050100225/",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026111100079/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source_id": "kochi_pref",
+      "url": "https://www.pref.kochi.lg.jp/doc/2019061100114/",
       "error": "HTTP Error 404: Not Found"
     }
   ],
-  "changed": [
-    "de832e0b8623736b"
-  ],
+  "changed": [],
   "new": [],
   "scope": "高知市・高知県・中小企業庁・高知県産業振興センター・高知商工会議所の登録した巡回元。全件収集は確認中。",
   "sources": {
@@ -66,7 +69,7 @@
       "attempted": 60,
       "visited": 57,
       "candidates": 19,
-      "started_at": "2026-12-01T09:44:22.664122+00:00",
+      "started_at": "2026-12-02T16:35:59.287078+00:00",
       "lane_counts": {
         "new_candidate": 1,
         "discovery": 39,
@@ -79,9 +82,9 @@
       "name": "高知県",
       "level": "県",
       "attempted": 60,
-      "visited": 55,
-      "candidates": 19,
-      "started_at": "2026-12-01T09:44:23.431889+00:00",
+      "visited": 54,
+      "candidates": 18,
+      "started_at": "2026-12-02T16:36:00.011878+00:00",
       "lane_counts": {
         "new_candidate": 3,
         "discovery": 37,
@@ -96,7 +99,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-01T09:44:24.058810+00:00",
+      "started_at": "2026-12-02T16:36:00.643436+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -111,7 +114,7 @@
       "attempted": 17,
       "visited": 17,
       "candidates": 13,
-      "started_at": "2026-12-01T09:44:24.651200+00:00",
+      "started_at": "2026-12-02T16:36:01.214057+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 4,
@@ -126,7 +129,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-01T09:44:25.381820+00:00",
+      "started_at": "2026-12-02T16:36:01.806202+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -136,8 +139,8 @@
       "error": "<urlopen error timed out>"
     }
   },
-  "finished_at": "2026-12-01T09:46:33.199135+00:00",
+  "finished_at": "2026-12-02T16:37:52.740360+00:00",
   "attempted": 137,
   "total_records": 440,
-  "remaining_queue": 316
+  "remaining_queue": 353
 }

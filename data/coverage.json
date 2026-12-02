@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T09:46:33.240086+00:00",
-  "unresolved_count": 32,
+  "generated_at": "2026-12-02T16:37:52.783310+00:00",
+  "unresolved_count": 31,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2026-12-01T09:44:51.466952+00:00",
+      "fetched_at": "2026-12-02T16:36:24.294390+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -19,18 +19,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://www.pref.kochi.lg.jp/doc/2026072100125/",
-      "title": "補助金の詳細（要綱等）はこちら！",
-      "discovered_from": "https://www.pref.kochi.lg.jp/category/mokuteki/shinsei_todokede_hojokin/",
-      "fetched_at": "2026-11-28T03:06:14.326148+00:00",
-      "state": "fetched_not_listed",
-      "error": null
-    },
-    {
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2026-12-01T09:45:01.052640+00:00",
+      "fetched_at": "2026-12-02T16:36:31.077390+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -54,7 +46,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2015031700247/",
       "title": "［過去の補助金の活用例の紹介］",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2024011100113/",
-      "fetched_at": "2026-11-29T01:51:43.462290+00:00",
+      "fetched_at": "2026-12-02T16:36:45.884648+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -230,7 +222,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2026012800191/",
       "title": "令和８年度高知県中小企業設備資金利子補給制度について",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026033100430/",
-      "fetched_at": "2026-11-29T01:51:49.741772+00:00",
+      "fetched_at": "2026-12-02T16:37:19.409916+00:00",
       "state": "fetched_not_listed",
       "error": null
     },

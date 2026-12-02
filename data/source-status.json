@@ -3,9 +3,9 @@
     "name": "高知県",
     "level": "県",
     "attempted": 60,
-    "visited": 55,
-    "candidates": 19,
-    "started_at": "2026-12-01T09:44:23.431889+00:00",
+    "visited": 54,
+    "candidates": 18,
+    "started_at": "2026-12-02T16:36:00.011878+00:00",
     "lane_counts": {
       "new_candidate": 3,
       "discovery": 37,
@@ -13,7 +13,7 @@
     },
     "state": "ready",
     "robots": "取得済み",
-    "checked_at": "2026-12-01T09:46:33.199135+00:00"
+    "checked_at": "2026-12-02T16:37:52.740360+00:00"
   },
   "chusho": {
     "name": "中小企業庁",
@@ -21,7 +21,7 @@
     "attempted": 0,
     "visited": 0,
     "candidates": 0,
-    "started_at": "2026-12-01T09:44:24.058810+00:00",
+    "started_at": "2026-12-02T16:36:00.643436+00:00",
     "lane_counts": {
       "new_candidate": 0,
       "discovery": 0,
@@ -29,7 +29,7 @@
     },
     "state": "unavailable",
     "error": "robots.txt HTTP 403",
-    "checked_at": "2026-12-01T09:46:33.199135+00:00"
+    "checked_at": "2026-12-02T16:37:52.740360+00:00"
   },
   "kochi_center": {
     "name": "高知県産業振興センター",
@@ -37,7 +37,7 @@
     "attempted": 17,
     "visited": 17,
     "candidates": 13,
-    "started_at": "2026-12-01T09:44:24.651200+00:00",
+    "started_at": "2026-12-02T16:36:01.214057+00:00",
     "lane_counts": {
       "new_candidate": 0,
       "discovery": 4,
@@ -45,7 +45,7 @@
     },
     "state": "ready",
     "robots": "404（制限ファイルなし）",
-    "checked_at": "2026-12-01T09:46:33.199135+00:00"
+    "checked_at": "2026-12-02T16:37:52.740360+00:00"
   },
   "kochi_cci": {
     "name": "高知商工会議所",
@@ -53,7 +53,7 @@
     "attempted": 0,
     "visited": 0,
     "candidates": 0,
-    "started_at": "2026-12-01T09:44:25.381820+00:00",
+    "started_at": "2026-12-02T16:36:01.806202+00:00",
     "lane_counts": {
       "new_candidate": 0,
       "discovery": 0,
@@ -61,7 +61,7 @@
     },
     "state": "unavailable",
     "error": "<urlopen error timed out>",
-    "checked_at": "2026-12-01T09:46:33.199135+00:00"
+    "checked_at": "2026-12-02T16:37:52.740360+00:00"
   },
   "jgrants": {
     "state": "ready",
@@ -69,7 +69,7 @@
     "visited": 34,
     "items": 30,
     "errors": [],
-    "checked_at": "2026-12-01T09:42:29.277673+00:00",
+    "checked_at": "2026-12-02T16:34:33.914986+00:00",
     "listed_relevant": 1933,
     "pending_details": 0,
     "published_items": 193
@@ -78,9 +78,9 @@
     "state": "ready",
     "transport": "rss",
     "visited": 1,
-    "items": 1,
-    "checked_at": "2026-12-01T09:44:21.406225+00:00",
-    "feed_items": 4,
+    "items": 0,
+    "checked_at": "2026-12-02T16:35:57.479538+00:00",
+    "feed_items": 10,
     "note": "RSSは新着のみ。対象地域が全国・四国地方・高知県の補助金等を抽出。"
   },
   "kochi_city": {
@@ -89,7 +89,7 @@
     "attempted": 60,
     "visited": 57,
     "candidates": 19,
-    "started_at": "2026-12-01T09:44:22.664122+00:00",
+    "started_at": "2026-12-02T16:35:59.287078+00:00",
     "lane_counts": {
       "new_candidate": 1,
       "discovery": 39,
@@ -97,6 +97,6 @@
     },
     "state": "ready",
     "robots": "404（制限ファイルなし）",
-    "checked_at": "2026-12-01T09:46:33.199135+00:00"
+    "checked_at": "2026-12-02T16:37:52.740360+00:00"
   }
 }
