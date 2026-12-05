@@ -44,7 +44,7 @@
   },
   "https://www.pref.kochi.lg.jp/doc/sanshin/file_contents/file_20265122132825_1.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:32:58.998563+00:00",
+    "failed_at": "2026-12-05T02:49:00.583145+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
@@ -135,7 +135,7 @@
     "pages": 2,
     "text_length": 2407,
     "state": "extracted",
-    "fetched_at": "2026-11-16T00:43:15.122686+00:00",
+    "fetched_at": "2026-12-05T02:49:15.205443+00:00",
     "source_id": "kochi_center",
     "source_level": "支援機関",
     "source_name": "高知県産業振興センター"
@@ -174,7 +174,7 @@
     "pages": 2,
     "text_length": 1707,
     "state": "extracted",
-    "fetched_at": "2026-11-16T00:43:20.103406+00:00",
+    "fetched_at": "2026-12-05T02:49:18.655768+00:00",
     "source_id": "kochi_center",
     "source_level": "支援機関",
     "source_name": "高知県産業振興センター"
@@ -206,14 +206,14 @@
     "source_name": "高知県"
   },
   "https://joho-kochi.or.jp/pdf/2026/1209_tokyo.pdf": {
-    "content_changed_at": "",
+    "content_changed_at": "2026-12-05T02:49:22.161593+00:00",
     "title": "高知家ミニ展示商談会「防災関連製品」を開催します【12/9(水)東京】",
-    "hash": "3b59cd0e5f46e77c12c75831c609098d8264ab0e9e6fbbad3c048781730fcce1",
-    "changed": false,
+    "hash": "5e278a04f99b07db2b28217c51da90e7c28e33400eb8ec830bff4e1517f42456",
+    "changed": true,
     "pages": 2,
-    "text_length": 1787,
+    "text_length": 1799,
     "state": "extracted",
-    "fetched_at": "2026-11-16T00:43:23.358460+00:00",
+    "fetched_at": "2026-12-05T02:49:22.161593+00:00",
     "source_id": "kochi_center",
     "source_level": "支援機関",
     "source_name": "高知県産業振興センター"
@@ -252,7 +252,7 @@
     "pages": 1,
     "text_length": 1205,
     "state": "extracted",
-    "fetched_at": "2026-11-16T00:43:25.627445+00:00",
+    "fetched_at": "2026-12-05T02:49:25.108181+00:00",
     "source_id": "kochi_center",
     "source_level": "支援機関",
     "source_name": "高知県産業振興センター"
@@ -298,7 +298,7 @@
   },
   "https://joho-kochi.or.jp/gaisyo/catalog/R8/english_2026.pdf": {
     "error": "document size limit exceeded",
-    "failed_at": "2026-12-04T10:33:01.138031+00:00",
+    "failed_at": "2026-12-05T02:49:03.560402+00:00",
     "source_id": "kochi_center",
     "source_level": "支援機関",
     "source_name": "高知県産業振興センター"
@@ -1423,7 +1423,7 @@
   },
   "https://joho-kochi.or.jp/mono/pdf/english2025.pdf": {
     "error": "document size limit exceeded",
-    "failed_at": "2026-12-04T10:33:08.444770+00:00",
+    "failed_at": "2026-12-05T02:49:12.569110+00:00",
     "source_id": "kochi_center",
     "source_level": "支援機関",
     "source_name": "高知県産業振興センター"
@@ -5345,7 +5345,7 @@
   },
   "https://www.pref.kochi.lg.jp/doc/2026083100084/file_contents/file_2026917shinkyuutaishou.pdf": {
     "error": "document size limit exceeded",
-    "failed_at": "2026-12-04T10:33:06.642793+00:00",
+    "failed_at": "2026-12-05T02:49:10.137464+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
@@ -6678,14 +6678,14 @@
   },
   "https://www.city.kochi.kochi.jp/uploaded/attachment/62346.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:32:57.097845+00:00",
+    "failed_at": "2026-12-05T02:48:58.808909+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
   },
   "https://www.city.kochi.kochi.jp/uploaded/attachment/62347.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:33:01.580325+00:00",
+    "failed_at": "2026-12-05T02:49:03.782062+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
@@ -6705,14 +6705,14 @@
   },
   "https://www.city.kochi.kochi.jp/uploaded/attachment/64652.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:33:09.229788+00:00",
+    "failed_at": "2026-12-05T02:49:13.116081+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
   },
   "https://www.city.kochi.kochi.jp/uploaded/attachment/64653.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:33:12.892814+00:00",
+    "failed_at": "2026-12-05T02:49:15.762595+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
@@ -6732,7 +6732,7 @@
   },
   "https://www.city.kochi.kochi.jp/uploaded/attachment/67244.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:33:15.001904+00:00",
+    "failed_at": "2026-12-05T02:49:19.111196+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
@@ -6752,7 +6752,7 @@
   },
   "https://www.city.kochi.kochi.jp/uploaded/attachment/67246.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:33:16.782622+00:00",
+    "failed_at": "2026-12-05T02:49:22.371906+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
@@ -6772,7 +6772,7 @@
   },
   "https://www.city.kochi.kochi.jp/uploaded/attachment/67249.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-04T10:33:18.281529+00:00",
+    "failed_at": "2026-12-05T02:49:25.321267+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
@@ -6929,6 +6929,71 @@
     "text_length": 846,
     "state": "extracted",
     "fetched_at": "2026-12-04T10:33:19.188373+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026030900040/file_contents/file_2026912143548_1.pdf": {
+    "content_changed_at": "",
+    "title": "創業者等応援融資",
+    "hash": "5595e437feb2388567801ff9bd8dbccbb1ba18de2277555accddc1c2b163ee34",
+    "changed": false,
+    "pages": 1,
+    "text_length": 810,
+    "state": "extracted",
+    "fetched_at": "2026-12-05T02:49:14.017334+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026030900040/file_contents/file_2026912143624_1.pdf": {
+    "content_changed_at": "",
+    "title": "小規模企業融資〈伴走支援枠〉",
+    "hash": "69e99cfb243b03da2aaba192a8332c9bfb11197b4d32d1fd1fa7dd015007d45e",
+    "changed": false,
+    "pages": 1,
+    "text_length": 814,
+    "state": "extracted",
+    "fetched_at": "2026-12-05T02:49:17.142715+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026030900040/file_contents/file_202691214375_1.pdf": {
+    "content_changed_at": "",
+    "title": "南海トラフ地震・節電対策融資",
+    "hash": "18a73f248c755e777a4088e3cf830ef5c47ecddc7d04886f37dcd3fed7905ebf",
+    "changed": false,
+    "pages": 1,
+    "text_length": 998,
+    "state": "extracted",
+    "fetched_at": "2026-12-05T02:49:20.274536+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026030900040/file_contents/file_2026912143755_1.pdf": {
+    "content_changed_at": "",
+    "title": "次世代施策推進融資",
+    "hash": "6e4ccb5a566d1c133330c4b94b3518db2e61fec5a490fe45f1fac3a830ec0ead",
+    "changed": false,
+    "pages": 2,
+    "text_length": 1606,
+    "state": "extracted",
+    "fetched_at": "2026-12-05T02:49:23.538124+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
+  },
+  "https://www.pref.kochi.lg.jp/doc/2026030900040/file_contents/file_2026912143854_1.pdf": {
+    "content_changed_at": "",
+    "title": "事業承継特別保証制度融資",
+    "hash": "39a8bedb3991cc81629cfe844570fa6e7eb191c7a94bb89f4056404590007515",
+    "changed": false,
+    "pages": 1,
+    "text_length": 819,
+    "state": "extracted",
+    "fetched_at": "2026-12-05T02:49:27.060341+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
