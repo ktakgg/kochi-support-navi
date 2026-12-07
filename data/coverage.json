@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T02:05:15.176034+00:00",
-  "unresolved_count": 31,
+  "generated_at": "2026-12-07T02:17:20.172357+00:00",
+  "unresolved_count": 32,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2026-12-06T02:03:34.528271+00:00",
+      "fetched_at": "2026-12-07T02:15:53.640698+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -19,10 +19,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.pref.kochi.lg.jp/doc/2026072100125/",
+      "title": "補助金の詳細（要綱等）はこちら！",
+      "discovered_from": "https://www.pref.kochi.lg.jp/category/mokuteki/shinsei_todokede_hojokin/",
+      "fetched_at": "2026-12-05T02:48:12.551949+00:00",
+      "state": "fetched_not_listed",
+      "error": null
+    },
+    {
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2026-12-06T02:03:44.090481+00:00",
+      "fetched_at": "2026-12-07T02:16:00.058504+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -71,14 +79,6 @@
       "title": "高知県大学生等交流促進事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026032500538/",
       "fetched_at": "2026-12-04T10:32:17.093818+00:00",
-      "state": "fetched_not_listed",
-      "error": null
-    },
-    {
-      "url": "https://www.city.kochi.kochi.jp/soshiki/37/id-.html",
-      "title": "医療費助成",
-      "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/37/",
-      "fetched_at": "2026-11-28T03:05:02.517589+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -248,6 +248,14 @@
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026020900081/",
       "fetched_at": "2026-12-05T02:47:34.686428+00:00",
       "state": "fetched_not_listed",
+      "error": null
+    },
+    {
+      "url": "https://www.city.kochi.kochi.jp/soshiki/24/hojosyadoukousien.html",
+      "title": "高知市介護支援専門員等補助者同行支援事業費補助金について",
+      "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/24/",
+      "fetched_at": null,
+      "state": "not_fetched",
       "error": null
     }
   ]
