@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T07:01:42.164785+00:00",
+  "generated_at": "2026-12-09T05:20:55.665353+00:00",
   "unresolved_count": 32,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2026-12-08T07:00:02.994290+00:00",
+      "fetched_at": "2026-12-09T05:19:31.399297+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -22,7 +22,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2026072100125/",
       "title": "補助金の詳細（要綱等）はこちら！",
       "discovered_from": "https://www.pref.kochi.lg.jp/category/mokuteki/shinsei_todokede_hojokin/",
-      "fetched_at": "2026-12-05T02:48:12.551949+00:00",
+      "fetched_at": "2026-12-09T05:20:26.883777+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -30,7 +30,7 @@
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2026-12-08T07:00:12.859961+00:00",
+      "fetched_at": "2026-12-09T05:19:39.722782+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -54,7 +54,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2015031700247/",
       "title": "［過去の補助金の活用例の紹介］",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2024011100113/",
-      "fetched_at": "2026-12-05T02:48:17.401195+00:00",
+      "fetched_at": "2026-12-09T05:20:31.374536+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -110,7 +110,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2022022000026/",
       "title": "高知県重度心身障害児・者歯科診療事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-05T02:47:50.316728+00:00",
+      "fetched_at": "2026-12-09T05:20:07.544709+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -118,7 +118,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/yokoto-4/",
       "title": "高知県在宅障害者支援事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-05T02:47:53.324655+00:00",
+      "fetched_at": "2026-12-09T05:20:08.807926+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -126,7 +126,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2026022600057/",
       "title": "高知県社会福祉活動費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-05T02:47:54.813482+00:00",
+      "fetched_at": "2026-12-09T05:20:12.142872+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -134,7 +134,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2024030700332/",
       "title": "高知県障害児・者福祉振興事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-05T02:47:58.175598+00:00",
+      "fetched_at": "2026-12-09T05:20:13.374458+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -142,7 +142,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2024030600120/",
       "title": "高知県身体障害者福祉団体育成事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-05T02:47:59.518593+00:00",
+      "fetched_at": "2026-12-09T05:20:16.392582+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -150,7 +150,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2024030700431/",
       "title": "高知県聴覚障害者情報提供施設運営費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-05T02:48:03.316242+00:00",
+      "fetched_at": "2026-12-09T05:20:17.908049+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -158,7 +158,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/yokoto-18/",
       "title": "高知県障害児施設等入所者支援事業実施要綱及び高知県障害児施設等入所者支援事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-05T02:48:04.725579+00:00",
+      "fetched_at": "2026-12-09T05:20:20.865196+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -230,7 +230,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2020021000245/",
       "title": "商店街等振興組合指導事業費補助金",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026020900067/",
-      "fetched_at": "2026-12-04T10:32:49.026459+00:00",
+      "fetched_at": "2026-12-09T05:19:40.561650+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
