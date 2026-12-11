@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T09:14:16.713007+00:00",
+  "generated_at": "2026-12-11T10:49:05.502138+00:00",
   "unresolved_count": 31,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2026-12-10T09:12:51.846218+00:00",
+      "fetched_at": "2026-12-11T10:47:30.489028+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -22,7 +22,7 @@
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2026-12-10T09:13:01.378208+00:00",
+      "fetched_at": "2026-12-11T10:47:42.185159+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -86,7 +86,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2023032900542/",
       "title": "高知県医師養成奨学貸付金",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/Shogakukin/",
-      "fetched_at": "2026-12-08T07:00:36.930781+00:00",
+      "fetched_at": "2026-12-11T10:48:41.430306+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -94,7 +94,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2023072500122/",
       "title": "高知県障害児・者施設整備事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/soshiki/060301/",
-      "fetched_at": "2026-12-08T07:00:38.315987+00:00",
+      "fetched_at": "2026-12-11T10:48:44.077500+00:00",
       "state": "fetched_not_listed",
       "error": null
     },

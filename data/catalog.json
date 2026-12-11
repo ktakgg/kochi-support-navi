@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:14:16.637737+00:00",
+  "generated_at": "2026-12-11T10:49:05.467754+00:00",
   "scope": "高知市・高知県・中小企業庁・高知県産業振興センター・高知商工会議所の登録した巡回元。全件収集は確認中。",
   "records": [
     {
@@ -14,7 +14,7 @@
         "省エネ・環境"
       ],
       "source_updated_at": "更新日：2026年10月21日更新",
-      "fetched_at": "2026-12-02T16:37:33.751352+00:00",
+      "fetched_at": "2026-12-11T10:48:04.054868+00:00",
       "hash": "1935a17bf6a73462347fd48c58724335f5ae5f2a81b14cbdba734d86f630cc2a",
       "pdfs": [],
       "review_state": "pending",
@@ -33,7 +33,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "1935a17bf6a73462347fd48c58724335f5ae5f2a81b14cbdba734d86f630cc2a",
-        "fetched_at": "2026-12-02T16:37:33.751352+00:00",
+        "fetched_at": "2026-12-11T10:48:04.054868+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -58,7 +58,7 @@
         "住まい"
       ],
       "source_updated_at": "更新日：2026年7月30日更新",
-      "fetched_at": "2026-12-02T16:37:43.068368+00:00",
+      "fetched_at": "2026-12-11T10:48:13.773022+00:00",
       "hash": "acd688df4b0715b95da906436df5d0d63d5ab4e7086a131d766c94c4ffbea057",
       "pdfs": [
         {
@@ -154,7 +154,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "acd688df4b0715b95da906436df5d0d63d5ab4e7086a131d766c94c4ffbea057",
-        "fetched_at": "2026-12-02T16:37:43.068368+00:00",
+        "fetched_at": "2026-12-11T10:48:13.773022+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -239,7 +239,7 @@
         "健康・福祉"
       ],
       "source_updated_at": "更新日：2026年1月27日更新",
-      "fetched_at": "2026-12-03T20:53:31.112679+00:00",
+      "fetched_at": "2026-12-11T10:49:04.758015+00:00",
       "hash": "73a27392c941f017f7441229fcbf94efa873f6c2b3c5b46bc8f0908e9e518c23",
       "pdfs": [],
       "review_state": "pending",
@@ -258,7 +258,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "73a27392c941f017f7441229fcbf94efa873f6c2b3c5b46bc8f0908e9e518c23",
-        "fetched_at": "2026-12-03T20:53:31.112679+00:00",
+        "fetched_at": "2026-12-11T10:49:04.758015+00:00",
         "sections": [
           {
             "heading": "1．制度の概要",
@@ -1901,7 +1901,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年7月28日",
-      "fetched_at": "2026-12-10T09:12:55.524549+00:00",
+      "fetched_at": "2026-12-11T10:47:35.080817+00:00",
       "hash": "80f2f15150591bda38e7b1fb69fe765bf7d520d1dcb8e6997c7f70ae1af25600",
       "pdfs": [
         {
@@ -1933,7 +1933,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "80f2f15150591bda38e7b1fb69fe765bf7d520d1dcb8e6997c7f70ae1af25600",
-        "fetched_at": "2026-12-10T09:12:55.524549+00:00",
+        "fetched_at": "2026-12-11T10:47:35.080817+00:00",
         "sections": [
           {
             "heading": "申請の流れ",
@@ -2065,7 +2065,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:12:57.357803+00:00",
+      "fetched_at": "2026-12-11T10:47:37.402794+00:00",
       "hash": "f39a480338e8e6daafea1af16573bbb2cd185f5449fa8425e61475380559b8dc",
       "pdfs": [
         {
@@ -2109,7 +2109,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "f39a480338e8e6daafea1af16573bbb2cd185f5449fa8425e61475380559b8dc",
-        "fetched_at": "2026-12-10T09:12:57.357803+00:00",
+        "fetched_at": "2026-12-11T10:47:37.402794+00:00",
         "sections": [
           {
             "heading": "補助制度概要",
@@ -2151,7 +2151,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:02.878063+00:00",
+      "fetched_at": "2026-12-11T10:47:44.458639+00:00",
       "hash": "9aecacdcdbb719a18b4bed8f89ef4aff477d6c58b93c9b2e9bc022b02ac504ba",
       "pdfs": [
         {
@@ -2195,7 +2195,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "9aecacdcdbb719a18b4bed8f89ef4aff477d6c58b93c9b2e9bc022b02ac504ba",
-        "fetched_at": "2026-12-10T09:13:02.878063+00:00",
+        "fetched_at": "2026-12-11T10:47:44.458639+00:00",
         "sections": [
           {
             "heading": "県内に本社又は主たる事業所を有する中小企業及び中堅企業（個人事業主含む）で 以下のいずれかに該当する者 ○新型コロナウイルス感染症の影響によって 売上高が10％以上又は営業利益額が15%以上減少 （令和2年4月以降の連続する6ヶ月のうち、任意の3ヶ月とコロナ以前の同3ヶ月を比較） ○原油価格・物価高騰等の影響によって 売上高が5％以上又は営業利益額が7.5%以上減少 （令和4年1月以降の連続する6ヶ月のうち、任意の3ヶ月と原油高等等以前の同3ヶ月を比較）",
@@ -2272,7 +2272,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:06.082072+00:00",
+      "fetched_at": "2026-12-11T10:47:48.955443+00:00",
       "hash": "371f220bdf2e571f04b4c8cf2f7ce994cd52b1cc160303b3ade392825f32dc9f",
       "pdfs": [
         {
@@ -2308,7 +2308,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "371f220bdf2e571f04b4c8cf2f7ce994cd52b1cc160303b3ade392825f32dc9f",
-        "fetched_at": "2026-12-10T09:13:06.082072+00:00",
+        "fetched_at": "2026-12-11T10:47:48.955443+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -2370,7 +2370,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:09.490760+00:00",
+      "fetched_at": "2026-12-11T10:47:53.377081+00:00",
       "hash": "3d22aad8caf17a3795645220f635f2229206e66384011bab9ff20a5527f60d1f",
       "pdfs": [
         {
@@ -2406,7 +2406,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "3d22aad8caf17a3795645220f635f2229206e66384011bab9ff20a5527f60d1f",
-        "fetched_at": "2026-12-10T09:13:09.490760+00:00",
+        "fetched_at": "2026-12-11T10:47:53.377081+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -2443,7 +2443,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003rYGLUA2",
       "title": "令和８年度_グリーンスローモビリティ等導入促進事業（三次公募）",
       "hash": "7b3dd90f5b692273085c529e8a491978f70036c76b4b937c7d9bda0fbe7a564f",
-      "fetched_at": "2026-12-04T10:30:50.763553+00:00",
+      "fetched_at": "2026-12-11T10:45:58.809230+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2482,9 +2482,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003rYGLUA2",
       "data_detail": "full",
-      "api_detail_at": "2026-12-04T10:30:50.763553+00:00",
+      "api_detail_at": "2026-12-11T10:45:58.809230+00:00",
       "list_hash": "de47ff0102b9e6f068b4956e9b11915e0e40a9e4c92afadb378a9e682956b62e",
-      "last_listed_at": "2026-12-10T09:11:22.852499+00:00"
+      "last_listed_at": "2026-12-11T10:45:58.809230+00:00"
     },
     {
       "id": "jg-a0WfQ000003qYNFUA2",
@@ -2492,7 +2492,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qYNFUA2",
       "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金 （地域共生型廃棄物発電等導入促進事業 （うち地域の廃棄物を活用した地域エネルギー創出事業））（３次公募）",
       "hash": "bf61d1f22eceb970cb61a8bf0fd754fd9949e5ef3c5e1f246fb724dd5f9c30fe",
-      "fetched_at": "2026-12-04T10:30:54.740934+00:00",
+      "fetched_at": "2026-12-11T10:46:03.761420+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2531,9 +2531,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003qYNFUA2",
       "data_detail": "full",
-      "api_detail_at": "2026-12-04T10:30:54.740934+00:00",
+      "api_detail_at": "2026-12-11T10:46:03.761420+00:00",
       "list_hash": "08c9706ceda042b61d116e85f9c23d15da8b0bad5247e7ac04889e8c469d7cd4",
-      "last_listed_at": "2026-12-10T09:11:22.852667+00:00"
+      "last_listed_at": "2026-12-11T10:46:03.761420+00:00"
     },
     {
       "id": "jg-a0WfQ000003mzyjUAA",
@@ -2541,7 +2541,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003mzyjUAA",
       "title": "令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（二次公募）（事業Ⅱ/紙パルプ・化学・セメント）",
       "hash": "dc56006d70943ff0a607fc5312d7486bbc3df3748f9030c1bb3b1766dad3078d",
-      "fetched_at": "2026-12-04T10:30:57.987213+00:00",
+      "fetched_at": "2026-12-11T10:46:07.672394+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2580,9 +2580,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003mzyjUAA",
       "data_detail": "full",
-      "api_detail_at": "2026-12-04T10:30:57.987213+00:00",
+      "api_detail_at": "2026-12-11T10:46:07.672394+00:00",
       "list_hash": "09ecd503d91873039f29e1f1308b43fcd034f6065290055ba195ef405715f6f9",
-      "last_listed_at": "2026-12-10T09:11:22.852850+00:00"
+      "last_listed_at": "2026-12-11T10:46:07.672394+00:00"
     },
     {
       "id": "jg-a0WfQ000003myubUAA",
@@ -2590,7 +2590,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003myubUAA",
       "title": "【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（二次公募）（事業Ⅱ/紙パルプ・化学・セメント）",
       "hash": "59c9412e325c0d19f8198f20f06cdb5af0b835f028b4b28f69f9e1977ad5d8e4",
-      "fetched_at": "2026-12-05T02:45:30.836187+00:00",
+      "fetched_at": "2026-12-11T10:46:12.007901+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2629,9 +2629,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003myubUAA",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:30.836187+00:00",
+      "api_detail_at": "2026-12-11T10:46:12.007901+00:00",
       "list_hash": "9f34b64cc35c7cf681999ad56c72d54a9e742d8eaf3e57ff0dcbd88e851ca22c",
-      "last_listed_at": "2026-12-10T09:11:22.853013+00:00"
+      "last_listed_at": "2026-12-11T10:46:12.007901+00:00"
     },
     {
       "id": "jg-a0WfQ000003lu8IUAQ",
@@ -2639,7 +2639,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003lu8IUAQ",
       "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
       "hash": "ec0bd704f9d6ecb32957ab0b52ef48290a9bb7847957f5bd1897085f122d29a4",
-      "fetched_at": "2026-12-05T02:45:32.436717+00:00",
+      "fetched_at": "2026-12-11T10:46:13.552468+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2678,9 +2678,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003lu8IUAQ",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:32.436717+00:00",
+      "api_detail_at": "2026-12-11T10:46:13.552468+00:00",
       "list_hash": "2152c594e7fdc100b1f7290f60d8ffd7ee19b2ada98c0431c5e9b8e07bae4004",
-      "last_listed_at": "2026-12-10T09:11:22.853172+00:00"
+      "last_listed_at": "2026-12-11T10:46:13.552468+00:00"
     },
     {
       "id": "jg-a0WfQ000003iZLKUA2",
@@ -2688,7 +2688,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003iZLKUA2",
       "title": "令和８年度酒類業振興支援事業費補助金（第６期）",
       "hash": "91582a720681a9d74d2981514e917b1d11fed7408b95eb4cdcac839f4773f72d",
-      "fetched_at": "2026-12-05T02:45:35.378377+00:00",
+      "fetched_at": "2026-12-11T10:46:16.542196+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2727,9 +2727,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003iZLKUA2",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:35.378377+00:00",
+      "api_detail_at": "2026-12-11T10:46:16.542196+00:00",
       "list_hash": "8fbf5035a8282fadce1ecf46845032193a0d229f64b210b8a3409859e74fce0a",
-      "last_listed_at": "2026-12-10T09:11:22.853595+00:00"
+      "last_listed_at": "2026-12-11T10:46:16.542196+00:00"
     },
     {
       "id": "jg-a0WfQ000003cYWnUAM",
@@ -2737,7 +2737,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003cYWnUAM",
       "title": "情報通信利用促進支援事業費補助金「先進的設備等を活用した放送コンテンツ製作促進事業」三次公募",
       "hash": "50f913d775e88fd0cc24cf5fd1195a13ebd41999be32fe6978c51b9b19f34971",
-      "fetched_at": "2026-12-05T02:45:41.262808+00:00",
+      "fetched_at": "2026-12-11T10:46:22.383903+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2776,9 +2776,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003cYWnUAM",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:41.262808+00:00",
+      "api_detail_at": "2026-12-11T10:46:22.383903+00:00",
       "list_hash": "fa187d22510953362ab628d3c4e394dd126c3f2adaa1532996f01910d91828c0",
-      "last_listed_at": "2026-12-10T09:11:22.853952+00:00"
+      "last_listed_at": "2026-12-11T10:46:22.383903+00:00"
     },
     {
       "id": "jg-a0WfQ000003cAFxUAM",
@@ -2786,7 +2786,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003cAFxUAM",
       "title": "交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）",
       "hash": "fe5186bd5b00c8cac55fd0ae476b2dd3bae6572fe89461a4c484ccaee1601421",
-      "fetched_at": "2026-12-05T02:45:42.837326+00:00",
+      "fetched_at": "2026-12-11T10:46:23.938363+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2825,9 +2825,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003cAFxUAM",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:42.837326+00:00",
+      "api_detail_at": "2026-12-11T10:46:23.938363+00:00",
       "list_hash": "32426bbbd412314e8fe4e755419c3a12e075e8f79b8c915b29fa32910985ddee",
-      "last_listed_at": "2026-12-10T09:11:22.854114+00:00"
+      "last_listed_at": "2026-12-11T10:46:23.938363+00:00"
     },
     {
       "id": "jg-a0WfQ000003aZqLUAU",
@@ -2876,7 +2876,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:05.629315+00:00",
       "list_hash": "cb04e2e1923422d54e75431146035a3e3ec9fd7b45a67ac0b3f69100d3e36dfd",
-      "last_listed_at": "2026-12-10T09:11:22.854274+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.093931+00:00"
     },
     {
       "id": "jg-a0WfQ000003N8hVUAS",
@@ -2884,7 +2884,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N8hVUAS",
       "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金（自律型資源 循環システム強靱化促進事業）（事前着手届出）【二次公募】",
       "hash": "09b98c977517ddab73405fe6371fe39c68853f70687745b547f3b0c7f21e61f5",
-      "fetched_at": "2026-12-05T02:45:49.472564+00:00",
+      "fetched_at": "2026-12-11T10:46:27.859679+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2923,9 +2923,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N8hVUAS",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:49.472564+00:00",
+      "api_detail_at": "2026-12-11T10:46:27.859679+00:00",
       "list_hash": "36bfc61d92fb585055897ce5f75ae8b728d73efae63051e3f3497b73f93cdb2b",
-      "last_listed_at": "2026-12-10T09:11:22.854436+00:00"
+      "last_listed_at": "2026-12-11T10:46:27.859679+00:00"
     },
     {
       "id": "jg-a0WfQ000003N1RVUA0",
@@ -2933,7 +2933,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N1RVUA0",
       "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(16次公募)_専門家活用枠(買い手支援類型／売り手支援類型)",
       "hash": "b4f3d09693eff11062e070eac1c75c6f29831e16e976359ddae20a5ae5645822",
-      "fetched_at": "2026-12-05T02:45:51.320057+00:00",
+      "fetched_at": "2026-12-11T10:46:29.648760+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -2972,9 +2972,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N1RVUA0",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:51.320057+00:00",
+      "api_detail_at": "2026-12-11T10:46:29.648760+00:00",
       "list_hash": "4adc381b23c492707156a314c75c856f7ae35b5e375865f6fa989ce74df9e9d3",
-      "last_listed_at": "2026-12-10T09:11:22.874528+00:00"
+      "last_listed_at": "2026-12-11T10:46:29.648760+00:00"
     },
     {
       "id": "jg-a0WfQ000003N1RbUAK",
@@ -2982,7 +2982,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N1RbUAK",
       "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(16次公募)_廃業・再チャレンジ枠",
       "hash": "e02d591392c68ad6b16942f82e5bb6808ff34a120f4c918a64e7ac6d0af5dbfd",
-      "fetched_at": "2026-12-05T02:45:52.989918+00:00",
+      "fetched_at": "2026-12-11T10:46:31.349747+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3021,9 +3021,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N1RbUAK",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:52.989918+00:00",
+      "api_detail_at": "2026-12-11T10:46:31.349747+00:00",
       "list_hash": "d3d432aa67b6895a1988a1b5a1581940906dbe943a350a66c0ecbf946b7baccb",
-      "last_listed_at": "2026-12-10T09:11:22.873479+00:00"
+      "last_listed_at": "2026-12-11T10:46:31.349747+00:00"
     },
     {
       "id": "jg-a0WfQ000003N1RaUAK",
@@ -3031,7 +3031,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N1RaUAK",
       "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(16次公募)_事業承継促進枠",
       "hash": "a40c61c8afa9f540259b30f0f37e4129950a05da478fcba98d5e348388571f83",
-      "fetched_at": "2026-12-05T02:45:56.451207+00:00",
+      "fetched_at": "2026-12-11T10:46:34.805401+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3070,9 +3070,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N1RaUAK",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:56.451207+00:00",
+      "api_detail_at": "2026-12-11T10:46:34.805401+00:00",
       "list_hash": "aaaf3cc2a8db52035cd8acc7dcb7d165e6591d9e6df824d3e57e211fe9ede2af",
-      "last_listed_at": "2026-12-10T09:11:22.873695+00:00"
+      "last_listed_at": "2026-12-11T10:46:34.805401+00:00"
     },
     {
       "id": "jg-a0WfQ000003N1RZUA0",
@@ -3080,7 +3080,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N1RZUA0",
       "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(16次公募)_専門家活用枠(小規模売り手支援類型)",
       "hash": "6c6c6f11d37bfee91f469cbd052ebe105261b2e9345d93cc5b7c0505463ab3c9",
-      "fetched_at": "2026-12-05T02:45:58.197696+00:00",
+      "fetched_at": "2026-12-11T10:46:36.528479+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3119,9 +3119,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N1RZUA0",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:58.197696+00:00",
+      "api_detail_at": "2026-12-11T10:46:36.528479+00:00",
       "list_hash": "37be89516c0283282fdb4dcddae4c902c6dac6777c8d839dd62b02968b99a278",
-      "last_listed_at": "2026-12-10T09:11:22.873903+00:00"
+      "last_listed_at": "2026-12-11T10:46:36.528479+00:00"
     },
     {
       "id": "jg-a0WfQ000003N1RYUA0",
@@ -3129,7 +3129,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N1RYUA0",
       "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(16次公募)_PMI推進枠(事業統合投資類型)",
       "hash": "a6ac619fb38988db2c2d3e43cfe7357cd4026ff26841077b613e566e868d5912",
-      "fetched_at": "2026-12-05T02:45:59.905488+00:00",
+      "fetched_at": "2026-12-11T10:46:38.231528+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3168,9 +3168,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N1RYUA0",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:59.905488+00:00",
+      "api_detail_at": "2026-12-11T10:46:38.231528+00:00",
       "list_hash": "95e13cd5fcd4a79a4bc539fc10cb2e855995a2631e233a68cb8f6dd57b0aec9a",
-      "last_listed_at": "2026-12-10T09:11:22.874090+00:00"
+      "last_listed_at": "2026-12-11T10:46:38.231528+00:00"
     },
     {
       "id": "jg-a0WfQ000003N1RXUA0",
@@ -3178,7 +3178,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N1RXUA0",
       "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(16次公募)_PMI推進枠(PMI専門家活用類型)",
       "hash": "574dbdbec67d9f1674b24fb5e5179bf3c1eaae741a3f627101de20889db47938",
-      "fetched_at": "2026-12-05T02:46:01.576820+00:00",
+      "fetched_at": "2026-12-11T10:46:39.923087+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3217,9 +3217,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N1RXUA0",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:46:01.576820+00:00",
+      "api_detail_at": "2026-12-11T10:46:39.923087+00:00",
       "list_hash": "83e6ff5daaaa51321ab81a4d0c019f0baf04bbef9f683fcbcc64a85e8640b45e",
-      "last_listed_at": "2026-12-10T09:11:22.874265+00:00"
+      "last_listed_at": "2026-12-11T10:46:39.923087+00:00"
     },
     {
       "id": "jg-a0WfQ000003N1RWUA0",
@@ -3227,7 +3227,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003N1RWUA0",
       "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(16次公募)_専門家活用枠(買い手支援類型-100億企業特例)",
       "hash": "8e2a153e7715aac0ba8b4f25c88bf62e5e321e6da7a0a4b0d771a986867e229b",
-      "fetched_at": "2026-12-05T02:45:54.740393+00:00",
+      "fetched_at": "2026-12-11T10:46:33.079259+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3266,9 +3266,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003N1RWUA0",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:54.740393+00:00",
+      "api_detail_at": "2026-12-11T10:46:33.079259+00:00",
       "list_hash": "d0f66226f37952c114f5f217318f1f67522319e4ec2adc1a11d6dd50c78418e0",
-      "last_listed_at": "2026-12-10T09:11:22.854697+00:00"
+      "last_listed_at": "2026-12-11T10:46:33.079259+00:00"
     },
     {
       "id": "jg-a0WfQ000003JPtqUAG",
@@ -3276,7 +3276,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003JPtqUAG",
       "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金（自律型資源循環システム強靱化促進事業）【二次公募】",
       "hash": "29b17a6903893913e6a7432cd7b522fa32cc83776f3113408973f8c5c16a7f99",
-      "fetched_at": "2026-12-05T02:46:05.672081+00:00",
+      "fetched_at": "2026-12-11T10:46:43.820300+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3315,9 +3315,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003JPtqUAG",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:46:05.672081+00:00",
+      "api_detail_at": "2026-12-11T10:46:43.820300+00:00",
       "list_hash": "27fe1326df48dc0dff951dcc2477807492f24c2e1424b1cadf137cab3e7aba1c",
-      "last_listed_at": "2026-12-10T09:11:22.874733+00:00"
+      "last_listed_at": "2026-12-11T10:46:43.820300+00:00"
     },
     {
       "id": "jg-a0WfQ000003GpG9UAK",
@@ -3325,7 +3325,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003GpG9UAK",
       "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（小規模実証・ＦＳ事業：二次公募）（ＦＳ・小規模実証事業実施事業者の募集（補助））",
       "hash": "7029e92f096aea3b44e994540a7aea8ebebca0e8c7278521136c8c750ca5182b",
-      "fetched_at": "2026-12-05T02:46:08.949468+00:00",
+      "fetched_at": "2026-12-11T10:46:47.215832+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3364,9 +3364,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003GpG9UAK",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:46:08.949468+00:00",
+      "api_detail_at": "2026-12-11T10:46:47.215832+00:00",
       "list_hash": "3537eb3d42bf82255d9c9ec790371328b1363c173eabdf68d4697123fe120433",
-      "last_listed_at": "2026-12-10T09:11:22.874940+00:00"
+      "last_listed_at": "2026-12-11T10:46:47.215832+00:00"
     },
     {
       "id": "jg-a0WfQ000003EZsDUAW",
@@ -3374,7 +3374,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003EZsDUAW",
       "title": "令和８年度「水力発電導入促進支援事業費補助金（事業性評価支援事業）」（新規事業　追加公募分）",
       "hash": "63e202500d44297667c9528064cb044b079a4823b1125834ed2d3766bc379979",
-      "fetched_at": "2026-12-05T02:46:12.651460+00:00",
+      "fetched_at": "2026-12-11T10:46:51.251982+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3413,9 +3413,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003EZsDUAW",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:46:12.651460+00:00",
+      "api_detail_at": "2026-12-11T10:46:51.251982+00:00",
       "list_hash": "71d688249fa29a2fd403f9c0f25b41ddebdb67c98843e13bf3f7546ff5177507",
-      "last_listed_at": "2026-12-10T09:11:22.875148+00:00"
+      "last_listed_at": "2026-12-11T10:46:51.251982+00:00"
     },
     {
       "id": "jg-a0WfQ000003EVJxUAO",
@@ -3423,7 +3423,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003EVJxUAO",
       "title": "令和８年度（秋公募）コールドチェーンを支える冷凍冷蔵機器の脱フロン・脱炭素化推進事業",
       "hash": "4c7c00f659a51662a69b2250cfecd38761254033ec1834d87193b21ca971fc5b",
-      "fetched_at": "2026-12-05T02:46:14.261508+00:00",
+      "fetched_at": "2026-12-11T10:46:52.861140+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3462,9 +3462,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003EVJxUAO",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:46:14.261508+00:00",
+      "api_detail_at": "2026-12-11T10:46:52.861140+00:00",
       "list_hash": "7376cbc31c8ff904b67fcee23fbdf6acad4f1b5fa3a93468fb5d0ba8fd298068",
-      "last_listed_at": "2026-12-10T09:11:22.875319+00:00"
+      "last_listed_at": "2026-12-11T10:46:52.861140+00:00"
     },
     {
       "id": "jg-a0WfQ000003ENsfUAG",
@@ -3513,7 +3513,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:31.888347+00:00",
       "list_hash": "f900f65dc996ad8a0686ccb4ba451d608aeed407e424349e5030e2c5c32689ce",
-      "last_listed_at": "2026-12-10T09:11:22.875485+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.112822+00:00"
     },
     {
       "id": "jg-a0WfQ000003CVHdUAO",
@@ -3521,7 +3521,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003CVHdUAO",
       "title": "令和８年度　ＺＥＢ実証事業（三次公募）",
       "hash": "54ca8c6018d73623f526edeefe7c8e2f5910cfd8a6cf9cb4d571523734014f4b",
-      "fetched_at": "2026-12-05T02:46:17.663817+00:00",
+      "fetched_at": "2026-12-11T10:46:56.267386+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -3560,9 +3560,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000003CVHdUAO",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:46:17.663817+00:00",
+      "api_detail_at": "2026-12-11T10:46:56.267386+00:00",
       "list_hash": "afdcb4eef603aaabf85a6b7bed93c5b08fb745e83a6b3b6efdea339974a1613b",
-      "last_listed_at": "2026-12-10T09:11:22.875646+00:00"
+      "last_listed_at": "2026-12-11T10:46:56.267386+00:00"
     },
     {
       "id": "jg-a0WfQ000003BpWvUAK",
@@ -3611,7 +3611,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:21.155495+00:00",
       "list_hash": "1e6b61c428f097fce2b59d6ddecca3b5bb8b46a5a1087d4848d3dccf2e136781",
-      "last_listed_at": "2026-12-10T09:11:22.875955+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.113187+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeZuMAL",
@@ -3660,7 +3660,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:24.437296+00:00",
       "list_hash": "9bdd2cda40b510b49e52b38fc636e6d11889c2d4fb998e0f61a3463f893ab4bf",
-      "last_listed_at": "2026-12-10T09:11:22.876126+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.113326+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeXgMAL",
@@ -3709,7 +3709,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:26.023229+00:00",
       "list_hash": "53660602681bb236479455daa9518e5637477af667fa43789eddd9d5f33f5f67",
-      "last_listed_at": "2026-12-10T09:11:22.876291+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.113462+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeVtMAL",
@@ -3758,7 +3758,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:27.577173+00:00",
       "list_hash": "becfb4aa0d908fbe7ac798665a763a1f00473c57bbcc8f850343fb5a91f01060",
-      "last_listed_at": "2026-12-10T09:11:22.876453+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.113593+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeUbMAL",
@@ -3807,7 +3807,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:30.378870+00:00",
       "list_hash": "a2656fae911a10c2fea9bf6641d0c4ea8fa3fb47f63d49c7aa537eed1df3d6fc",
-      "last_listed_at": "2026-12-10T09:11:22.876609+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.113719+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeS9MAL",
@@ -3857,7 +3857,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:34.894358+00:00",
       "list_hash": "0a1e1b2642f86d4feb32d658bf9df9a91c5643a6ca23bab1f131e692245f7a02",
-      "last_listed_at": "2026-12-10T09:11:22.877052+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.114052+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeO6MAL",
@@ -3906,7 +3906,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:37.876352+00:00",
       "list_hash": "181ba191c5ca5fa8df8ee7694a1f1dffe754aedafbadb7004a8f8db87472b26e",
-      "last_listed_at": "2026-12-10T09:11:22.877222+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.114193+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeO1MAL",
@@ -3955,7 +3955,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-05T02:46:40.951101+00:00",
       "list_hash": "a33aafe246d7e2ae6173c606cac41eeaba53b4b0a29b2b5205ee8a471955c7c6",
-      "last_listed_at": "2026-12-10T09:11:22.877394+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.114330+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeNwMAL",
@@ -4004,7 +4004,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:35.152367+00:00",
       "list_hash": "1f4f77117b090a8bbfd88a9c8ce0172a151d7722f1ad09523eddb437f3fecd55",
-      "last_listed_at": "2026-12-10T09:11:22.877557+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.114461+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeNSMA1",
@@ -4053,7 +4053,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:38.164572+00:00",
       "list_hash": "6c883519e916eb13af0887ba899f9d2f7bfa305ff8ecb8be6d8f27bcad25c994",
-      "last_listed_at": "2026-12-10T09:11:22.877737+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.114596+00:00"
     },
     {
       "id": "jg-a0WJ200000CDe7xMAD",
@@ -4108,7 +4108,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:41.118662+00:00",
       "list_hash": "6c80e7500c948316e76c1a602eac94a15c22fa47c7c6d0eda3b1cb6581399886",
-      "last_listed_at": "2026-12-10T09:11:22.877897+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.114724+00:00"
     },
     {
       "id": "jg-a0WJ200000CDe4JMAT",
@@ -4157,7 +4157,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:45.997307+00:00",
       "list_hash": "bc83d54e4bf63a401939886a94d8b1659854cd101def741707b798c2296e9706",
-      "last_listed_at": "2026-12-10T09:11:22.878060+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.114856+00:00"
     },
     {
       "id": "jg-a0WJ200000CDe3zMAD",
@@ -4206,7 +4206,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:49.017620+00:00",
       "list_hash": "96c7f0768c48c565129fd48e748514cde745428b903508e5d4805072675480f2",
-      "last_listed_at": "2026-12-10T09:11:22.878314+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.115058+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdu0MAD",
@@ -4500,7 +4500,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:52.035230+00:00",
       "list_hash": "419a28ed7e8c8e0895c542eed493219a3d515c5f6dd5481110bf33676b773011",
-      "last_listed_at": "2026-12-10T09:11:22.878473+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.115197+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdtMMAT",
@@ -4549,7 +4549,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:55.100247+00:00",
       "list_hash": "5378e74881a82f1bc6577ca5d0d0f1e92f9a835ef5f45cfce0f59e62104d7149",
-      "last_listed_at": "2026-12-10T09:11:22.878634+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.115329+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdqyMAD",
@@ -4601,7 +4601,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:59.624609+00:00",
       "list_hash": "0e37dab014b3fbb97a712792465dff707748cb7045c4baa4fc96a85b7b57e380",
-      "last_listed_at": "2026-12-10T09:11:22.878806+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.115461+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdnJMAT",
@@ -4650,7 +4650,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:02.894228+00:00",
       "list_hash": "1ba41f7aeb2e715fd39a1fbca1dfcea58ac11161f3ceedcd7a5fe9716b412f16",
-      "last_listed_at": "2026-12-10T09:11:22.878990+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.115608+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdmpMAD",
@@ -4699,7 +4699,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:07.098306+00:00",
       "list_hash": "57e4aad40fda3db907468bab99d70bb8ec842d54af1044287a1f31d8366877fb",
-      "last_listed_at": "2026-12-10T09:11:22.879146+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.115736+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdmfMAD",
@@ -4748,7 +4748,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:11.799056+00:00",
       "list_hash": "6958c1fbe0b4d1849de6701329cb53d20a8b94d6b4a36b8932723e1aca1c1ccc",
-      "last_listed_at": "2026-12-10T09:11:22.879393+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.115934+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdmVMAT",
@@ -4797,7 +4797,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:16.286372+00:00",
       "list_hash": "94e16b64212726014f6e06e6cdf8360c8b4ae67539d28ed5ee41bfa07de93f3d",
-      "last_listed_at": "2026-12-10T09:11:22.879556+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.116068+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdjzMAD",
@@ -4847,7 +4847,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:19.355244+00:00",
       "list_hash": "43f854871064bda2e7b0b917aa26d85a23f0e87155f3bfcff32a670196fd1502",
-      "last_listed_at": "2026-12-10T09:11:22.879749+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.116208+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdgsMAD",
@@ -4896,7 +4896,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:21.059756+00:00",
       "list_hash": "6496b491560bb983bb690da0069263e50089f775d72c49df4047f1b9a446763f",
-      "last_listed_at": "2026-12-10T09:11:22.879916+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.116340+00:00"
     },
     {
       "id": "jg-a0WJ200000CDderMAD",
@@ -4945,7 +4945,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:47.410737+00:00",
       "list_hash": "36a0679580b9b1897b83416ba327c0eb3fbb13ed820d5bd20b70640b8e197f41",
-      "last_listed_at": "2026-12-10T09:11:22.880073+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.116468+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdbJMAT",
@@ -4994,7 +4994,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:24.634399+00:00",
       "list_hash": "28e6b68a26c784a6b2be1c75c462e7eba8b59dba53672b04176ebc2026c906a0",
-      "last_listed_at": "2026-12-10T09:11:22.880228+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.116596+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdSBMA1",
@@ -5043,7 +5043,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:26.220280+00:00",
       "list_hash": "83cefd087cdfbde316e5cf5f3242adc4937123d8290c451b8b5db851c03a35e3",
-      "last_listed_at": "2026-12-10T09:11:22.880379+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.116725+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdRmMAL",
@@ -5092,7 +5092,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:29.057450+00:00",
       "list_hash": "a01290575f9afcad691907f404d5521417647039f5dd190fbd6ce031744f44d8",
-      "last_listed_at": "2026-12-10T09:11:22.880629+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.116927+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdRHMA1",
@@ -5148,7 +5148,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:32.871081+00:00",
       "list_hash": "97de602201aee4c1088eaf4004483ac822174693382ab018a6280b8c8ea96616",
-      "last_listed_at": "2026-12-10T09:11:22.880828+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.117067+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdR2MAL",
@@ -5197,7 +5197,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:35.848526+00:00",
       "list_hash": "a48c01eb4de51f214bc716ce35023dc62666833b787d5a68d1c28e7c02b76caa",
-      "last_listed_at": "2026-12-10T09:11:22.880989+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.117207+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdQxMAL",
@@ -5246,7 +5246,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:38.682422+00:00",
       "list_hash": "728ce9aa0f9a9a30fe4319e8a4f06df8fefb9cc19a8f0b83df57ba940a47e9dc",
-      "last_listed_at": "2026-12-10T09:11:22.881155+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.117340+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdPBMA1",
@@ -5302,7 +5302,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:41.844517+00:00",
       "list_hash": "0fa6023f8dc71f3df7d82dcb7a3c53da8fac895a3fbe9d5bcccbcf6d4da1ab36",
-      "last_listed_at": "2026-12-10T09:11:22.881327+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.117480+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdNjMAL",
@@ -5351,7 +5351,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:45.194015+00:00",
       "list_hash": "4c22963260a3b4392caf435084733095430e70bb6a05b263158c533a91b13190",
-      "last_listed_at": "2026-12-10T09:11:22.881483+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.117610+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdNKMA1",
@@ -5400,7 +5400,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:50.152963+00:00",
       "list_hash": "108479ea30bb772f7aa44ec27a80af783e9e087eb82d982278c9d4c375e8ac26",
-      "last_listed_at": "2026-12-10T09:11:22.881742+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.117811+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdKuMAL",
@@ -5449,7 +5449,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:53.490100+00:00",
       "list_hash": "7ba64546339bba7b313e35ab9aee17fd74157c663186f5c0fa9e0c103061e31b",
-      "last_listed_at": "2026-12-10T09:11:22.881907+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.117943+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdJhMAL",
@@ -5498,7 +5498,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:55.060169+00:00",
       "list_hash": "057711b17f0a913b86589751dc79d59b658d25d4701ffb051bb1add0a8e9b5ce",
-      "last_listed_at": "2026-12-10T09:11:22.882063+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.118071+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdAaMAL",
@@ -5547,7 +5547,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:02:58.614749+00:00",
       "list_hash": "e326fd8cc724344c69aa981cc5df77efbf7200ff9f08181a1168456da7121035",
-      "last_listed_at": "2026-12-10T09:11:22.882217+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.118209+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdABMA1",
@@ -5596,7 +5596,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:03:01.683269+00:00",
       "list_hash": "4d8ffb39c7cc215d057ee8a8bf8d5bb93db2d1c412ed93035c1b0ac90621a25d",
-      "last_listed_at": "2026-12-10T09:11:22.882374+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.118342+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdA6MAL",
@@ -5645,7 +5645,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:03:05.442464+00:00",
       "list_hash": "9addca89737ee4f71b7bfde2982923b2e6454004947599c8378ab4c956de4f41",
-      "last_listed_at": "2026-12-10T09:11:22.882529+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.118471+00:00"
     },
     {
       "id": "jg-a0WJ200000CDd9xMAD",
@@ -5694,7 +5694,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:02.223717+00:00",
       "list_hash": "532412fe883dfe9b667ea56efd8ac490427f4360cda01af6cb3985ecdddaaa03",
-      "last_listed_at": "2026-12-10T09:11:22.882683+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.118603+00:00"
     },
     {
       "id": "jg-a0WJ200000CDd9wMAD",
@@ -5743,7 +5743,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:12.390472+00:00",
       "list_hash": "c88c0d1b7e2154c71d95409f4d1fb1923f89e6a4615844e5da092b2330d7b961",
-      "last_listed_at": "2026-12-10T09:11:22.882958+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.118819+00:00"
     },
     {
       "id": "jg-a0WJ200000CDd5XMAT",
@@ -5792,7 +5792,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:05.353338+00:00",
       "list_hash": "b3e4362219791639051246df9692ad8fa9eef1f82c819e49228f41fb1467ca58",
-      "last_listed_at": "2026-12-10T09:11:22.883121+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.118948+00:00"
     },
     {
       "id": "jg-a0WJ200000CDd5SMAT",
@@ -5841,7 +5841,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:09.414323+00:00",
       "list_hash": "8faaee43da0db68727ec98a50e94d00b81a739e00fff061c2cd8fa119881ce18",
-      "last_listed_at": "2026-12-10T09:11:22.883346+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.119082+00:00"
     },
     {
       "id": "jg-a0WJ200000CDd3YMAT",
@@ -5890,7 +5890,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:26.001302+00:00",
       "list_hash": "c60eead43ec6844df9942c2af5de62fbf14ed1717d67fd9e4e75e93e1af762e2",
-      "last_listed_at": "2026-12-10T09:11:22.883517+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.119224+00:00"
     },
     {
       "id": "jg-a0WJ200000CDd3OMAT",
@@ -5939,7 +5939,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:16.652190+00:00",
       "list_hash": "c5fc59982952337b2c492a888f6adce847c4b0a20c7d19bedeec47e18b17cda1",
-      "last_listed_at": "2026-12-10T09:11:22.883672+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.119351+00:00"
     },
     {
       "id": "jg-a0WJ200000CDczgMAD",
@@ -5988,7 +5988,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:29.550576+00:00",
       "list_hash": "1fc898471bf40ede69299fddd206287390fc01e60cd2722e615dde58618bb3ff",
-      "last_listed_at": "2026-12-10T09:11:22.883855+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.119477+00:00"
     },
     {
       "id": "jg-a0WJ200000CDczMMAT",
@@ -6038,7 +6038,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:33.247847+00:00",
       "list_hash": "a36c2d455b68092b3f316bcddd8282a3ab62440ea79454724fff680c7e699dbe",
-      "last_listed_at": "2026-12-10T09:11:22.884113+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.119682+00:00"
     },
     {
       "id": "jg-a0WJ200000CDczHMAT",
@@ -6088,7 +6088,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:38.804126+00:00",
       "list_hash": "77011b9eb2a6cdb486f73c1fe19d13e2174eca9b5bb460ec0db9df8112414b1d",
-      "last_listed_at": "2026-12-10T09:11:22.884272+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.119819+00:00"
     },
     {
       "id": "jg-a0WJ200000CDctfMAD",
@@ -6137,7 +6137,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:41.620368+00:00",
       "list_hash": "4fbc877b9cb267dd4c48c9de268819bee3648fbfcbaec0892628175d18c85f65",
-      "last_listed_at": "2026-12-10T09:11:22.884430+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.119951+00:00"
     },
     {
       "id": "jg-a0WJ200000CDcQsMAL",
@@ -6186,7 +6186,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:44.511094+00:00",
       "list_hash": "d8cdf22c871fc99e19972b7fb63f6ea015528abab760144375b9b9dd2e2862b2",
-      "last_listed_at": "2026-12-10T09:11:22.884589+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.120082+00:00"
     },
     {
       "id": "jg-a0WJ200000CDcQOMA1",
@@ -6235,7 +6235,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:45.858586+00:00",
       "list_hash": "9feb4c3605f21668698e6ac5e8b71951766b4d06063433acf296f190e97c7326",
-      "last_listed_at": "2026-12-10T09:11:22.884761+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.120262+00:00"
     },
     {
       "id": "jg-a0WJ200000CDcODMA1",
@@ -6284,7 +6284,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:48.737172+00:00",
       "list_hash": "887c5f69f1f365e3d6439dee074c44159c3795c36f28ee986e2852052ce9db35",
-      "last_listed_at": "2026-12-10T09:11:22.884922+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.120396+00:00"
     },
     {
       "id": "jg-a0WJ200000CDcFAMA1",
@@ -6333,7 +6333,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:51.155106+00:00",
       "list_hash": "7d8fb9bb83736a3522a807f12286510eea6016ad46120122a2b62cd139f12ce7",
-      "last_listed_at": "2026-12-10T09:11:22.885081+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.120528+00:00"
     },
     {
       "id": "jg-a0WJ200000CDc0YMAT",
@@ -6382,7 +6382,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:54.279427+00:00",
       "list_hash": "3e9988247198f625568dcd0df3e9fae17809736ae2e18627ffa4f310a05abe65",
-      "last_listed_at": "2026-12-10T09:11:22.885352+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.120744+00:00"
     },
     {
       "id": "jg-a0WJ200000CDc0OMAT",
@@ -6432,7 +6432,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:56.809384+00:00",
       "list_hash": "ee9635ae63a807a0bbcd995efd75fba9d839a5e2470b40faa08d7be49fdaf250",
-      "last_listed_at": "2026-12-10T09:11:22.885513+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.120874+00:00"
     },
     {
       "id": "jg-a0WJ200000CDbyjMAD",
@@ -6481,7 +6481,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:59.269800+00:00",
       "list_hash": "ce53b50ab99fc6e200475a89e1a1bbdb165f485acc8435b35d343d1b7787dac0",
-      "last_listed_at": "2026-12-10T09:11:22.885673+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.121006+00:00"
     },
     {
       "id": "jg-a0WJ200000CDbq0MAD",
@@ -6530,7 +6530,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:02.803141+00:00",
       "list_hash": "ecc3aaa137e148f162de346425eeed5053ded5d4f8fa7f62ca9ff26509593abc",
-      "last_listed_at": "2026-12-10T09:11:22.885843+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.121182+00:00"
     },
     {
       "id": "jg-a0WJ200000CDbpvMAD",
@@ -6580,7 +6580,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:06.359181+00:00",
       "list_hash": "92c186b9fa3c9264a25d24c94f9d3a77776f973690e78d73eda4f2808116f50e",
-      "last_listed_at": "2026-12-10T09:11:22.886003+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.121314+00:00"
     },
     {
       "id": "jg-a0WJ200000CDbPBMA1",
@@ -6629,7 +6629,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:09.208194+00:00",
       "list_hash": "6c1c82018c4583ef9e7dac51cbc21fd34073ea38329e4707689064804b5c7af1",
-      "last_listed_at": "2026-12-10T09:11:22.886157+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.121441+00:00"
     },
     {
       "id": "jg-a0WJ200000CDb8QMAT",
@@ -6678,7 +6678,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:12.072914+00:00",
       "list_hash": "d7eab7434f86a4d0fde5f3363b94580745cb0e0066bb7a5d65677126877a1dbc",
-      "last_listed_at": "2026-12-10T09:11:22.886409+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.121645+00:00"
     },
     {
       "id": "jg-a0WJ200000CDb6JMAT",
@@ -6776,7 +6776,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:15.789836+00:00",
       "list_hash": "6190dd42815d78ee830f6a3cb2b45df72464f38b7936bedf139aaba16a189b89",
-      "last_listed_at": "2026-12-10T09:11:22.886570+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.121778+00:00"
     },
     {
       "id": "jg-a0WJ200000CDaotMAD",
@@ -6825,7 +6825,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:18.942251+00:00",
       "list_hash": "c0e48dd03a245ff5c0e5eb76bed0986f176383b9c25beca56011a77b1664277e",
-      "last_listed_at": "2026-12-10T09:11:22.886759+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.121930+00:00"
     },
     {
       "id": "jg-a0WJ200000CDaT7MAL",
@@ -6874,7 +6874,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:20.288946+00:00",
       "list_hash": "4b9d944150ff150a5549f74d895efb10a73409ceef8976925903dfa37e8615f2",
-      "last_listed_at": "2026-12-10T09:11:22.886925+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.122063+00:00"
     },
     {
       "id": "jg-a0WJ200000CDaMVMA1",
@@ -6923,7 +6923,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:22.495277+00:00",
       "list_hash": "3ae70cc7120beb3389c036fc0fc1516cd3bd9a090047dc7099fd4eb8ae870582",
-      "last_listed_at": "2026-12-10T09:11:22.887083+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.122204+00:00"
     },
     {
       "id": "jg-a0WJ200000CDaMQMA1",
@@ -6972,7 +6972,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:23.830358+00:00",
       "list_hash": "0e6a5a63b42e95a5dc3208e7e53216aaa847832174a5e7506789ba4931fde510",
-      "last_listed_at": "2026-12-10T09:11:22.887240+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.122334+00:00"
     },
     {
       "id": "jg-a0WJ200000CDaLwMAL",
@@ -7021,7 +7021,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:15:27.956781+00:00",
       "list_hash": "003c735b0c1ba08c3319234cab2a7820138c43d80b5947fa1c831b4c9cf483b6",
-      "last_listed_at": "2026-12-10T09:11:22.887392+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.122461+00:00"
     },
     {
       "id": "jg-a0WJ200000CDa1bMAD",
@@ -7029,7 +7029,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1bMAD",
       "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）",
       "hash": "f5d431a0c26e2437ecc331b52c41faa426664b76469b1e813758046cd189cfa9",
-      "fetched_at": "2026-12-04T10:30:52.132826+00:00",
+      "fetched_at": "2026-12-11T10:46:00.357812+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -7068,9 +7068,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WJ200000CDa1bMAD",
       "data_detail": "full",
-      "api_detail_at": "2026-12-04T10:30:52.132826+00:00",
+      "api_detail_at": "2026-12-11T10:46:00.357812+00:00",
       "list_hash": "3fab4d6254143849624d2302aa8d525db9ad5978e96c03916c8c5892df2316c9",
-      "last_listed_at": "2026-12-10T09:11:22.887644+00:00"
+      "last_listed_at": "2026-12-11T10:46:00.357812+00:00"
     },
     {
       "id": "jg-a0WJ200000CDZzQMAX",
@@ -7119,7 +7119,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:12.390068+00:00",
       "list_hash": "992150ae39403813f7352bc1e1c7da929843f7ab506a943668c7ee92a77377d2",
-      "last_listed_at": "2026-12-10T09:11:22.887816+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.122791+00:00"
     },
     {
       "id": "jg-a0WJ200000CDZDHMA5",
@@ -7168,7 +7168,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:15.533178+00:00",
       "list_hash": "23716ea7aedff0282690a0f2a8c93af93d29144a16c26a38e185c9caf7198466",
-      "last_listed_at": "2026-12-10T09:11:22.887978+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.122924+00:00"
     },
     {
       "id": "jg-a0WJ200000CDZDCMA5",
@@ -7217,7 +7217,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:18.728798+00:00",
       "list_hash": "fee5cc22434d13b3917c55487fee16d5a086ff0c0e495a7e1cd47a952996f6ec",
-      "last_listed_at": "2026-12-10T09:11:22.888136+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.123055+00:00"
     },
     {
       "id": "jg-a0WJ200000CDZ2OMAX",
@@ -7266,7 +7266,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:20.276893+00:00",
       "list_hash": "1cdb2dc293eea030856d95a9ec86ee6fcf1457eb8901709b36ea1182d978ff72",
-      "last_listed_at": "2026-12-10T09:11:22.888288+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.123191+00:00"
     },
     {
       "id": "jg-a0WJ200000CDZ1GMAX",
@@ -7315,7 +7315,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:23.585992+00:00",
       "list_hash": "8cfd1873d475eedc7e0f1a17349dbec6f2e6f6dc3fd5e9aac39eac97913a0b86",
-      "last_listed_at": "2026-12-10T09:11:22.888437+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.123316+00:00"
     },
     {
       "id": "jg-a0WJ200000CDZ04MAH",
@@ -7364,7 +7364,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:41.345396+00:00",
       "list_hash": "854a4108a48c5c38ab0c1a3ad791400212d31e2d2a02bad5d9f8536c4c431592",
-      "last_listed_at": "2026-12-10T09:11:22.888682+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.123515+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYzVMAX",
@@ -7413,7 +7413,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:44.718650+00:00",
       "list_hash": "fbb6b22a6c16c1a54fc47cba13f1cb369c87955d8cafa8a661563f0dc02081af",
-      "last_listed_at": "2026-12-10T09:11:22.888855+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.123648+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYzQMAX",
@@ -7462,7 +7462,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:48.145601+00:00",
       "list_hash": "c43728905e52b8d35cde35558d0b0829a66ff8ac02f0a8791b37a1d45fff64fb",
-      "last_listed_at": "2026-12-10T09:11:22.889019+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.123782+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYvnMAH",
@@ -7511,7 +7511,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:51.263970+00:00",
       "list_hash": "098343984302869a5797340f030e80e943eadcbe32c5623f8d649309933f6485",
-      "last_listed_at": "2026-12-10T09:11:22.889176+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.123912+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYviMAH",
@@ -7560,7 +7560,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:54.536527+00:00",
       "list_hash": "b178099885f58275bf8fd8a5cd9a557b5ce9a3b847f55983c2ce72a5ae777261",
-      "last_listed_at": "2026-12-10T09:11:22.889360+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.124040+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYurMAH",
@@ -7609,7 +7609,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:57.637835+00:00",
       "list_hash": "6efca28a5f7eae2674b298ee6096379ee5b1755494ead792bb56af6267dbbc51",
-      "last_listed_at": "2026-12-10T09:11:22.889553+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.124176+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYumMAH",
@@ -7658,7 +7658,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:00.066697+00:00",
       "list_hash": "760b185931f1f66f88a369dca5e6d78795cc69e518be40781b63770a7d75233d",
-      "last_listed_at": "2026-12-10T09:11:22.889829+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.124374+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYuhMAH",
@@ -7707,7 +7707,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:02.965404+00:00",
       "list_hash": "ecd99fa0e7905a54b4386a60cbe059aa71cebe6d8b1bb1587b7bd479744c54f9",
-      "last_listed_at": "2026-12-10T09:11:22.889998+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.124504+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYucMAH",
@@ -7756,7 +7756,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:05.833124+00:00",
       "list_hash": "76e5d1f2281e4a282ad690227e747484b4c88e19ddc79f8061c27b94dd39f1a6",
-      "last_listed_at": "2026-12-10T09:11:22.890157+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.124634+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYuXMAX",
@@ -7805,7 +7805,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:08.824618+00:00",
       "list_hash": "433431e85a8208e13727dbcd0fbdfd8d3cf1209ee2ec25db46ac03c2176bd68f",
-      "last_listed_at": "2026-12-10T09:11:22.890313+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.124761+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYuSMAX",
@@ -7854,7 +7854,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:11.773138+00:00",
       "list_hash": "3b00586b5bfe90b436db83edc324e9f5a4669520dbac5057873e6ed363028f4e",
-      "last_listed_at": "2026-12-10T09:11:22.890470+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.124890+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYuIMAX",
@@ -7903,7 +7903,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:14.636256+00:00",
       "list_hash": "4e3a91c7ec811b5948a1ea3ad2c7cc27d08f9397909e8052e46fbec9792100da",
-      "last_listed_at": "2026-12-10T09:11:22.890626+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125015+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYu3MAH",
@@ -7952,7 +7952,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:17.675715+00:00",
       "list_hash": "e64848627c3f05aad0ea5760deeaf266d37a59c089594487d5bae42e8b893a3a",
-      "last_listed_at": "2026-12-10T09:11:22.890796+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125148+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYq2MAH",
@@ -8002,7 +8002,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:19.986967+00:00",
       "list_hash": "21e72d3b849587e5307be5dddcf2cba7d36814210209b40ecce29069626d5ccd",
-      "last_listed_at": "2026-12-10T09:11:22.891050+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125347+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYlTMAX",
@@ -8051,7 +8051,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:29.153903+00:00",
       "list_hash": "393adf7e65249526869c0f10b3044e1e9079b06bf68f155a5f8bd71491eb258e",
-      "last_listed_at": "2026-12-10T09:11:22.891205+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125474+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYkHMAX",
@@ -8101,7 +8101,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:26.995508+00:00",
       "list_hash": "10e9e8bbd91946a0797bb05bda741c5755500e64def53bc0bbef9b8f50fcbe4d",
-      "last_listed_at": "2026-12-10T09:11:22.891363+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125607+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYkCMAX",
@@ -8151,7 +8151,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:09.096313+00:00",
       "list_hash": "8bc0acbfed3cc8e574627251e2f94d6d1ba2bf2c0f9de1a70581276feda223f8",
-      "last_listed_at": "2026-12-10T09:11:22.891520+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125738+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYk0MAH",
@@ -8200,7 +8200,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:30.487553+00:00",
       "list_hash": "91ff22e1879a5f6415f95e91b9d25653ceb766453148de84514a78f1211a2abf",
-      "last_listed_at": "2026-12-10T09:11:22.891675+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125867+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYjRMAX",
@@ -8249,7 +8249,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:34.190378+00:00",
       "list_hash": "c8f7d52d55f80e54c18836f7ad9d06fb67aa7363833fda80d35743cb8b0d592c",
-      "last_listed_at": "2026-12-10T09:11:22.891843+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.125993+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYiwMAH",
@@ -8298,7 +8298,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:58:37.889351+00:00",
       "list_hash": "58b5bf5aaf9325eb43f28286992a119a50abb93750216833616c3c1b295265ca",
-      "last_listed_at": "2026-12-10T09:11:22.892090+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.126199+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYimMAH",
@@ -8347,7 +8347,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:30.700213+00:00",
       "list_hash": "02de30888cf723d9e46cc34b37d9ef035989e6dd76a9676e6a76da8116f2b56f",
-      "last_listed_at": "2026-12-10T09:11:22.892250+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.126335+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYbNMAX",
@@ -8402,7 +8402,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:05.575715+00:00",
       "list_hash": "f677a8e54b5d74b93ce66a2be3d88a63674ed5dc719bf5b23b7f8f264a4ea058",
-      "last_listed_at": "2026-12-10T09:11:22.892406+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.126466+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYaFMAX",
@@ -8451,7 +8451,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:06.940173+00:00",
       "list_hash": "86f35d3481d630cf8fc71587c9580a7417e8cf6f95a3ca694351ffe7cb4c9743",
-      "last_listed_at": "2026-12-10T09:11:22.892561+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.126594+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYSUMA5",
@@ -8500,7 +8500,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:08.983598+00:00",
       "list_hash": "74907c5660c7c4804e5fcd8ff1ffb6b9bc3490fa598c3093b89b4586c0bb637b",
-      "last_listed_at": "2026-12-10T09:11:22.892747+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.126725+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYSPMA5",
@@ -8549,7 +8549,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:10.330981+00:00",
       "list_hash": "18a6d170d1ffa133e2f02a7ac4e6cdf7fe5b7d2b048ff4ab9ff439b857c119d0",
-      "last_listed_at": "2026-12-10T09:11:22.892905+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.126854+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYSKMA5",
@@ -8598,7 +8598,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:12.647960+00:00",
       "list_hash": "63f1836cb478434de4c99e11c95efbaabb020edd713dd316f3e4dd236b6d8d46",
-      "last_listed_at": "2026-12-10T09:11:22.893058+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.126982+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYSFMA5",
@@ -8647,7 +8647,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:13.986779+00:00",
       "list_hash": "986b3770180361e8bef0640cac5cdd93cfb11c1dc9848206d3d1f5cc38b9acb4",
-      "last_listed_at": "2026-12-10T09:11:22.893310+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.127189+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYSAMA5",
@@ -8696,7 +8696,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:17.995486+00:00",
       "list_hash": "998d2ccda182e0e5cb513238b252c46af540ae9a7f6fee575f16dece2871aee5",
-      "last_listed_at": "2026-12-10T09:11:22.893464+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.127314+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYEGMA5",
@@ -9021,7 +9021,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:20.997011+00:00",
       "list_hash": "6237918f50c38e1686089f33ceae2865a7b2103506debbc7238fe972d85171ce",
-      "last_listed_at": "2026-12-10T09:11:22.893617+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.127442+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYDcMAP",
@@ -9070,7 +9070,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:33.587618+00:00",
       "list_hash": "98047b1ae571e02669571204bf482116dabde76cbe39ce9bf6efadddd911a8d5",
-      "last_listed_at": "2026-12-10T09:11:33.587618+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.127567+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYC7MAP",
@@ -9121,7 +9121,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:24.051838+00:00",
       "list_hash": "4c31cc693ff38dbde9776273e2cf2a934f2a131891ba1b545175b1978e58c9d8",
-      "last_listed_at": "2026-12-10T09:11:22.893940+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.127694+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYBxMAP",
@@ -9170,7 +9170,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:25.387655+00:00",
       "list_hash": "49e08dba281f6ba7293725ed225ebe39d2160f3278df33447c0c6161bbe9eca6",
-      "last_listed_at": "2026-12-10T09:11:22.894091+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.127820+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY9BMAX",
@@ -9219,7 +9219,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:27.735567+00:00",
       "list_hash": "8a5ab563932adbaaec1a6a116cd3886a82867ee27b66195a1f625469b0ec9f32",
-      "last_listed_at": "2026-12-10T09:11:22.894332+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128015+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY96MAH",
@@ -9268,7 +9268,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:30.318942+00:00",
       "list_hash": "34206569091f191e0d92f4020903656811449a08d8ea8a2657473cfdf512fe73",
-      "last_listed_at": "2026-12-10T09:11:22.894489+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128156+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY91MAH",
@@ -9317,7 +9317,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:32.764794+00:00",
       "list_hash": "aee43cfa791f94e995d4262fff5819864c6b6b1014ae2d9655fa0f7e581aa4b6",
-      "last_listed_at": "2026-12-10T09:11:22.894644+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128286+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY89MAH",
@@ -9366,7 +9366,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:35.145677+00:00",
       "list_hash": "074214d45b62863c0206284954786b98dcf81e8cd5c4f27854a44e8435683856",
-      "last_listed_at": "2026-12-10T09:11:22.894810+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128417+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY8DMAX",
@@ -9415,7 +9415,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:37.606861+00:00",
       "list_hash": "990c28a539977b9fab76153ca485ed6ada643fb5f056613ba4675efd96fb7dd9",
-      "last_listed_at": "2026-12-10T09:11:22.894962+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128545+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY88MAH",
@@ -9464,7 +9464,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:40.055928+00:00",
       "list_hash": "932c2f71472c4c9764ed01336d6b652a879d066cb38d07d57123908579529abf",
-      "last_listed_at": "2026-12-10T09:11:22.895112+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128673+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY7yMAH",
@@ -9513,7 +9513,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:42.395627+00:00",
       "list_hash": "bfcb862352b650ed0cb9f4420de73bbf999f961b4105ccd6961c9241460a1ada",
-      "last_listed_at": "2026-12-10T09:11:22.895262+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128801+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY7tMAH",
@@ -9562,7 +9562,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:44.735883+00:00",
       "list_hash": "58b080decfee7590ed2d8dc42bcbaaa961ab48d64d5ed70df3c23f662f69b287",
-      "last_listed_at": "2026-12-10T09:11:22.895502+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.128998+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY7KMAX",
@@ -9611,7 +9611,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:46.077788+00:00",
       "list_hash": "f73732937ba6deca14357289643cd8351346d347b081743a13d5c20e62abae70",
-      "last_listed_at": "2026-12-10T09:11:22.895655+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.129134+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY6KMAX",
@@ -9660,7 +9660,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:48.752303+00:00",
       "list_hash": "0d3ef7f756afbb19e2aa5de18107dff9d818983d68edc08ba6bc10dc1485ef03",
-      "last_listed_at": "2026-12-10T09:11:22.895822+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.129265+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY5GMAX",
@@ -9709,7 +9709,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:50.084290+00:00",
       "list_hash": "3d8ab79f43bf6fd60246f2b5af23ec39e316db2d3e3609a303ee5f1315fac5b9",
-      "last_listed_at": "2026-12-10T09:11:22.895975+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.129390+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY4mMAH",
@@ -9758,7 +9758,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:51.426565+00:00",
       "list_hash": "5d2b4da99b8b0f0ad5bd8daba774b9a0652fe8e35fa1c1600b53a22040a3d1e7",
-      "last_listed_at": "2026-12-10T09:11:22.896129+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.129517+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXscMAH",
@@ -9807,7 +9807,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:52.768997+00:00",
       "list_hash": "15b078c5a206a0cb1b71a45d0a927aec4ed2d7ee34a4d01f45b9ec96bdc25265",
-      "last_listed_at": "2026-12-10T09:11:22.896281+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.129645+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXmVMAX",
@@ -9856,7 +9856,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:55.011875+00:00",
       "list_hash": "20ba8a157b103b87262178e63624414e0c471e8bd1fdaf12b6929ec47eefd9c7",
-      "last_listed_at": "2026-12-10T09:11:22.896539+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.129870+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXRpMAP",
@@ -9906,7 +9906,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:57.826346+00:00",
       "list_hash": "aa83f0446e62f41b8ccb7a65be3617016243f4a2f91d553874c48942977c4fd0",
-      "last_listed_at": "2026-12-10T09:11:22.896694+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130002+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXORMA5",
@@ -9955,7 +9955,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:58.212345+00:00",
       "list_hash": "5daaab00f733389b13db03fc0308b7b1debeee502641bb9cee8466401886be3a",
-      "last_listed_at": "2026-12-10T09:11:58.212345+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.133110+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXK4MAP",
@@ -10004,7 +10004,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:18:59.168012+00:00",
       "list_hash": "0167b02be2e6a3b42a93da24d2200c63ca3b7caec7dc1618b8a644fe1648d517",
-      "last_listed_at": "2026-12-10T09:11:22.896881+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130153+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXFjMAP",
@@ -10053,7 +10053,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:19:02.333272+00:00",
       "list_hash": "13ec61d5abaa2e5e4cfa9f58535f6e4eb62f3409a7137761fd6822e801fa3797",
-      "last_listed_at": "2026-12-10T09:11:22.897037+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130282+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXFiMAP",
@@ -10103,7 +10103,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:26.320933+00:00",
       "list_hash": "09db03b6e9b57b3b62b55777553db58649fb5ccbaca37e80a494927be9c4a813",
-      "last_listed_at": "2026-12-10T09:11:26.320933+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130409+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXFhMAP",
@@ -10153,7 +10153,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:27.695573+00:00",
       "list_hash": "c84058e39ca2a21b08b5b1860b3ad16b5275c6f51c6164d457f7a0886935208f",
-      "last_listed_at": "2026-12-10T09:11:27.695573+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130534+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXFgMAP",
@@ -10203,7 +10203,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:29.109165+00:00",
       "list_hash": "f383fc98d0f6c30184af144756baa7318d7ba64a08f177c9f42f11c1c3364d6f",
-      "last_listed_at": "2026-12-10T09:11:29.109165+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130663+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXFfMAP",
@@ -10253,7 +10253,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-09T05:19:03.679073+00:00",
       "list_hash": "01e4e0fed7bae6848f5e2ee1033bc80922fd882e0eba5159f99bf3bdbcbb9fe9",
-      "last_listed_at": "2026-12-10T09:11:22.897760+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130861+00:00"
     },
     {
       "id": "jg-a0WJ200000CDXENMA5",
@@ -10304,7 +10304,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:46.068291+00:00",
       "list_hash": "b76037417d935da4aa290e95db6a03f0feac2c4bfd608c597d9af4c6aa0544f7",
-      "last_listed_at": "2026-12-10T09:11:46.068291+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.130995+00:00"
     },
     {
       "id": "jg-a0WJ200000CDWZ9MAP",
@@ -10353,7 +10353,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:30.748550+00:00",
       "list_hash": "d1d126c7f616e9875663cc99b4f03a73b07998b05cfd952a44a1f13253e6e89c",
-      "last_listed_at": "2026-12-10T09:11:30.748550+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.131130+00:00"
     },
     {
       "id": "jg-a0WJ200000CDVkeMAH",
@@ -10402,7 +10402,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:23.470190+00:00",
       "list_hash": "dcadbe3bc5519f84f7b505d3b8b29edd84171402ff5b3bc757c364fd5e5a3bae",
-      "last_listed_at": "2026-12-10T09:11:22.900022+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.132701+00:00"
     },
     {
       "id": "jg-a0WJ200000CDTzMMAX",
@@ -10451,7 +10451,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:32.203690+00:00",
       "list_hash": "f26ab5a18f521c3feb742d591b5f446b9cb166c4f085eb87cefa20c489321e0c",
-      "last_listed_at": "2026-12-10T09:11:32.203690+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.131260+00:00"
     },
     {
       "id": "jg-a0WJ200000CDQEJMA5",
@@ -10500,7 +10500,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:36.363198+00:00",
       "list_hash": "39c46976cdb65902467eaaf437fe2ffd826e53fbb373c78b3227e6e5f69e94d3",
-      "last_listed_at": "2026-12-10T09:11:36.363198+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.131388+00:00"
     },
     {
       "id": "jg-a0WJ200000CDPyeMAH",
@@ -10549,7 +10549,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:37.769347+00:00",
       "list_hash": "56df4675a0972037f0bf32a2bff4496566a905fd5698f2a1fd59a93280d828e6",
-      "last_listed_at": "2026-12-10T09:11:37.769347+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.131513+00:00"
     },
     {
       "id": "jg-a0WJ200000CDPbMMAX",
@@ -10598,7 +10598,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:39.148181+00:00",
       "list_hash": "b9131d4319b676e23cc098951424c4a8454df2556c7bc64ede6a9ecca7e0dce6",
-      "last_listed_at": "2026-12-10T09:11:39.148181+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.131707+00:00"
     },
     {
       "id": "jg-a0WJ200000CDOuuMAH",
@@ -10647,7 +10647,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:41.077600+00:00",
       "list_hash": "431b704d2ee4faf4192b292f97d196fc0733c9e18cc4b1b93914dfddbdce41ad",
-      "last_listed_at": "2026-12-10T09:11:41.077600+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.131838+00:00"
     },
     {
       "id": "jg-a0WJ200000CDOsKMAX",
@@ -10698,7 +10698,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:42.456392+00:00",
       "list_hash": "2b02b644151ca4bad89a6e912ef708f2f004be063d05dc4a387c65c5792ffe5a",
-      "last_listed_at": "2026-12-10T09:11:42.456392+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.131969+00:00"
     },
     {
       "id": "jg-a0WJ200000CDO8eMAH",
@@ -10706,7 +10706,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDO8eMAH",
       "title": "交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（二次公募）",
       "hash": "e6c48c0572d6f86de45fc351f3eac40e470821cc1cf574dddc3f88a6d12d15d1",
-      "fetched_at": "2026-12-05T02:45:37.904222+00:00",
+      "fetched_at": "2026-12-11T10:46:18.952322+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -10745,9 +10745,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WJ200000CDO8eMAH",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:45:37.904222+00:00",
+      "api_detail_at": "2026-12-11T10:46:18.952322+00:00",
       "list_hash": "775246c65248d3e3fa2248900562b5eaa419b69d19047be6d2db50344e72c074",
-      "last_listed_at": "2026-12-10T09:11:22.899288+00:00"
+      "last_listed_at": "2026-12-11T10:46:18.952322+00:00"
     },
     {
       "id": "jg-a0WJ200000CDNDnMAP",
@@ -10798,7 +10798,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:48.814000+00:00",
       "list_hash": "e8fd6c8bdb96d0019aeca646a5bf04cd2b18cbd9fb4e580e66804aa0cd203702",
-      "last_listed_at": "2026-12-10T09:11:48.814000+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.132248+00:00"
     },
     {
       "id": "jg-a0WJ200000CDL8JMAX",
@@ -10847,7 +10847,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:50.458224+00:00",
       "list_hash": "3ca8d6587b3fc4f6d1e6a39f8c4559d45a44d5ffcd4b5adefa15fafaf16037ab",
-      "last_listed_at": "2026-12-10T09:11:50.458224+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.132374+00:00"
     },
     {
       "id": "jg-a0WJ2000000qhOQMAY",
@@ -10896,7 +10896,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:53.748360+00:00",
       "list_hash": "232329430eb453f1be0415f266e68e05556d2348adcad9a9dd62143769cf13bc",
-      "last_listed_at": "2026-12-10T09:11:53.748360+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.132839+00:00"
     },
     {
       "id": "jg-a0W5h00000UaiqSEAR",
@@ -10945,7 +10945,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:55.116044+00:00",
       "list_hash": "6201b4e471fcf121e925f7fdfa09fbcf88af2ccfdd7705ad59bce145a792ac21",
-      "last_listed_at": "2026-12-10T09:11:55.116044+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.132969+00:00"
     },
     {
       "id": "jg-a0W5h00000UbU66EAF",
@@ -10994,7 +10994,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:59.599228+00:00",
       "list_hash": "0f67a2afe278ad673ceff636962c2a482f0ff630f12961f208d71e0ed95177b5",
-      "last_listed_at": "2026-12-10T09:11:59.599228+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.133246+00:00"
     },
     {
       "id": "jg-a0WJ200000CDX4vMAH",
@@ -11043,7 +11043,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:00.998545+00:00",
       "list_hash": "1251bd73f3eb853b03107c289af36a4e4eab230e1adca300486199c361a65e1f",
-      "last_listed_at": "2026-12-10T09:12:00.998545+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.133374+00:00"
     },
     {
       "id": "jg-a0WJ200000CDY72MAH",
@@ -11092,7 +11092,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:03.641948+00:00",
       "list_hash": "bd9e49c1419a35cbc3c0a34791575e57dde4393a8ab7d2776225f8ba5c0eb384",
-      "last_listed_at": "2026-12-10T09:12:03.641948+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.133581+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdjfMAD",
@@ -11142,7 +11142,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:05.009643+00:00",
       "list_hash": "75d9902b84b25f062b0f3762aae697b9839c67ff8684b460b0bf725b3a39acab",
-      "last_listed_at": "2026-12-10T09:12:05.009643+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.133718+00:00"
     },
     {
       "id": "jg-a0W5h00000GMgXBEA1",
@@ -11191,7 +11191,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:06.385979+00:00",
       "list_hash": "24d91c939479e60cb5f5d4e17b539e4269a7dca991394e718e0f766d1c30b4df",
-      "last_listed_at": "2026-12-10T09:12:06.385979+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.133854+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYcpMAH",
@@ -11240,7 +11240,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:09.635845+00:00",
       "list_hash": "3c70cb7eb0b85e370ecb6ab99576417991b17fb16dcfe7f3790d837ae256362d",
-      "last_listed_at": "2026-12-10T09:12:09.635845+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.133986+00:00"
     },
     {
       "id": "jg-a0WJ200000CDcfDMAT",
@@ -11289,7 +11289,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:13.198532+00:00",
       "list_hash": "f1c7ef0855960dbe8c74a8e1524f93a722b95e7352eb9e93068362e432cd8c1b",
-      "last_listed_at": "2026-12-10T09:12:13.198532+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.134123+00:00"
     },
     {
       "id": "jg-a0WJ200000CDa1gMAD",
@@ -11340,7 +11340,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:18.275087+00:00",
       "list_hash": "726712c8a8c1f04aaa41dbf70e1358d6cfd69d4b224481bc5c94bca608fd6eb7",
-      "last_listed_at": "2026-12-10T09:11:22.901894+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.134256+00:00"
     },
     {
       "id": "jg-a0WJ200000CDKZFMA5",
@@ -11389,7 +11389,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:52.368892+00:00",
       "list_hash": "3ed6485f60c1aebd00e264ff77871d8bebc6516f451a3e8b83ce918e36ba2267",
-      "last_listed_at": "2026-12-10T09:11:52.368892+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.132501+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeSJMA1",
@@ -11440,7 +11440,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:53.555073+00:00",
       "list_hash": "1a947a61792f6e77bfa59f8e2daa49ccf30936ff2a7847d700461580d25049bd",
-      "last_listed_at": "2026-12-10T09:11:22.876791+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.113845+00:00"
     },
     {
       "id": "jg-a0WJ200000CDHQZMA5",
@@ -11489,7 +11489,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:17.451576+00:00",
       "list_hash": "753fa7cf144f99c585e6e09437718a6f6252d9cae31331ba13ed9d64a3539784",
-      "last_listed_at": "2026-12-10T09:12:17.451576+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.134462+00:00"
     },
     {
       "id": "jg-a0WJ200000CDJWIMA5",
@@ -11538,7 +11538,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:18.952085+00:00",
       "list_hash": "4603ff8f294f5a5882be1e276d1975c8422de93cf0d162212fa570abd1fb6ba3",
-      "last_listed_at": "2026-12-10T09:12:18.952085+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.134596+00:00"
     },
     {
       "id": "jg-a0W2x000007Cos5EAC",
@@ -11587,7 +11587,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:25.010078+00:00",
       "list_hash": "842f7ce7216cd7d24bf0aef3ede23ea53583e41aeb082ec264a14593a3d6e271",
-      "last_listed_at": "2026-12-10T09:11:22.902475+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.134735+00:00"
     },
     {
       "id": "jg-a0WJ200000CDeRiMAL",
@@ -11636,7 +11636,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:12:20.436572+00:00",
       "list_hash": "1e3b3b0773a930845d3fe5036e2d66a7e218ad8ea6070a5235c94552b17d35d5",
-      "last_listed_at": "2026-12-10T09:12:20.436572+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.134866+00:00"
     },
     {
       "id": "jg-a0WJ200000CDe6UMAT",
@@ -11644,7 +11644,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6UMAT",
       "title": "【高知】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
       "hash": "d5eb84c7fcce5082ac8965ef1698d69e0c41c5ffa3b1484fd9b9556bff4f8fa3",
-      "fetched_at": "2026-12-04T10:30:46.652029+00:00",
+      "fetched_at": "2026-12-11T10:45:54.112881+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -11683,9 +11683,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WJ200000CDe6UMAT",
       "data_detail": "full",
-      "api_detail_at": "2026-12-04T10:30:46.652029+00:00",
+      "api_detail_at": "2026-12-11T10:45:54.112881+00:00",
       "list_hash": "335024c2639abf14ebe5c358bed9fdc955c00df1bbcfca84ae757baaffa3cab5",
-      "last_listed_at": "2026-12-10T09:11:22.902791+00:00"
+      "last_listed_at": "2026-12-11T10:45:54.112881+00:00"
     },
     {
       "id": "jg-a0WJ200000CDdjkMAD",
@@ -11693,7 +11693,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdjkMAD",
       "title": "令和8年度地熱発電の資源量調査事業費助成金交付事業_第3回",
       "hash": "c2a6a6fb938bca7285ab16ebc9873933967771f45437f0a792219b788d8e7b64",
-      "fetched_at": "2026-12-04T10:30:48.044008+00:00",
+      "fetched_at": "2026-12-11T10:45:55.662554+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -11732,9 +11732,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WJ200000CDdjkMAD",
       "data_detail": "full",
-      "api_detail_at": "2026-12-04T10:30:48.044008+00:00",
+      "api_detail_at": "2026-12-11T10:45:55.662554+00:00",
       "list_hash": "63de420dba61f2d00ee5cd15e8fe548d34a9b7fe4dcb83091656070d65ee79d1",
-      "last_listed_at": "2026-12-10T09:11:22.902944+00:00"
+      "last_listed_at": "2026-12-11T10:45:55.662554+00:00"
     },
     {
       "id": "jg-a0WJ200000CDYDCMA5",
@@ -11742,7 +11742,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYDCMA5",
       "title": "【農林水産省】中山間地域所得確保推進事業",
       "hash": "246be1a53382c1fd5a4bbf85a4c0f503dbd7cc92055e1cfb0b4fb3007204c989",
-      "fetched_at": "2026-12-05T02:46:19.295983+00:00",
+      "fetched_at": "2026-12-11T10:46:57.831201+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -11782,9 +11782,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WJ200000CDYDCMA5",
       "data_detail": "full",
-      "api_detail_at": "2026-12-05T02:46:19.295983+00:00",
+      "api_detail_at": "2026-12-11T10:46:57.831201+00:00",
       "list_hash": "661aab80bf03dbd045c05498ec4cd57e13e10075b5e4ea41ba5f2888c0d38b7e",
-      "last_listed_at": "2026-12-10T09:11:22.903097+00:00"
+      "last_listed_at": "2026-12-11T10:46:57.831201+00:00"
     },
     {
       "id": "2dd12e887b64ab90",
@@ -11797,7 +11797,7 @@
         "住まい"
       ],
       "source_updated_at": "更新日：2026年4月1日更新",
-      "fetched_at": "2026-12-03T20:52:50.739057+00:00",
+      "fetched_at": "2026-12-11T10:48:27.709131+00:00",
       "hash": "105fa92fc3c1b9a8248269845bbc47edeea63cec6c0ca29560798174b53d02cf",
       "pdfs": [
         {
@@ -11825,7 +11825,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "105fa92fc3c1b9a8248269845bbc47edeea63cec6c0ca29560798174b53d02cf",
-        "fetched_at": "2026-12-03T20:52:50.739057+00:00",
+        "fetched_at": "2026-12-11T10:48:27.709131+00:00",
         "sections": [
           {
             "heading": "令和8年度の申請期間について​",
@@ -12842,7 +12842,7 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCrMAP",
       "title": "【内閣府】地方創生に資する利子補給制度（金融支援）",
       "hash": "31496b87d9085169eac975d4f8e2326cd7b15a480ed6214aa5273156093a0889",
-      "fetched_at": "2026-12-04T10:30:49.395011+00:00",
+      "fetched_at": "2026-12-11T10:45:57.237484+00:00",
       "source_updated_at": null,
       "source_id": "jgrants",
       "source_name": "Jグランツ（デジタル庁）",
@@ -12883,9 +12883,9 @@
       "evidence": [],
       "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WJ200000CDYCrMAP",
       "data_detail": "full",
-      "api_detail_at": "2026-12-04T10:30:49.395011+00:00",
+      "api_detail_at": "2026-12-11T10:45:57.237484+00:00",
       "list_hash": "c51a8801268c9aa2f6dc5754ac6224641f835f1aac245e6c474725c0eb61fda4",
-      "last_listed_at": "2026-12-10T09:11:22.903341+00:00"
+      "last_listed_at": "2026-12-11T10:45:57.237484+00:00"
     },
     {
       "id": "4801fa80bb7c5070",
@@ -13041,7 +13041,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:12:48.345910+00:00",
+      "fetched_at": "2026-12-11T10:47:25.414181+00:00",
       "hash": "40295bc8e611da339a2a5e9f3b0e64fe011700916e4b1784fa3ad79215ae632a",
       "pdfs": [
         {
@@ -13077,7 +13077,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "40295bc8e611da339a2a5e9f3b0e64fe011700916e4b1784fa3ad79215ae632a",
-        "fetched_at": "2026-12-10T09:12:48.345910+00:00",
+        "fetched_at": "2026-12-11T10:47:25.414181+00:00",
         "sections": [
           {
             "heading": "募集期間",
@@ -13122,7 +13122,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:12:53.938688+00:00",
+      "fetched_at": "2026-12-11T10:47:32.644413+00:00",
       "hash": "f7a91eb15ad809229c3b2697ff53a67ca77eb710c70807c6874240e6078ca9df",
       "pdfs": [
         {
@@ -13158,7 +13158,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "f7a91eb15ad809229c3b2697ff53a67ca77eb710c70807c6874240e6078ca9df",
-        "fetched_at": "2026-12-10T09:12:53.938688+00:00",
+        "fetched_at": "2026-12-11T10:47:32.644413+00:00",
         "sections": [
           {
             "heading": "補助制度概要",
@@ -13449,7 +13449,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:12:59.136442+00:00",
+      "fetched_at": "2026-12-11T10:47:40.017575+00:00",
       "hash": "72cf5bd3ad5a6b1406185378c40ac9324cf9d6060156e562f104026cb1098de1",
       "pdfs": [
         {
@@ -13513,7 +13513,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "72cf5bd3ad5a6b1406185378c40ac9324cf9d6060156e562f104026cb1098de1",
-        "fetched_at": "2026-12-10T09:12:59.136442+00:00",
+        "fetched_at": "2026-12-11T10:47:40.017575+00:00",
         "sections": [
           {
             "heading": "電力・ガス・食料品等の価格高騰によって実質的な賃金が減少している中、給与等の増額を行う県内中小企業者等のデジタル技術への投資を通じた生産性を向上させる取り組みを支援します。",
@@ -13617,7 +13617,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:04.362268+00:00",
+      "fetched_at": "2026-12-11T10:47:46.639754+00:00",
       "hash": "10c2039b21e6e06ca6d885c5c621850c0b31f3cb33dd373629ce77c6cb545dd3",
       "pdfs": [
         {
@@ -13669,7 +13669,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "10c2039b21e6e06ca6d885c5c621850c0b31f3cb33dd373629ce77c6cb545dd3",
-        "fetched_at": "2026-12-10T09:13:04.362268+00:00",
+        "fetched_at": "2026-12-11T10:47:46.639754+00:00",
         "sections": [
           {
             "heading": "２．補助対象者について",
@@ -13894,7 +13894,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:07.851725+00:00",
+      "fetched_at": "2026-12-11T10:47:51.509609+00:00",
       "hash": "2264fcabf96107538e5d89b3b550ab3d1e0551c8fed5c171737eacf6e1f45785",
       "pdfs": [
         {
@@ -13946,7 +13946,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "2264fcabf96107538e5d89b3b550ab3d1e0551c8fed5c171737eacf6e1f45785",
-        "fetched_at": "2026-12-10T09:13:07.851725+00:00",
+        "fetched_at": "2026-12-11T10:47:51.509609+00:00",
         "sections": [
           {
             "heading": "本補助金には、「再構築枠」と「一般枠」の２つの補助メニューがあります。同一事業者が同時に両方の枠に申請することはできませんので、いずれか１つに申請してください。",
@@ -14078,7 +14078,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:10.851286+00:00",
+      "fetched_at": "2026-12-11T10:47:55.991076+00:00",
       "hash": "62254db4803d9d51c483282fc1e7b547d2776e701d0bc402500eb23af2ed863b",
       "pdfs": [],
       "review_state": "pending",
@@ -14097,7 +14097,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "62254db4803d9d51c483282fc1e7b547d2776e701d0bc402500eb23af2ed863b",
-        "fetched_at": "2026-12-10T09:13:10.851286+00:00",
+        "fetched_at": "2026-12-11T10:47:55.991076+00:00",
         "sections": [
           {
             "heading": "製造業を対象に、中小企業者等が行う「生産性の向上や業務の効率化をめざした設備投資」を支援します",
@@ -14211,7 +14211,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:12.355596+00:00",
+      "fetched_at": "2026-12-11T10:47:58.260072+00:00",
       "hash": "84018d85f5fa325aefb5323b6ec91bf11dcc74f0b1166fa3b6e6f6d5f9f01a38",
       "pdfs": [
         {
@@ -14243,7 +14243,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "84018d85f5fa325aefb5323b6ec91bf11dcc74f0b1166fa3b6e6f6d5f9f01a38",
-        "fetched_at": "2026-12-10T09:13:12.355596+00:00",
+        "fetched_at": "2026-12-11T10:47:58.260072+00:00",
         "sections": [
           {
             "heading": "補助対象者",
@@ -14290,7 +14290,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-10T09:13:14.084293+00:00",
+      "fetched_at": "2026-12-11T10:48:00.141598+00:00",
       "hash": "c4c4239f1f648fcf9860a449f119be63a8d24454d51aa8290a105ad81cd2149e",
       "pdfs": [
         {
@@ -14322,7 +14322,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c4c4239f1f648fcf9860a449f119be63a8d24454d51aa8290a105ad81cd2149e",
-        "fetched_at": "2026-12-10T09:13:14.084293+00:00",
+        "fetched_at": "2026-12-11T10:48:00.141598+00:00",
         "sections": [
           {
             "heading": "補助対象者",
@@ -14646,7 +14646,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2025年04月02日",
-      "fetched_at": "2026-12-08T07:00:44.937641+00:00",
+      "fetched_at": "2026-12-11T10:47:52.481737+00:00",
       "hash": "cc97e10b8ff2e70dd1177540dc670826c544edd48a6d23bce5a29c3e31810572",
       "pdfs": [
         {
@@ -14674,7 +14674,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "cc97e10b8ff2e70dd1177540dc670826c544edd48a6d23bce5a29c3e31810572",
-        "fetched_at": "2026-12-08T07:00:44.937641+00:00",
+        "fetched_at": "2026-12-11T10:47:52.481737+00:00",
         "sections": [
           {
             "heading": "対象事業者",
@@ -14709,7 +14709,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2024年03月27日",
-      "fetched_at": "2026-12-08T07:00:54.149829+00:00",
+      "fetched_at": "2026-12-11T10:48:05.195472+00:00",
       "hash": "20f35129676bea34dabffd54fe7548f2624dd733f8c8207512eaef1a2386639e",
       "pdfs": [],
       "review_state": "pending",
@@ -14728,7 +14728,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "20f35129676bea34dabffd54fe7548f2624dd733f8c8207512eaef1a2386639e",
-        "fetched_at": "2026-12-08T07:00:54.149829+00:00",
+        "fetched_at": "2026-12-11T10:48:05.195472+00:00",
         "sections": []
       },
       "keywords": [
@@ -14747,7 +14747,7 @@
         "地域・防災"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-08T07:01:32.438668+00:00",
+      "fetched_at": "2026-12-11T10:48:42.577388+00:00",
       "hash": "e1f774e1920776f5ac83aa5533e1c103271bc52c0cb64ecc6f4973e0c2133433",
       "pdfs": [
         {
@@ -14783,7 +14783,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "e1f774e1920776f5ac83aa5533e1c103271bc52c0cb64ecc6f4973e0c2133433",
-        "fetched_at": "2026-12-08T07:01:32.438668+00:00",
+        "fetched_at": "2026-12-11T10:48:42.577388+00:00",
         "sections": []
       },
       "keywords": [
@@ -14803,7 +14803,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年10月29日",
-      "fetched_at": "2026-12-09T05:19:32.167656+00:00",
+      "fetched_at": "2026-12-11T10:48:56.731911+00:00",
       "hash": "3a066ab4f4b019549f6f43ecc11d4461eee0be051b563dd48a8a01906d684722",
       "pdfs": [
         {
@@ -14835,7 +14835,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "3a066ab4f4b019549f6f43ecc11d4461eee0be051b563dd48a8a01906d684722",
-        "fetched_at": "2026-12-09T05:19:32.167656+00:00",
+        "fetched_at": "2026-12-11T10:48:56.731911+00:00",
         "sections": [
           {
             "heading": "１　補助対象経費及び補助率等",
@@ -15435,7 +15435,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年05月07日",
-      "fetched_at": "2026-12-08T07:01:13.021016+00:00",
+      "fetched_at": "2026-12-11T10:48:23.994351+00:00",
       "hash": "18834ad793a88492d3f7813d6a3a8280500db490ebb9bb54bddd4ca9456ff215",
       "pdfs": [
         {
@@ -15471,7 +15471,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "18834ad793a88492d3f7813d6a3a8280500db490ebb9bb54bddd4ca9456ff215",
-        "fetched_at": "2026-12-08T07:01:13.021016+00:00",
+        "fetched_at": "2026-12-11T10:48:23.994351+00:00",
         "sections": [
           {
             "heading": "5 規則等の概要",
@@ -15901,7 +15901,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年09月02日",
-      "fetched_at": "2026-12-08T07:00:35.055733+00:00",
+      "fetched_at": "2026-12-11T10:47:39.123872+00:00",
       "hash": "cbd5785a47190dacca47302b82a5b0579fc72a815c66a28ff5e1f91635b729f2",
       "pdfs": [
         {
@@ -15929,7 +15929,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "cbd5785a47190dacca47302b82a5b0579fc72a815c66a28ff5e1f91635b729f2",
-        "fetched_at": "2026-12-08T07:00:35.055733+00:00",
+        "fetched_at": "2026-12-11T10:47:39.123872+00:00",
         "sections": [
           {
             "heading": "4 要綱等の（改正の）概要",
@@ -15954,7 +15954,7 @@
         "その他"
       ],
       "source_updated_at": "公開日 2026年06月17日",
-      "fetched_at": "2026-12-08T07:00:49.284666+00:00",
+      "fetched_at": "2026-12-11T10:47:59.248004+00:00",
       "hash": "4cedc3b950826133bd57188a49eb488e85cf957cebe7adbfe95118e52712c917",
       "pdfs": [],
       "review_state": "pending",
@@ -15973,7 +15973,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "4cedc3b950826133bd57188a49eb488e85cf957cebe7adbfe95118e52712c917",
-        "fetched_at": "2026-12-08T07:00:49.284666+00:00",
+        "fetched_at": "2026-12-11T10:47:59.248004+00:00",
         "sections": [
           {
             "heading": "4 基金事業等の概要",
@@ -16047,7 +16047,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年10月23日",
-      "fetched_at": "2026-12-08T07:01:23.065394+00:00",
+      "fetched_at": "2026-12-11T10:48:33.301673+00:00",
       "hash": "c57ab39f96e8fbd4779161112ab54f0870ecfd827a51e11e7c8c3aa0bdd9b571",
       "pdfs": [
         {
@@ -16127,7 +16127,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c57ab39f96e8fbd4779161112ab54f0870ecfd827a51e11e7c8c3aa0bdd9b571",
-        "fetched_at": "2026-12-08T07:01:23.065394+00:00",
+        "fetched_at": "2026-12-11T10:48:33.301673+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -16166,7 +16166,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年07月06日",
-      "fetched_at": "2026-12-08T07:00:59.126436+00:00",
+      "fetched_at": "2026-12-11T10:48:10.291336+00:00",
       "hash": "a467a9ce3a6fe10aea4ea434ce50844fdd5ebd41f9ebd955a80476aec0d783d5",
       "pdfs": [],
       "review_state": "pending",
@@ -16185,7 +16185,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "a467a9ce3a6fe10aea4ea434ce50844fdd5ebd41f9ebd955a80476aec0d783d5",
-        "fetched_at": "2026-12-08T07:00:59.126436+00:00",
+        "fetched_at": "2026-12-11T10:48:10.291336+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -16210,7 +16210,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年03月30日",
-      "fetched_at": "2026-12-09T05:19:42.237580+00:00",
+      "fetched_at": "2026-12-11T10:49:05.406890+00:00",
       "hash": "ace75057f73cb2a6e12910f96d5dedb61ca20ef1ea975df1b7033302db5a73de",
       "pdfs": [
         {
@@ -16234,7 +16234,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "ace75057f73cb2a6e12910f96d5dedb61ca20ef1ea975df1b7033302db5a73de",
-        "fetched_at": "2026-12-09T05:19:42.237580+00:00",
+        "fetched_at": "2026-12-11T10:49:05.406890+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -16788,7 +16788,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2022年9月30日更新",
-      "fetched_at": "2026-12-02T16:37:24.800349+00:00",
+      "fetched_at": "2026-12-11T10:47:51.949241+00:00",
       "hash": "b309ac947f41d4e8aff77e3c68ebc5df184ac5b474149f9929b10029db59ee24",
       "pdfs": [
         {
@@ -16812,7 +16812,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "b309ac947f41d4e8aff77e3c68ebc5df184ac5b474149f9929b10029db59ee24",
-        "fetched_at": "2026-12-02T16:37:24.800349+00:00",
+        "fetched_at": "2026-12-11T10:47:51.949241+00:00",
         "sections": []
       },
       "keywords": [
@@ -17011,7 +17011,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2022年4月1日更新",
-      "fetched_at": "2026-12-02T16:37:29.249744+00:00",
+      "fetched_at": "2026-12-11T10:47:58.732907+00:00",
       "hash": "010122c828d6c2268f79dd4d1d37a94b415478bca741cfdc790af0632266dffa",
       "pdfs": [
         {
@@ -17035,7 +17035,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "010122c828d6c2268f79dd4d1d37a94b415478bca741cfdc790af0632266dffa",
-        "fetched_at": "2026-12-02T16:37:29.249744+00:00",
+        "fetched_at": "2026-12-11T10:47:58.732907+00:00",
         "sections": []
       },
       "keywords": [
@@ -17054,7 +17054,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2021年10月12日更新",
-      "fetched_at": "2026-12-02T16:37:38.222111+00:00",
+      "fetched_at": "2026-12-11T10:48:08.985290+00:00",
       "hash": "70424c02f70ea2c9efc5f33a91e589b04327a37172bd112bfbb1f09ada5c9b3c",
       "pdfs": [
         {
@@ -17078,7 +17078,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "70424c02f70ea2c9efc5f33a91e589b04327a37172bd112bfbb1f09ada5c9b3c",
-        "fetched_at": "2026-12-02T16:37:38.222111+00:00",
+        "fetched_at": "2026-12-11T10:48:08.985290+00:00",
         "sections": []
       },
       "keywords": [
@@ -17097,7 +17097,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2021年4月1日更新",
-      "fetched_at": "2026-12-02T16:37:47.250235+00:00",
+      "fetched_at": "2026-12-11T10:48:18.334247+00:00",
       "hash": "d03484aa0a63437781ddfb6f1c67b8b14c9fc103c1512031cd166ab94c302413",
       "pdfs": [
         {
@@ -17121,7 +17121,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "d03484aa0a63437781ddfb6f1c67b8b14c9fc103c1512031cd166ab94c302413",
-        "fetched_at": "2026-12-02T16:37:47.250235+00:00",
+        "fetched_at": "2026-12-11T10:48:18.334247+00:00",
         "sections": []
       },
       "keywords": [
@@ -17140,7 +17140,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2020年9月30日更新",
-      "fetched_at": "2026-12-02T16:37:51.729821+00:00",
+      "fetched_at": "2026-12-11T10:48:22.837689+00:00",
       "hash": "ae0d4c200b8be3897d306cc370ac7d887717396306ece670370845d5c46b63be",
       "pdfs": [
         {
@@ -17164,7 +17164,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "ae0d4c200b8be3897d306cc370ac7d887717396306ece670370845d5c46b63be",
-        "fetched_at": "2026-12-02T16:37:51.729821+00:00",
+        "fetched_at": "2026-12-11T10:48:22.837689+00:00",
         "sections": []
       },
       "keywords": [
@@ -17183,7 +17183,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2020年4月2日更新",
-      "fetched_at": "2026-12-03T20:53:02.907059+00:00",
+      "fetched_at": "2026-12-11T10:48:37.526321+00:00",
       "hash": "09211f55ba7900d0156b683d9bdb687b04f98767f2ed78fb05d34c38bfe5a312",
       "pdfs": [
         {
@@ -17207,7 +17207,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "09211f55ba7900d0156b683d9bdb687b04f98767f2ed78fb05d34c38bfe5a312",
-        "fetched_at": "2026-12-03T20:53:02.907059+00:00",
+        "fetched_at": "2026-12-11T10:48:37.526321+00:00",
         "sections": []
       },
       "keywords": [
@@ -17649,7 +17649,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-06T02:01:50.523889+00:00",
       "list_hash": "48250adecc8001a89de52aaefcfe93b628d801741009c4d27c88cb1c913ed8dc",
-      "last_listed_at": "2026-12-10T09:11:22.853429+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.093196+00:00"
     },
     {
       "id": "727f18fcded545d9",
@@ -18596,7 +18596,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:15.614030+00:00",
       "list_hash": "c41d19381243a18e0c743309e24d0782d8f640f6c136345b99510e0e54d6898a",
-      "last_listed_at": "2026-12-10T09:11:22.851069+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.092020+00:00"
     },
     {
       "id": "jg-a0WfQ000003znYLUAY",
@@ -18645,7 +18645,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-07T02:14:22.118007+00:00",
       "list_hash": "d54093cade4c1f8ff579ab4cefb454734fbdc10c6ed115242b8f07cd57eaabe4",
-      "last_listed_at": "2026-12-10T09:11:22.851255+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.092172+00:00"
     },
     {
       "id": "54da7aebdab46ff9",
@@ -20118,7 +20118,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年1月22日更新",
-      "fetched_at": "2026-12-02T16:37:11.269030+00:00",
+      "fetched_at": "2026-12-11T10:47:30.908302+00:00",
       "hash": "52301887232954906566b2bc01807b39dba117566be2666d1749a6b649e339af",
       "pdfs": [
         {
@@ -20146,7 +20146,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "52301887232954906566b2bc01807b39dba117566be2666d1749a6b649e339af",
-        "fetched_at": "2026-12-02T16:37:11.269030+00:00",
+        "fetched_at": "2026-12-11T10:47:30.908302+00:00",
         "sections": [
           {
             "heading": "下水道接続工事の補助制度 / 水洗便所改造資金助成制度 / 1　助成対象となる方の要件",
@@ -20171,7 +20171,7 @@
         "住まい"
       ],
       "source_updated_at": "更新日：2026年1月22日更新",
-      "fetched_at": "2026-12-02T16:37:20.433775+00:00",
+      "fetched_at": "2026-12-11T10:47:44.943905+00:00",
       "hash": "102c94f3fa10e39174ad9ccde953d6db5aea3deeabed6f3dea5dcd8c21462e79",
       "pdfs": [
         {
@@ -20199,7 +20199,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "102c94f3fa10e39174ad9ccde953d6db5aea3deeabed6f3dea5dcd8c21462e79",
-        "fetched_at": "2026-12-02T16:37:20.433775+00:00",
+        "fetched_at": "2026-12-11T10:47:44.943905+00:00",
         "sections": [
           {
             "heading": "1　助成制度の概要",
@@ -20222,7 +20222,7 @@
         "子育て・教育"
       ],
       "source_updated_at": "更新日：2026年11月9日更新",
-      "fetched_at": "2026-12-03T20:52:56.805267+00:00",
+      "fetched_at": "2026-12-11T10:48:32.712981+00:00",
       "hash": "431032ae902e90a473900dabcc4fdf903f5535a945d3280ff072679322c316a8",
       "pdfs": [
         {
@@ -20262,7 +20262,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "431032ae902e90a473900dabcc4fdf903f5535a945d3280ff072679322c316a8",
-        "fetched_at": "2026-12-03T20:52:56.805267+00:00",
+        "fetched_at": "2026-12-11T10:48:32.712981+00:00",
         "sections": [
           {
             "heading": "◎申請にあたっての注意事項",
@@ -20316,7 +20316,7 @@
         "子育て・教育"
       ],
       "source_updated_at": "更新日：2026年10月1日更新",
-      "fetched_at": "2026-12-03T20:53:17.684645+00:00",
+      "fetched_at": "2026-12-11T10:48:50.944539+00:00",
       "hash": "28132e56d40a9ae714d3077ed87317b00bc1e7de8292b8bdb0deba1feb1b13a6",
       "pdfs": [
         {
@@ -20364,7 +20364,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "28132e56d40a9ae714d3077ed87317b00bc1e7de8292b8bdb0deba1feb1b13a6",
-        "fetched_at": "2026-12-03T20:53:17.684645+00:00",
+        "fetched_at": "2026-12-11T10:48:50.944539+00:00",
         "sections": [
           {
             "heading": "【令和8年度・公立学校対象】高知市就学援助の新規申請について",
@@ -20506,7 +20506,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:34.969063+00:00",
       "list_hash": "42855cd77e61d4ef04bda662a4af8218994aa1c79218eca9d9ac808357037f07",
-      "last_listed_at": "2026-12-10T09:11:34.969063+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.093464+00:00"
     },
     {
       "id": "ecb9b2b149ebc897",
@@ -21222,7 +21222,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:33.917314+00:00",
       "list_hash": "d58547f37f78aae0b2a6a57ee9faf5e7756616b5c1fb2f7388763fe54f13b312",
-      "last_listed_at": "2026-12-10T09:11:22.852314+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.092309+00:00"
     },
     {
       "id": "jn-e4132a06203518a7",
@@ -21958,7 +21958,7 @@
         "地域・防災"
       ],
       "source_updated_at": "更新日：2022年2月1日更新",
-      "fetched_at": "2026-12-02T16:37:15.736047+00:00",
+      "fetched_at": "2026-12-11T10:47:37.842560+00:00",
       "hash": "37e435e0e3709904a304982662f949bfd02fbefe364746845290789822e17b31",
       "pdfs": [
         {
@@ -21990,7 +21990,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "37e435e0e3709904a304982662f949bfd02fbefe364746845290789822e17b31",
-        "fetched_at": "2026-12-02T16:37:15.736047+00:00",
+        "fetched_at": "2026-12-11T10:47:37.842560+00:00",
         "sections": []
       },
       "keywords": [],
@@ -22007,7 +22007,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年9月28日更新",
-      "fetched_at": "2026-12-03T20:53:13.333178+00:00",
+      "fetched_at": "2026-12-11T10:48:46.344299+00:00",
       "hash": "a90ca3e6c0c90ff011ecec8d8bb2dc97147eb305c61adc9712742b141a0edb41",
       "pdfs": [
         {
@@ -22083,7 +22083,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "a90ca3e6c0c90ff011ecec8d8bb2dc97147eb305c61adc9712742b141a0edb41",
-        "fetched_at": "2026-12-03T20:53:13.333178+00:00",
+        "fetched_at": "2026-12-11T10:48:46.344299+00:00",
         "sections": []
       },
       "keywords": [],
@@ -22100,7 +22100,7 @@
         "地域・防災"
       ],
       "source_updated_at": "更新日：2026年8月31日更新",
-      "fetched_at": "2026-12-03T20:53:26.626033+00:00",
+      "fetched_at": "2026-12-11T10:49:00.137953+00:00",
       "hash": "1c6346b67b81039d15abd892ba1fc2390f22c8ea77078526da5ddcae78f3258b",
       "pdfs": [
         {
@@ -22128,7 +22128,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "1c6346b67b81039d15abd892ba1fc2390f22c8ea77078526da5ddcae78f3258b",
-        "fetched_at": "2026-12-03T20:53:26.626033+00:00",
+        "fetched_at": "2026-12-11T10:49:00.137953+00:00",
         "sections": []
       },
       "keywords": [],
@@ -23885,7 +23885,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年04月01日",
-      "fetched_at": "2026-12-08T07:00:28.502677+00:00",
+      "fetched_at": "2026-12-11T10:47:31.692963+00:00",
       "hash": "9809ac6bd8c52eb52cae007f13d5bbc55747ad0d3b4c53ee9963a76298da8bf5",
       "pdfs": [
         {
@@ -23909,7 +23909,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "9809ac6bd8c52eb52cae007f13d5bbc55747ad0d3b4c53ee9963a76298da8bf5",
-        "fetched_at": "2026-12-08T07:00:28.502677+00:00",
+        "fetched_at": "2026-12-11T10:47:31.692963+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -23984,7 +23984,7 @@
         "その他"
       ],
       "source_updated_at": "公開日 2024年02月02日",
-      "fetched_at": "2026-12-08T07:00:40.281493+00:00",
+      "fetched_at": "2026-12-11T10:47:45.744767+00:00",
       "hash": "48bd58c6f18e108c91f29504d7c43f47fbfbf395cc0954e18746adcc2adbad87",
       "pdfs": [],
       "review_state": "pending",
@@ -24003,7 +24003,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "48bd58c6f18e108c91f29504d7c43f47fbfbf395cc0954e18746adcc2adbad87",
-        "fetched_at": "2026-12-08T07:00:40.281493+00:00",
+        "fetched_at": "2026-12-11T10:47:45.744767+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -24201,7 +24201,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年02月25日",
-      "fetched_at": "2026-12-08T07:01:08.073979+00:00",
+      "fetched_at": "2026-12-11T10:48:19.140647+00:00",
       "hash": "4a988a80e7373382ca6eb57f7f977c3f21f6d62c32aefad4fa292baca6a6ea44",
       "pdfs": [
         {
@@ -24225,7 +24225,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "4a988a80e7373382ca6eb57f7f977c3f21f6d62c32aefad4fa292baca6a6ea44",
-        "fetched_at": "2026-12-08T07:01:08.073979+00:00",
+        "fetched_at": "2026-12-11T10:48:19.140647+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -24392,7 +24392,7 @@
         "地域・防災"
       ],
       "source_updated_at": "公開日 2025年06月20日",
-      "fetched_at": "2026-12-08T07:01:36.866692+00:00",
+      "fetched_at": "2026-12-11T10:48:47.074566+00:00",
       "hash": "50facd1a1d47347c3f30fafe5af4ab1398e5208be02b27f265cb31c39a19bd1a",
       "pdfs": [
         {
@@ -24424,7 +24424,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "50facd1a1d47347c3f30fafe5af4ab1398e5208be02b27f265cb31c39a19bd1a",
-        "fetched_at": "2026-12-08T07:01:36.866692+00:00",
+        "fetched_at": "2026-12-11T10:48:47.074566+00:00",
         "sections": []
       },
       "keywords": [
@@ -24479,7 +24479,7 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-08T06:59:23.388448+00:00",
       "list_hash": "39dd1f7edd554bdc54a06782c28388f2fd6f507a0406912cf6f8e101d0743f93",
-      "last_listed_at": "2026-12-10T09:11:22.850840+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.091874+00:00"
     },
     {
       "id": "jn-bf838e0d472e0ed7",
@@ -24552,7 +24552,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年04月24日",
-      "fetched_at": "2026-12-08T07:01:03.476648+00:00",
+      "fetched_at": "2026-12-11T10:48:14.343150+00:00",
       "hash": "156d68a467bdaa38cd9c7b0abacb03031721f3b8da8add410824fe96d90407f3",
       "pdfs": [],
       "review_state": "pending",
@@ -24571,7 +24571,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "156d68a467bdaa38cd9c7b0abacb03031721f3b8da8add410824fe96d90407f3",
-        "fetched_at": "2026-12-08T07:01:03.476648+00:00",
+        "fetched_at": "2026-12-11T10:48:14.343150+00:00",
         "sections": []
       },
       "keywords": [
@@ -24593,7 +24593,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年12月07日",
-      "fetched_at": "2026-12-08T07:01:18.284783+00:00",
+      "fetched_at": "2026-12-11T10:48:28.292309+00:00",
       "hash": "32610ae8ff17e6f586d88ddc9522b67806440c0c093617df7d62f5da4f632067",
       "pdfs": [
         {
@@ -24621,7 +24621,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "32610ae8ff17e6f586d88ddc9522b67806440c0c093617df7d62f5da4f632067",
-        "fetched_at": "2026-12-08T07:01:18.284783+00:00",
+        "fetched_at": "2026-12-11T10:48:28.292309+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -24656,7 +24656,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年12月07日",
-      "fetched_at": "2026-12-08T07:01:27.610673+00:00",
+      "fetched_at": "2026-12-11T10:48:38.047870+00:00",
       "hash": "68c661e000701b4a47a02925fb115779b64c48686598e061554e2b92958591f2",
       "pdfs": [],
       "review_state": "pending",
@@ -24675,7 +24675,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "68c661e000701b4a47a02925fb115779b64c48686598e061554e2b92958591f2",
-        "fetched_at": "2026-12-08T07:01:27.610673+00:00",
+        "fetched_at": "2026-12-11T10:48:38.047870+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -24716,7 +24716,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年11月04日",
-      "fetched_at": "2026-12-08T07:01:42.070470+00:00",
+      "fetched_at": "2026-12-11T10:48:51.823489+00:00",
       "hash": "95a3ee9e801aed375a00fde876b904be151efb1923fffb27bbb5e5fb89b2b420",
       "pdfs": [],
       "review_state": "pending",
@@ -24735,7 +24735,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "95a3ee9e801aed375a00fde876b904be151efb1923fffb27bbb5e5fb89b2b420",
-        "fetched_at": "2026-12-08T07:01:42.070470+00:00",
+        "fetched_at": "2026-12-11T10:48:51.823489+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -24814,7 +24814,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年11月06日",
-      "fetched_at": "2026-12-09T05:19:37.405958+00:00",
+      "fetched_at": "2026-12-11T10:49:01.296185+00:00",
       "hash": "c9b3eb4668240a0d2261a6c6aafd9c92ab58ae7836bae8ef6a7ecfe2ddbc0eb8",
       "pdfs": [],
       "review_state": "pending",
@@ -24833,7 +24833,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c9b3eb4668240a0d2261a6c6aafd9c92ab58ae7836bae8ef6a7ecfe2ddbc0eb8",
-        "fetched_at": "2026-12-09T05:19:37.405958+00:00",
+        "fetched_at": "2026-12-11T10:49:01.296185+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -25665,7 +25665,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年11月10日更新",
-      "fetched_at": "2026-12-03T20:53:07.798683+00:00",
+      "fetched_at": "2026-12-11T10:48:41.849111+00:00",
       "hash": "6f74dba2de036baf1288c78bd4221fd49a0fc14ee89bd9f74ec55233f1490ffd",
       "pdfs": [
         {
@@ -25693,7 +25693,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "6f74dba2de036baf1288c78bd4221fd49a0fc14ee89bd9f74ec55233f1490ffd",
-        "fetched_at": "2026-12-03T20:53:07.798683+00:00",
+        "fetched_at": "2026-12-11T10:48:41.849111+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -25743,7 +25743,7 @@
         "健康・福祉"
       ],
       "source_updated_at": "更新日：2026年11月16日更新",
-      "fetched_at": "2026-12-03T20:53:22.153047+00:00",
+      "fetched_at": "2026-12-11T10:48:55.791627+00:00",
       "hash": "21b1071e13fcdc55921c990d54fb03a4aa3f00614a064700e2650d06ba62e96f",
       "pdfs": [
         {
@@ -25787,7 +25787,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "21b1071e13fcdc55921c990d54fb03a4aa3f00614a064700e2650d06ba62e96f",
-        "fetched_at": "2026-12-03T20:53:22.153047+00:00",
+        "fetched_at": "2026-12-11T10:48:55.791627+00:00",
         "sections": [
           {
             "heading": "高知市医療施設等物価高騰緊急対策給付金について",
@@ -26155,7 +26155,158 @@
       "data_detail": "full",
       "api_detail_at": "2026-12-10T09:11:24.884529+00:00",
       "list_hash": "6d3714b2cb316fa8583ee5cbc959360943a7b7211e033aa2614311c6c08280b1",
-      "last_listed_at": "2026-12-10T09:11:24.884529+00:00"
+      "last_listed_at": "2026-12-11T10:45:42.088855+00:00"
+    },
+    {
+      "id": "jg-a0WfQ000004PHPxUAO",
+      "external_id": "a0WfQ000004PHPxUAO",
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO",
+      "title": "【応募事業者】令和８年度 プラスチック等資源循環システム構築実証事業　＜四次公募＞",
+      "hash": "4f5b2847b251ab4fa9e5c9853e5555e0e52f9a52a9207eb80a313e1f9873046a",
+      "fetched_at": "2026-12-11T10:45:45.747593+00:00",
+      "source_updated_at": null,
+      "source_id": "jgrants",
+      "source_name": "Jグランツ（デジタル庁）",
+      "source_level": "国",
+      "retrieval_state": "fetched",
+      "data_kind": "api",
+      "review_state": "structured",
+      "checked_at": null,
+      "review_scope": "公式APIの構造化項目を自動取得。対象資格・加算条件・公募要領の全文は未確認。受付状況はAPIの募集期間に基づきます。",
+      "summary": "『化石由来資源を代替する省CO2型バイオプラスチック等（再生可能資源）への転換及び社会実装化又はプラスチック等のリサイクル困難素材等のリサイクルプロセス構築及び省CO2化を行う事業』に要する経費の一部を補助します。",
+      "amount": "補助率 1/2以内、または1/3以内（公募要領参照）",
+      "eligibility": "従業員数の制約なし",
+      "target_area": "全国/北海道/青森県/岩手県/宮城県/秋田県/山形県/福島県/茨城県/栃木県/群馬県/埼玉県/千葉県/東京都/神奈川県/新潟県/山梨県/長野県/富山県/石川県/福井県/岐阜県/静岡県/愛知県/三重県/滋賀県/京都府/大阪府/兵庫県/奈良県/和歌山県/鳥取県/島根県/岡山県/広島県/山口県/徳島県/香川県/愛媛県/高知県/福岡県/佐賀県/長崎県/熊本県/大分県/宮崎県/鹿児島県/沖縄県",
+      "audiences": [
+        "対象者を確認"
+      ],
+      "purposes": [
+        "子育て・教育",
+        "省エネ・環境",
+        "創業・事業支援",
+        "地域・防災"
+      ],
+      "keywords": [
+        "新たな事業を行いたい / 販路拡大・海外展開をしたい / イベント・事業運営支援がほしい / 事業を引き継ぎたい / 研究開発・実証事業を行いたい / 人材育成を行いたい / 資金繰りを改善したい / 雇用・職場環境を改善したい / 災害（自然災害、感染症等）支援がほしい / 安全・防災対策支援がほしい / まちづくり・地域振興支援がほしい / 設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい / 教育・子育て・少子化支援がほしい / スポーツ・文化支援がほしい",
+        "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+        "令和８年度二酸化炭素排出抑制対策事業費等補助金 脱炭素型循環経済システム構築促進事業 （うち、プラスチック等資源循環システム構築実証事業）"
+      ],
+      "issuer_name": null,
+      "issuer_level": null,
+      "rounds": [
+        {
+          "label": "API掲載の募集回",
+          "start": "2026-12-11T07:00Z",
+          "end": "2027-02-08T07:00Z",
+          "confirmed_open": true
+        }
+      ],
+      "pdfs": [],
+      "evidence": [],
+      "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000004PHPxUAO",
+      "data_detail": "full",
+      "api_detail_at": "2026-12-11T10:45:45.747593+00:00",
+      "list_hash": "85b68aa7c709acc2316ea7a8e53e7f8f014e232913b201a6804359e689e5687d",
+      "last_listed_at": "2026-12-11T10:45:45.747593+00:00"
+    },
+    {
+      "id": "jg-a0WfQ000004MnxRUAS",
+      "external_id": "a0WfQ000004MnxRUAS",
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MnxRUAS",
+      "title": "令和8年度「GX戦略地域制度におけるコンビナート等再生に向けた 事業化促進事業」に係る間接補助事業者の公募（二次公募 コンビナート等再生Pre-FEED補助金）",
+      "hash": "73f10e555e3227b43847a50db88f2eb29a79dbae9753143e237965eaf9169176",
+      "fetched_at": "2026-12-11T10:45:49.259922+00:00",
+      "source_updated_at": null,
+      "source_id": "jgrants",
+      "source_name": "Jグランツ（デジタル庁）",
+      "source_level": "国",
+      "retrieval_state": "fetched",
+      "data_kind": "api",
+      "review_state": "structured",
+      "checked_at": null,
+      "review_scope": "公式APIの構造化項目を自動取得。対象資格・加算条件・公募要領の全文は未確認。受付状況はAPIの募集期間に基づきます。",
+      "summary": "■目的・概要 本事業（コンビナート等再生Pre-FEED補助金）は、「GX戦略地域制度」の「コンビナート等再生型」有望地域において、新事業の担い手による投資の意思決定等を後押しし、「世界で勝てるGX産業拠点の形成」を促進することを目的としています。具体的には「インフラ転換や共用ユーティリティの拡張・延伸、共用施設のリノベーションに係る基本・詳細設計と必要費用試算や、事業収益性評価と事業計画策定、LOI獲得へのサプライチェーン評価等」に必要なPre-FEEDまたはFEED初期の経費の一部を支援します。補助対象となる事業類型は、「燃料転換」「製造プロセス転換」「GX製品の製造・研究開発」「共用設備・施設の稼働」です 。 ■受付期間 令和8年12月11日(金)12時～ 令和9年1月29日(金)18時 まで ※上記期間にjグランツにて届出を実施・完了してください。 ■応募資格 原則として、以下の要件を満たす事業者が対象となります。 ・「GX戦略地域制度」における「コンビナート等再生型」の有望地域",
+      "amount": "上限 2,766,000,000円 ／ 補助率 原則1/2以内",
+      "eligibility": "従業員数の制約なし",
+      "target_area": "全国",
+      "audiences": [
+        "対象者を確認"
+      ],
+      "purposes": [
+        "創業・事業支援",
+        "地域・防災"
+      ],
+      "keywords": [
+        "新たな事業を行いたい",
+        "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 公務（他に分類されるものを除く） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+        "令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（コンビナート等再生Pre-FEED補助金）"
+      ],
+      "issuer_name": null,
+      "issuer_level": null,
+      "rounds": [
+        {
+          "label": "GX Pre-Feed二次公募",
+          "start": "2026-12-11T03:00Z",
+          "end": "2027-01-29T09:00Z",
+          "confirmed_open": true
+        }
+      ],
+      "pdfs": [],
+      "evidence": [],
+      "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000004MnxRUAS",
+      "data_detail": "full",
+      "api_detail_at": "2026-12-11T10:45:49.259922+00:00",
+      "list_hash": "f4ae0e31500fa173223b142180f9f3e054945f340f7760d266e5a9bae9abeee8",
+      "last_listed_at": "2026-12-11T10:45:49.259922+00:00"
+    },
+    {
+      "id": "jg-a0WfQ000004MkbNUAS",
+      "external_id": "a0WfQ000004MkbNUAS",
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MkbNUAS",
+      "title": "【事前着手届出】令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（二次公募 コンビナート等再生Pre-FEED補助金）",
+      "hash": "1d20cc3c6402b35e4f45148485c96cccc7aae2d243311da8bbbf2187405afac3",
+      "fetched_at": "2026-12-11T10:45:52.561323+00:00",
+      "source_updated_at": null,
+      "source_id": "jgrants",
+      "source_name": "Jグランツ（デジタル庁）",
+      "source_level": "国",
+      "retrieval_state": "fetched",
+      "data_kind": "api",
+      "review_state": "structured",
+      "checked_at": null,
+      "review_scope": "公式APIの構造化項目を自動取得。対象資格・加算条件・公募要領の全文は未確認。受付状況はAPIの募集期間に基づきます。",
+      "summary": "【事前着手届出】令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業\n（二次公募 コンビナート等再生Pre-FEED補助金）",
+      "amount": "補助率 原則1／2",
+      "eligibility": "従業員数の制約なし",
+      "target_area": "全国",
+      "audiences": [
+        "対象者を確認"
+      ],
+      "purposes": [
+        "地域・防災"
+      ],
+      "keywords": [
+        "新たな事業を行いたい",
+        "分類不能の産業",
+        "令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（コンビナート等再生Pre-FEED補助金）"
+      ],
+      "issuer_name": null,
+      "issuer_level": null,
+      "rounds": [
+        {
+          "label": "コンビナート等再生Pre-FEED補助金",
+          "start": "2026-12-11T03:00Z",
+          "end": "2027-01-29T09:00Z",
+          "confirmed_open": false
+        }
+      ],
+      "pdfs": [],
+      "evidence": [],
+      "api_url": "https://api.jgrants-portal.go.jp/exp/v2/public/subsidies/id/a0WfQ000004MkbNUAS",
+      "data_detail": "full",
+      "api_detail_at": "2026-12-11T10:45:52.561323+00:00",
+      "list_hash": "81c80e1c7db54bf88800f65cc7cfc24074307456083e4628295533776f38497c",
+      "last_listed_at": "2026-12-11T10:45:52.561323+00:00"
     }
   ]
 }
