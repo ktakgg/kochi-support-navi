@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T10:56:02.981750+00:00",
+  "generated_at": "2026-12-13T09:02:29.421380+00:00",
   "unresolved_count": 31,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2026-12-12T10:54:33.328023+00:00",
+      "fetched_at": "2026-12-13T09:01:05.759598+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -22,7 +22,7 @@
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2026-12-12T10:54:43.472054+00:00",
+      "fetched_at": "2026-12-13T09:01:13.651378+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -46,7 +46,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2015031700247/",
       "title": "［過去の補助金の活用例の紹介］",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2024011100113/",
-      "fetched_at": "2026-12-09T05:20:31.374536+00:00",
+      "fetched_at": "2026-12-13T09:01:17.661624+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -150,7 +150,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/yokoto-18/",
       "title": "高知県障害児施設等入所者支援事業実施要綱及び高知県障害児施設等入所者支援事業費補助金交付要綱",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2019072500064/",
-      "fetched_at": "2026-12-09T05:20:20.865196+00:00",
+      "fetched_at": "2026-12-13T09:00:59.943090+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -214,7 +214,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2026012800191/",
       "title": "令和８年度高知県中小企業設備資金利子補給制度について",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026033100430/",
-      "fetched_at": "2026-12-10T09:13:02.077125+00:00",
+      "fetched_at": "2026-12-13T09:01:51.629122+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
