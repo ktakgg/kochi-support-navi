@@ -1,15 +1,15 @@
 {
-  "started_at": "2026-12-13T09:02:50.296354+00:00",
+  "started_at": "2026-12-14T09:23:32.195060+00:00",
   "version": 4,
   "selected": 0,
-  "already_current": 232,
+  "already_current": 235,
   "succeeded": 0,
   "reused_snapshots": 0,
   "with_sections": 0,
   "errors": [],
-  "total_html_records": 232,
-  "current_version": 232,
+  "total_html_records": 235,
+  "current_version": 235,
   "remaining": 0,
-  "with_sections_total": 174,
-  "without_sections_total": 58
+  "with_sections_total": 176,
+  "without_sections_total": 59
 }
