@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-15T15:15:50.108838+00:00",
-  "visited": 128,
-  "candidates": 46,
+  "started_at": "2026-12-16T09:26:39.319576+00:00",
+  "visited": 125,
+  "candidates": 48,
   "errors": [
     {
       "source_id": "chusho",
@@ -39,8 +39,18 @@
       "error": "redirect outside source allowlist"
     },
     {
+      "source_id": "kochi_city",
+      "url": "https://www.city.kochi.kochi.jp/soshiki/194/houkatu-2.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "source_id": "kochi_pref",
       "url": "https://www.pref.kochi.lg.jp/soshiki/070401/2022011800156.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source_id": "kochi_city",
+      "url": "https://www.city.kochi.kochi.jp/soshiki/24/kaigokibanseibitoujigyouhihojyokin.html",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -55,32 +65,38 @@
     },
     {
       "source_id": "kochi_city",
-      "url": "https://www.city.kochi.kochi.jp/soshiki/194/houkatu-2.html",
+      "url": "https://www.city.kochi.kochi.jp/soshiki/36/koutisiseikatueiseikankeieigyousyabukkakoutoukyuutaisakukyuuhukin.html",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kochi_city",
-      "url": "https://www.city.kochi.kochi.jp/soshiki/24/kaigokibanseibitoujigyouhihojyokin.html",
+      "url": "https://www.city.kochi.kochi.jp/soshiki/36/koutisiseikatueiseikankeieigyousyabukkakoutoukyuutaisakukyuuhukinet.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source_id": "kochi_pref",
+      "url": "https://www.pref.kochi.lg.jp/doc/2025050100225/",
       "error": "HTTP Error 404: Not Found"
     }
   ],
   "changed": [
-    "52c3038c4053e48d",
-    "b7af13be65eebf23"
+    "6b9c1055550e4f0d"
   ],
-  "new": [],
+  "new": [
+    "a39ee4b6f86bffe7"
+  ],
   "scope": "高知市・高知県・中小企業庁・高知県産業振興センター・高知商工会議所の登録した巡回元。全件収集は確認中。",
   "sources": {
     "kochi_city": {
       "name": "高知市",
       "level": "市",
       "attempted": 60,
-      "visited": 55,
-      "candidates": 15,
-      "started_at": "2026-12-15T15:15:50.112268+00:00",
+      "visited": 53,
+      "candidates": 17,
+      "started_at": "2026-12-16T09:26:39.324612+00:00",
       "lane_counts": {
-        "new_candidate": 1,
-        "discovery": 39,
+        "new_candidate": 2,
+        "discovery": 38,
         "existing": 20
       },
       "state": "ready",
@@ -90,9 +106,9 @@
       "name": "高知県",
       "level": "県",
       "attempted": 60,
-      "visited": 55,
+      "visited": 54,
       "candidates": 18,
-      "started_at": "2026-12-15T15:15:50.885313+00:00",
+      "started_at": "2026-12-16T09:26:39.941184+00:00",
       "lane_counts": {
         "new_candidate": 3,
         "discovery": 37,
@@ -107,7 +123,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-15T15:15:51.560568+00:00",
+      "started_at": "2026-12-16T09:26:40.463571+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -122,7 +138,7 @@
       "attempted": 18,
       "visited": 18,
       "candidates": 13,
-      "started_at": "2026-12-15T15:15:51.734130+00:00",
+      "started_at": "2026-12-16T09:26:40.653310+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 5,
@@ -137,7 +153,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-15T15:15:52.363760+00:00",
+      "started_at": "2026-12-16T09:26:41.134165+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -147,8 +163,8 @@
       "error": "<urlopen error timed out>"
     }
   },
-  "finished_at": "2026-12-15T15:17:49.111243+00:00",
+  "finished_at": "2026-12-16T09:28:35.856223+00:00",
   "attempted": 138,
-  "total_records": 453,
-  "remaining_queue": 367
+  "total_records": 454,
+  "remaining_queue": 366
 }
