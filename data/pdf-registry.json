@@ -44,7 +44,7 @@
   },
   "https://www.pref.kochi.lg.jp/doc/sanshin/file_contents/file_20265122132825_1.pdf": {
     "error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-16T09:28:40.276790+00:00",
+    "failed_at": "2026-12-17T01:44:44.089530+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
@@ -5345,7 +5345,7 @@
   },
   "https://www.pref.kochi.lg.jp/doc/2026083100084/file_contents/file_2026917shinkyuutaishou.pdf": {
     "error": "document size limit exceeded",
-    "failed_at": "2026-12-16T09:28:48.434442+00:00",
+    "failed_at": "2026-12-17T01:45:05.137946+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
@@ -7130,35 +7130,35 @@
   },
   "https://www.pref.kochi.lg.jp/soshiki/151401/file_contents/file_202672939847_1.pdf": {
     "error": "not PDF",
-    "failed_at": "2026-12-16T09:28:51.779756+00:00",
+    "failed_at": "2026-12-17T01:45:06.322281+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
   },
   "https://www.pref.kochi.lg.jp/soshiki/151401/file_contents/file_20253252906_1.pdf": {
     "error": "not PDF",
-    "failed_at": "2026-12-16T09:28:54.995552+00:00",
+    "failed_at": "2026-12-17T01:45:09.252778+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
   },
   "https://www.pref.kochi.lg.jp/soshiki/151401/file_contents/file_20237274142326_1.pdf": {
     "error": "not PDF",
-    "failed_at": "2026-12-16T09:28:58.258076+00:00",
+    "failed_at": "2026-12-17T01:45:11.973613+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
   },
   "https://www.pref.kochi.lg.jp/soshiki/151401/file_contents/file_20237274141924_2.pdf": {
     "error": "not PDF",
-    "failed_at": "2026-12-16T09:29:00.611231+00:00",
+    "failed_at": "2026-12-17T01:45:15.437175+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
   },
   "https://www.pref.kochi.lg.jp/soshiki/151401/file_contents/file_20237274141924_4.pdf": {
     "error": "not PDF",
-    "failed_at": "2026-12-16T09:29:03.754031+00:00",
+    "failed_at": "2026-12-17T01:45:18.560334+00:00",
     "source_id": "kochi_pref",
     "source_level": "県",
     "source_name": "高知県"
@@ -7487,5 +7487,162 @@
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/187439.pdf": {
+    "content_changed_at": "",
+    "title": "補足資料2 [PDFファイル／243KB]",
+    "hash": "fc12ff5cb2221504e17a716b08538ae257bcf6c50f24ffb3396922b673196488",
+    "changed": false,
+    "pages": 1,
+    "text_length": 845,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:44:42.352065+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186930.pdf": {
+    "content_changed_at": "",
+    "title": "議事録 [PDFファイル／429KB]",
+    "hash": "aa9b5d1d280cdff7fbdae5ea52c046c7574ac27367b9183c70f2d897073c862b",
+    "changed": false,
+    "pages": 8,
+    "text_length": 9828,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:00.500295+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186931.pdf": {
+    "content_changed_at": "",
+    "title": "次第 [PDFファイル／110KB]",
+    "hash": "366e4faf35b404e68f6d6ba8d8c1dc2921aad72ea5998e9d38b10cf354b7fc15",
+    "changed": false,
+    "pages": 1,
+    "text_length": 276,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:05.723483+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186933.pdf": {
+    "content_changed_at": "",
+    "title": "資料1 [PDFファイル／1.05MB]",
+    "hash": "08e061c0853cf43cd5c19496acf2e3b7f1fe5f95cdbe3dafd0b8bf9177f676ff",
+    "changed": false,
+    "pages": 22,
+    "text_length": 7471,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:08.387998+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186934.pdf": {
+    "content_changed_at": "",
+    "title": "議事録 [PDFファイル／442KB]",
+    "hash": "5e73ae743b10ae12fa355ee1332f847bdf079f46455432108c955101f10cc27c",
+    "changed": false,
+    "pages": 11,
+    "text_length": 14077,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:10.935559+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186935.pdf": {
+    "content_changed_at": "",
+    "title": "次第 [PDFファイル／69KB]",
+    "hash": "9eb6a9f018ef2feb18a861f1b089321eae77d4fb2eb4cec7ce11f05ca6c3b38c",
+    "changed": false,
+    "pages": 1,
+    "text_length": 367,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:12.588371+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186936.pdf": {
+    "content_changed_at": "",
+    "title": "説明資料1 [PDFファイル／2.48MB]",
+    "hash": "4989f861ba77702d04c283f7dd7786abe1857c89ec656258896259e48dbfff92",
+    "changed": false,
+    "pages": 15,
+    "text_length": 1860,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:16.815935+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186937.pdf": {
+    "content_changed_at": "",
+    "title": "説明資料2 [PDFファイル／411KB]",
+    "hash": "bccada5bc66052d396fed2da74dbd8558b4f29620d49b6a6dc7049f8b81f8281",
+    "changed": false,
+    "pages": 5,
+    "text_length": 3954,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:19.463411+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.pref.kochi.lg.jp/soshiki/151401/file_contents/file_202611102171011_1.pdf": {
+    "error": "not PDF",
+    "failed_at": "2026-12-17T01:45:20.023737+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186938.pdf": {
+    "content_changed_at": "",
+    "title": "説明資料3 [PDFファイル／424KB]",
+    "hash": "0d7f01c6e809f25a67811ed316c9a27c3622cfc2aee8a36a5fc563de74c1f271",
+    "changed": false,
+    "pages": 5,
+    "text_length": 4425,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:21.543196+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.pref.kochi.lg.jp/soshiki/151401/file_contents/file_20245201162535_1.pdf": {
+    "error": "not PDF",
+    "failed_at": "2026-12-17T01:45:22.935202+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
+  },
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/186939.pdf": {
+    "content_changed_at": "",
+    "title": "説明資料4 [PDFファイル／386KB]",
+    "hash": "fd9e923fa54c056622210033bf58bb9b9398a35119ccd1efaa8b1247d13366a3",
+    "changed": false,
+    "pages": 5,
+    "text_length": 3697,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:24.108296+00:00",
+    "source_id": "kochi_city",
+    "source_level": "市",
+    "source_name": "高知市"
+  },
+  "https://www.pref.kochi.lg.jp/_files/00151993/youkou.pdf": {
+    "content_changed_at": "",
+    "title": "交付要綱[PDF：301KB]",
+    "hash": "b58d28e939ec389be035252c3de20b35dc92904257753a85c5599ff449d14c5d",
+    "changed": false,
+    "pages": 8,
+    "text_length": 9060,
+    "state": "extracted",
+    "fetched_at": "2026-12-17T01:45:25.061290+00:00",
+    "source_id": "kochi_pref",
+    "source_level": "県",
+    "source_name": "高知県"
   }
 }
