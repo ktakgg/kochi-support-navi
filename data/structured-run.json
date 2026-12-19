@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-18T00:08:27.921233+00:00",
+  "started_at": "2026-12-19T00:03:49.264229+00:00",
   "sources": {
     "jgrants": {
       "state": "ready",
@@ -7,20 +7,20 @@
       "visited": 34,
       "items": 30,
       "errors": [],
-      "checked_at": "2026-12-18T00:08:27.923061+00:00",
-      "listed_relevant": 1937,
+      "checked_at": "2026-12-19T00:03:49.266738+00:00",
+      "listed_relevant": 1938,
       "pending_details": 0,
-      "published_items": 198
+      "published_items": 199
     },
     "jnet21": {
       "state": "ready",
       "transport": "rss",
       "visited": 1,
       "items": 0,
-      "checked_at": "2026-12-18T00:09:50.570046+00:00",
-      "feed_items": 40,
+      "checked_at": "2026-12-19T00:05:46.081611+00:00",
+      "feed_items": 24,
       "note": "RSSは新着のみ。対象地域が全国・四国地方・高知県の補助金等を抽出。"
     }
   },
-  "finished_at": "2026-12-18T00:09:51.994878+00:00"
+  "finished_at": "2026-12-19T00:05:47.672149+00:00"
 }
