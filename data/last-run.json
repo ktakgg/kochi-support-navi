@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-19T00:05:47.903923+00:00",
-  "visited": 126,
+  "started_at": "2026-12-19T23:43:40.700459+00:00",
+  "visited": 125,
   "candidates": 47,
   "errors": [
     {
@@ -39,6 +39,11 @@
       "error": "redirect outside source allowlist"
     },
     {
+      "source_id": "kochi_city",
+      "url": "https://www.city.kochi.kochi.jp/soshiki/194/houkatu-2.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "source_id": "kochi_pref",
       "url": "https://www.pref.kochi.lg.jp/soshiki/070401/2022011800156.html",
       "error": "HTTP Error 404: Not Found"
@@ -60,17 +65,17 @@
     },
     {
       "source_id": "kochi_city",
-      "url": "https://www.city.kochi.kochi.jp/soshiki/194/houkatu-2.html",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source_id": "kochi_city",
       "url": "https://www.city.kochi.kochi.jp/soshiki/36/koutisiseikatueiseikankeieigyousyabukkakoutoukyuutaisakukyuuhukin.html",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "kochi_city",
       "url": "https://www.city.kochi.kochi.jp/soshiki/36/koutisiseikatueiseikankeieigyousyabukkakoutoukyuutaisakukyuuhukinet.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source_id": "kochi_pref",
+      "url": "https://www.pref.kochi.lg.jp/doc/2025050100225/",
       "error": "HTTP Error 404: Not Found"
     }
   ],
@@ -84,7 +89,7 @@
       "attempted": 60,
       "visited": 53,
       "candidates": 16,
-      "started_at": "2026-12-19T00:05:47.909851+00:00",
+      "started_at": "2026-12-19T23:43:40.706680+00:00",
       "lane_counts": {
         "new_candidate": 1,
         "discovery": 39,
@@ -97,9 +102,9 @@
       "name": "高知県",
       "level": "県",
       "attempted": 60,
-      "visited": 55,
+      "visited": 54,
       "candidates": 18,
-      "started_at": "2026-12-19T00:05:48.731258+00:00",
+      "started_at": "2026-12-19T23:43:41.454892+00:00",
       "lane_counts": {
         "new_candidate": 3,
         "discovery": 37,
@@ -114,7 +119,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-19T00:05:49.328585+00:00",
+      "started_at": "2026-12-19T23:43:42.406907+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -129,7 +134,7 @@
       "attempted": 18,
       "visited": 18,
       "candidates": 13,
-      "started_at": "2026-12-19T00:05:49.500727+00:00",
+      "started_at": "2026-12-19T23:43:42.596806+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 5,
@@ -144,7 +149,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-19T00:05:50.221209+00:00",
+      "started_at": "2026-12-19T23:43:43.311561+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -154,8 +159,8 @@
       "error": "<urlopen error timed out>"
     }
   },
-  "finished_at": "2026-12-19T00:07:54.445786+00:00",
+  "finished_at": "2026-12-19T23:45:41.163253+00:00",
   "attempted": 138,
   "total_records": 455,
-  "remaining_queue": 343
+  "remaining_queue": 312
 }
