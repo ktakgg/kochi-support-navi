@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T01:09:37.314543+00:00",
-  "unresolved_count": 32,
+  "generated_at": "2026-12-25T01:05:24.725310+00:00",
+  "unresolved_count": 31,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2026-12-24T01:08:11.983846+00:00",
+      "fetched_at": "2026-12-25T01:03:50.189487+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -19,18 +19,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://www.pref.kochi.lg.jp/doc/2026072100125/",
-      "title": "補助金の詳細（要綱等）はこちら！",
-      "discovered_from": "https://www.pref.kochi.lg.jp/category/mokuteki/shinsei_todokede_hojokin/",
-      "fetched_at": "2026-12-19T23:45:39.610993+00:00",
-      "state": "fetched_not_listed",
-      "error": null
-    },
-    {
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2026-12-24T01:08:20.404872+00:00",
+      "fetched_at": "2026-12-25T01:04:01.456151+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -54,7 +46,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2015031700247/",
       "title": "［過去の補助金の活用例の紹介］",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2024011100113/",
-      "fetched_at": "2026-12-21T00:08:58.712438+00:00",
+      "fetched_at": "2026-12-25T01:04:15.028169+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -62,7 +54,7 @@
       "url": "https://www.pref.kochi.lg.jp/soshiki/151401/taisinnsinndann.html",
       "title": "中小企業耐震診断等支援事業費補助金",
       "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/58/100.html",
-      "fetched_at": "2026-12-12T10:55:32.287243+00:00",
+      "fetched_at": "2026-12-25T01:05:07.881188+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -222,7 +214,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2026012800191/",
       "title": "令和８年度高知県中小企業設備資金利子補給制度について",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026033100430/",
-      "fetched_at": "2026-12-21T00:09:12.556023+00:00",
+      "fetched_at": "2026-12-25T01:04:22.566281+00:00",
       "state": "fetched_not_listed",
       "error": null
     },

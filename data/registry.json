@@ -17,7 +17,7 @@
   "https://www.city.kochi.kochi.jp/soshiki/58/mokuzouzyokyaku0504.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/life/1/182/1486/",
     "discovered_at": "2026-10-29T14:29:16.443361+00:00",
-    "link_title": "木造住宅の除却工事の補助制度",
+    "link_title": "木造住宅除却費補助金（古くなった木造住宅の解体）",
     "title": "木造住宅の除却工事の補助制度",
     "state": "candidate",
     "reason": "制度候補語を検出",
@@ -113,7 +113,7 @@
     "title": "令和7年度補助金情報",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:16:57.587935+00:00",
+    "fetched_at": "2026-12-25T01:04:37.187764+00:00",
     "hash": "8b767ab9897b5ce7a8544bafbe03d44f229f2fa1095f33fe70bcb9806fca2e5a",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -662,7 +662,7 @@
     "title": "【受付は終了しました】令和8年度高知市住宅用自家消費型太陽光発電設備導入促進事業費補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:39.586471+00:00",
+    "fetched_at": "2026-12-25T01:05:14.563202+00:00",
     "hash": "b34cae62c7b9264007dd9ee90e3773aaf5ce98c952e38b383b5b2134a9e23d44",
     "pdfs": [
       {
@@ -1021,7 +1021,7 @@
   "https://www.city.kochi.kochi.jp/soshiki/58/roukyuh271011.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/life/1/182/1486/",
     "discovered_at": "2026-10-29T14:29:16.443435+00:00",
-    "link_title": "老朽住宅等の解体の補助制度",
+    "link_title": "老朽住宅除却費補助金（倒壊の危険性のある空き家の解体）",
     "title": "老朽住宅等の解体の補助制度",
     "state": "candidate",
     "reason": "制度候補語を検出",
@@ -1449,7 +1449,7 @@
     "title": "申請（電子申請を含む）・届出・補助金等",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:45.797321+00:00",
+    "fetched_at": "2026-12-25T01:04:44.789153+00:00",
     "hash": "254a0385f3bd78b87ec68002c4b963b11e31f0e55059173328f92fdadba290d6",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -1460,7 +1460,7 @@
     "title": "（公財）高知県産業振興センター",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-24T01:08:05.711444+00:00",
+    "fetched_at": "2026-12-25T01:03:40.927178+00:00",
     "hash": "87260f9074a1d4a9c23e64d109eda9559762dc0ba9b4e9fd825aca07e058a1ef",
     "pdfs": [
       {
@@ -1503,7 +1503,7 @@
     "title": "補助金・助成金",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-24T01:08:10.570030+00:00",
+    "fetched_at": "2026-12-25T01:03:47.994232+00:00",
     "hash": "992f42bfcdaa3abaffbfc2e5bb2c3fec0797d21c5ff3470296b860cd4be92541",
     "pdfs": [],
     "source_id": "kochi_center",
@@ -1539,7 +1539,7 @@
     "title": "令和８年度 事業戦略等推進事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:15.412859+00:00",
+    "fetched_at": "2026-12-25T01:03:54.264961+00:00",
     "hash": "56386cc60aca31d145d0573ea43a3870057ecb8c8180d8bfe1880cca5137b2ef",
     "pdfs": [
       {
@@ -1567,7 +1567,7 @@
     "title": "【受付終了】令和８年度高知県地域課題解決起業支援事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:33:56.787035+00:00",
+    "fetched_at": "2026-12-25T01:04:33.669862+00:00",
     "hash": "dbca99cc34924188e57d049d7abd8a1fa973807a43410ec8001d1cb8cf9787bd",
     "pdfs": [
       {
@@ -1603,7 +1603,7 @@
     "title": "こうち産業振興基金事業",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-24T01:08:11.983846+00:00",
+    "fetched_at": "2026-12-25T01:03:50.189487+00:00",
     "hash": "7f2ae258d0085a95a286d860d7f02bb8a84570855712902437b1dd4f01ebcbe5",
     "pdfs": [],
     "source_id": "kochi_center",
@@ -1633,7 +1633,7 @@
     "title": "令和７年度高知県デジタル技術活用促進事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:17.074809+00:00",
+    "fetched_at": "2026-12-25T01:03:56.556753+00:00",
     "hash": "f39a480338e8e6daafea1af16573bbb2cd185f5449fa8425e61475380559b8dc",
     "pdfs": [
       {
@@ -1692,7 +1692,7 @@
     "title": "令和５年度新事業チャレンジ支援事業費補助金（２次公募）",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:22.022357+00:00",
+    "fetched_at": "2026-12-25T01:04:03.785290+00:00",
     "hash": "9aecacdcdbb719a18b4bed8f89ef4aff477d6c58b93c9b2e9bc022b02ac504ba",
     "pdfs": [
       {
@@ -1732,7 +1732,7 @@
     "title": "高知県介護支援専門員等補助者同行支援事業費補助金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:51.340322+00:00",
+    "fetched_at": "2026-12-25T01:04:49.069488+00:00",
     "hash": "0bb2281a07fe4c7871b4121127c49d512d2b18244ac5f2f7cb5759101e9e0b39",
     "pdfs": [
       {
@@ -1751,7 +1751,7 @@
     "title": "高知県ものづくり省力化設備投資支援事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:30.645675+00:00",
+    "fetched_at": "2026-12-25T01:04:15.892973+00:00",
     "hash": "62254db4803d9d51c483282fc1e7b547d2776e701d0bc402500eb23af2ed863b",
     "pdfs": [],
     "source_id": "kochi_center",
@@ -1766,7 +1766,7 @@
     "title": "高知県へき地医療施設運営費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:54.249801+00:00",
+    "fetched_at": "2026-12-25T01:04:50.459961+00:00",
     "hash": "899e99f41b449abca5f8edd836df314251da4d2603713f560463a2a5bf805be6",
     "pdfs": [
       {
@@ -1785,7 +1785,7 @@
     "title": "高知県省エネルギー設備投資支援事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:25.894275+00:00",
+    "fetched_at": "2026-12-25T01:04:09.084709+00:00",
     "hash": "371f220bdf2e571f04b4c8cf2f7ce994cd52b1cc160303b3ade392825f32dc9f",
     "pdfs": [
       {
@@ -1817,7 +1817,7 @@
     "title": "【令和８年４月３日_キッチントレーラー追加】高知県避難生活環境整備事業費補助金交付要綱の改正について（トイレカー、キッチンカー整備支援）",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:56.178243+00:00",
+    "fetched_at": "2026-12-25T01:04:53.525326+00:00",
     "hash": "1612ab4df1931b67a2910d0519589c29ffcb68666a962979e82b28f5e7669ac2",
     "pdfs": [
       {
@@ -1844,7 +1844,7 @@
     "title": "高知県原油高騰緊急対策設備投資支援事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:28.926398+00:00",
+    "fetched_at": "2026-12-25T01:04:13.653432+00:00",
     "hash": "3d22aad8caf17a3795645220f635f2229206e66384011bab9ff20a5527f60d1f",
     "pdfs": [
       {
@@ -1876,7 +1876,7 @@
     "title": "令和６年度高知県ＬＰガス料金高騰対策支援事業費補助金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:59.392145+00:00",
+    "fetched_at": "2026-12-25T01:04:55.659003+00:00",
     "hash": "a7187b75a761c74d5a464a6df17d8e440ec87d12b380f11e8fa0693c723a7436",
     "pdfs": [
       {
@@ -1946,7 +1946,7 @@
     "title": "各種支援 - こうちらいふ",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-11T10:48:53.952648+00:00",
+    "fetched_at": "2026-12-25T01:03:45.675614+00:00",
     "hash": "7f0c3ac85303dff9c60d4bdfbadfc2b5a7baa2e658107058e5128b47d4a3154e",
     "pdfs": [
       {
@@ -1973,8 +1973,8 @@
     "title": "建築指導課",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-11T10:48:57.340677+00:00",
-    "hash": "90238fa5d9a201a90f109b9ab77cac218ce4df849abf1b38bae758434ffa142c",
+    "fetched_at": "2026-12-25T01:03:48.855339+00:00",
+    "hash": "f511340a9026739cc4d03d8924676e9c3a8f8661f7cefba6b728a1c8ff06c80a",
     "pdfs": [],
     "source_id": "kochi_city",
     "source_level": "市",
@@ -1982,7 +1982,7 @@
   },
   "https://www.city.kochi.kochi.jp/soshiki/186/taiyoukoukouhukettei.html": {
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-11T10:48:58.489236+00:00",
+    "failed_at": "2026-12-25T01:03:52.491575+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市",
@@ -1992,7 +1992,7 @@
   },
   "https://www.city.kochi.kochi.jp/soshiki/186/r7tikudenti.html": {
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:04.820397+00:00",
+    "failed_at": "2026-12-25T01:03:39.201574+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市",
@@ -2002,7 +2002,7 @@
   },
   "https://www.city.kochi.kochi.jp/soshiki/186/r7tikudentikouhukettei.html": {
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-11T10:49:01.517427+00:00",
+    "failed_at": "2026-12-25T01:03:54.571626+00:00",
     "source_id": "kochi_city",
     "source_level": "市",
     "source_name": "高知市",
@@ -2087,7 +2087,7 @@
     "discovered_at": "2026-10-29T14:29:16.394734+00:00",
     "link_title": "令和7年度高知市事業者用高効率機器導入促進事業費補助金の交付決定について",
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-12T10:54:32.014329+00:00"
+    "failed_at": "2026-12-25T01:04:06.499129+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/60/akiya-7.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/life/1/182/1486/",
@@ -2251,7 +2251,7 @@
     "title": "住宅・空き家・ブロック塀に関する補助",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-11T10:49:03.391673+00:00",
+    "fetched_at": "2026-12-25T01:03:59.855705+00:00",
     "hash": "980b8b1cdda28f8d895799fc24024f7d4e8394254431afedb0ced13ebbbe9698",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -4566,7 +4566,7 @@
     "title": "こども政策課",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:40.706990+00:00",
+    "fetched_at": "2026-12-25T01:05:16.091965+00:00",
     "hash": "cc784b722cc95b97494ca13a189ecd596fd772889b8446cf43fb05989d9b72bc",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -4846,7 +4846,7 @@
     "title": "鏡地域振興課",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:32.689682+00:00",
+    "fetched_at": "2026-12-25T01:05:08.621825+00:00",
     "hash": "81611e0d4db330c4c6770a9d79095e7fb7a0eb7b8015ca643e24609619dc2948",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -5558,7 +5558,7 @@
     "title": "誘致支援",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:23.485695+00:00",
+    "fetched_at": "2026-12-25T01:04:59.485423+00:00",
     "hash": "c5c37dc2c8a65e5e199f3e20d4af2b0e6796f686d1c349f819f763491eb20cb6",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -5860,7 +5860,7 @@
     "title": "避難行動要支援者の避難支援に係る個別避難計画の作成等に対する報償費について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:37.326760+00:00",
+    "fetched_at": "2026-12-25T01:05:13.062406+00:00",
     "hash": "e46e13511fb3dfba84e673c3796ff7c8c50d8f2d4fb0ea083b631c1016f60299",
     "pdfs": [
       {
@@ -7240,7 +7240,7 @@
     "source_level": "市",
     "source_name": "高知市",
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:06.080435+00:00"
+    "failed_at": "2026-12-25T01:03:41.466008+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/104/r7jissizyokyo-hokoku.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/life/2/196/",
@@ -7910,7 +7910,7 @@
     "title": "中小企業等経営強化法に基づく支援制度（先端設備等導入計画）について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:42.249053+00:00",
+    "fetched_at": "2026-12-25T01:05:17.805020+00:00",
     "hash": "929b8a09e00129b50af8bdd4aebdf962244f579b961e302a4bd53d433e3b9893",
     "pdfs": [
       {
@@ -7972,7 +7972,7 @@
     "title": "こうち奨学金返還支援事業について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:26.556680+00:00",
+    "fetched_at": "2026-12-25T01:05:02.098358+00:00",
     "hash": "01fe57336f090b536c79fd12b816b9060489a0237f7725fdcf93dc547091e243",
     "pdfs": [
       {
@@ -8190,11 +8190,11 @@
   "https://www.city.kochi.kochi.jp/soshiki/128/akitenpo.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/life/2/196/1532/",
     "discovered_at": "2026-10-29T14:29:17.390701+00:00",
-    "link_title": "高知市空き店舗活用創業支援事業",
+    "link_title": "◎高知市空き店舗活用創業支援事について",
     "title": "高知市空き店舗活用創業支援事業",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:27.990258+00:00",
+    "fetched_at": "2026-12-25T01:05:04.075595+00:00",
     "hash": "9eee2446505b6edf60492c247e5926543197c8f3515847caf1c2fd85671dda20",
     "pdfs": [
       {
@@ -8423,7 +8423,7 @@
     "title": "高知市スマート農業推進事業費補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:48.323531+00:00",
+    "fetched_at": "2026-12-25T01:05:23.677720+00:00",
     "hash": "3bbbe86de8028d9843fc7b2fa9e90715654264436cc5d498ca207416604aa86c",
     "pdfs": [
       {
@@ -8517,7 +8517,7 @@
     "title": "令和4年度高知市中山間地域等直接支払交付金集落協定の概要及び実施状況の公表について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:16:32.016201+00:00",
+    "fetched_at": "2026-12-25T01:04:11.938023+00:00",
     "hash": "3f62bc1bcfc34030968511ce618c416f007f02e7bb7bbb67c41b332cf6728781",
     "pdfs": [
       {
@@ -8541,7 +8541,7 @@
     "title": "令和3年度高知市中山間地域等直接支払交付金集落協定の概要及び実施状況の公表について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:16:38.527027+00:00",
+    "fetched_at": "2026-12-25T01:04:18.441483+00:00",
     "hash": "800ea61d5d730bb74f7ac1ae0b0216e1d1f22cd1bb76ca15b046cc803433c7e4",
     "pdfs": [
       {
@@ -8565,7 +8565,7 @@
     "title": "令和2年度高知市中山間地域等直接支払交付金集落協定の概要及び実施状況の公表について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:16:48.503923+00:00",
+    "fetched_at": "2026-12-25T01:04:28.268692+00:00",
     "hash": "1b98f2b7ecb89cd900a78a3a2e9b85f37139a6dcb1022c762a660a19d22d5a2e",
     "pdfs": [
       {
@@ -8635,7 +8635,7 @@
     "title": "（小児慢性特定疾病）自立支援事業について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:45.036398+00:00",
+    "fetched_at": "2026-12-25T01:05:20.980113+00:00",
     "hash": "9583d17ad719f893badd7024a007a083c2d1cb01fcc2112ef8188bc170750b76",
     "pdfs": [
       {
@@ -9043,7 +9043,7 @@
     "title": "高知県観光振興推進事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:00.858753+00:00",
+    "fetched_at": "2026-12-25T01:04:58.404426+00:00",
     "hash": "b547d64dbbaba621214d8d74e94f525ec3361675bb8c8e513e96722909b30dc6",
     "pdfs": [
       {
@@ -9066,7 +9066,7 @@
     "title": "高知県土佐材流通促進事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:04.481994+00:00",
+    "fetched_at": "2026-12-25T01:04:59.903043+00:00",
     "hash": "c9f71b27366992ea21baee22c46bd9c299b8452c097fb022874f18780cdf6146",
     "pdfs": [
       {
@@ -9089,7 +9089,7 @@
     "title": "高知県県産材外商拡大総合支援事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:07.863115+00:00",
+    "fetched_at": "2026-12-25T01:05:03.656605+00:00",
     "hash": "c670c211a7a377fe1273ee016d4f41a935ad48aa0f1f0bf945cf991dcc6fc167",
     "pdfs": [
       {
@@ -9112,7 +9112,7 @@
     "title": "高知県土佐材流通促進事業費補助金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:12.007018+00:00",
+    "fetched_at": "2026-12-25T01:05:05.077269+00:00",
     "hash": "1c93f49acdae5dfcc4b4575ce4e15378af8ba4a6d071d92daf665690e3e8b767",
     "pdfs": [
       {
@@ -9131,7 +9131,7 @@
     "title": "高知県土佐材流通促進事業費補助金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:13.020592+00:00",
+    "fetched_at": "2026-12-25T01:05:09.343859+00:00",
     "hash": "c507b09be16dcc530f5a9f34856bd060bdd6956f8b455b8b1fb482383c1d56c3",
     "pdfs": [
       {
@@ -9150,7 +9150,7 @@
     "title": "高知県県産材外商拡大総合支援事業費補助金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:16.459546+00:00",
+    "fetched_at": "2026-12-25T01:05:12.357704+00:00",
     "hash": "843557d8f9164664466ec9981341c73bddb92891a73e462a35cbf88f9eafc53f",
     "pdfs": [
       {
@@ -9185,11 +9185,11 @@
   "https://www.pref.kochi.lg.jp/doc/2026072100125/": {
     "discovered_from": "https://www.pref.kochi.lg.jp/category/mokuteki/shinsei_todokede_hojokin/",
     "discovered_at": "2026-10-29T14:29:17.835732+00:00",
-    "link_title": "補助金の詳細（要綱等）はこちら！",
+    "link_title": "高知県電気自動車等導入促進事業費補助金交付要綱の一部改正について",
     "title": "高知県電気自動車等導入促進事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-19T23:45:39.610993+00:00",
+    "fetched_at": "2026-12-25T01:04:08.120142+00:00",
     "hash": "6b1f44a21dd97100078af1dba6bfb92d3e2e9ed4441291fad7e7de2867ad9b57",
     "pdfs": [
       {
@@ -9228,7 +9228,7 @@
     "title": "【募集終了のお知らせ】高知県太陽光発電設備等導入推進事業費補助金（令和８年度実施分：事業者用）",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:33:33.389413+00:00",
+    "fetched_at": "2026-12-25T01:04:12.850568+00:00",
     "hash": "39858fb6ff53ba881c71d1cdc3b3d4e0c42410c2644edc4697e99ffe1853ac55",
     "pdfs": [
       {
@@ -9256,7 +9256,7 @@
     "title": "高知県電気自動車等導入促進事業費補助金の申請について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:05.535596+00:00",
+    "fetched_at": "2026-12-25T01:04:43.006287+00:00",
     "hash": "ed143543d2b6dfafcd7f089bd6963b492f88aaa88806bd55e07b338e6669ab02",
     "pdfs": [
       {
@@ -9276,7 +9276,7 @@
     "title": "高知県太陽光発電設備等導入推進事業費補助金交付要綱の一部改正について（令和８年度実施分）",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:08:52.061538+00:00",
+    "fetched_at": "2026-12-25T01:04:10.703945+00:00",
     "hash": "aea487c549059c6a9e219fe1f2a48ec4d502df31772457f5f88c55d6e1d3ced6",
     "pdfs": [
       {
@@ -9307,7 +9307,7 @@
     "title": "高知県漁業指導通信事業費補助金交付要綱の改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:18.293017+00:00",
+    "fetched_at": "2026-12-25T01:05:13.891335+00:00",
     "hash": "e4c28b4d58f735b3e99b987fd6504b52fa9e8cfbd8d0b9f185b767920850ef9f",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -9321,7 +9321,7 @@
     "title": "高知県沿岸漁業無線ネットワーク運営事業費補助金交付要綱の改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:21.776159+00:00",
+    "fetched_at": "2026-12-25T01:05:17.209849+00:00",
     "hash": "4e73cfb3ccaafa2bae8e2542500420ff6b02054a5d4fac803f6a59b625e96942",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -9335,7 +9335,7 @@
     "title": "水産業振興課が所管する補助事業等の一覧",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:10.044569+00:00",
+    "fetched_at": "2026-12-25T01:04:47.509058+00:00",
     "hash": "d4992c5b68ba1172db1ae6a0066c78b67d0d785d09f188608cb3a9868ee173a5",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -9350,7 +9350,7 @@
     "title": "高知県リマ区域周辺漁業用施設設置事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:23.494091+00:00",
+    "fetched_at": "2026-12-25T01:05:18.337063+00:00",
     "hash": "d79e0d2fe99e4466d6b76fc8f0551dc17d7521ff710fd93d7ebf81554b18893f",
     "pdfs": [
       {
@@ -9377,7 +9377,7 @@
     "title": "高知県あったかふれあいセンター事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:26.344296+00:00",
+    "fetched_at": "2026-12-25T01:05:21.467218+00:00",
     "hash": "21a61a4ccffd6a3f032432bb30f858acf597a180f8d8c2ec18c9d7010ecc49d6",
     "pdfs": [
       {
@@ -9408,7 +9408,7 @@
     "title": "高知県あったかふれあいセンター事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:10:28.801009+00:00",
+    "fetched_at": "2026-12-25T01:05:22.906738+00:00",
     "hash": "cbf79d22378edb64d67f13da8dfe28010051a96a7636b4a132bc466a83a2b14d",
     "pdfs": [
       {
@@ -9522,7 +9522,7 @@
     "title": "高知県介護事業所等サービス継続支援事業費補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:14.780202+00:00",
+    "fetched_at": "2026-12-25T01:04:52.161056+00:00",
     "hash": "6a9950a7e59d48b02e6b65dd46039ca65df7fc417d33a3897325edc930b52ebb",
     "pdfs": [
       {
@@ -9566,7 +9566,7 @@
     "title": "中山間地域介護サービス確保対策事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:19.659469+00:00",
+    "fetched_at": "2026-12-25T01:04:56.899709+00:00",
     "hash": "fffb4635297dd31e9e44466cbd891a54a85971b03d65cd2cedd8cb9c2b7d9a2e",
     "pdfs": [
       {
@@ -9586,7 +9586,7 @@
     "title": "軽費老人ホーム事務費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:24.062299+00:00",
+    "fetched_at": "2026-12-25T01:05:01.453713+00:00",
     "hash": "30b20a43bf88ce4bf485220be6c9c5262487642e79ecaa2f085b09c33d48efef",
     "pdfs": [
       {
@@ -9702,7 +9702,7 @@
     "title": "【申請受付を終了しました】高知県求人情報発信等支援事業費補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:33.148477+00:00",
+    "fetched_at": "2026-12-25T01:05:10.882078+00:00",
     "hash": "eb350afaf12d31a237fb49c3920186ae84602b9ced61f0688723f5c79f9eccf6",
     "pdfs": [
       {
@@ -9836,7 +9836,7 @@
     "title": "令和７年度高知県食品加工施設等整備促進事業費補助金の採択事業の決定について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:37.564457+00:00",
+    "fetched_at": "2026-12-25T01:05:15.351168+00:00",
     "hash": "e976564914d272b31a767a03db364e645ab07966ce03d4dfd0a2ba354588f8c8",
     "pdfs": [
       {
@@ -9894,7 +9894,7 @@
     "title": "令和６年度高知県食品加工施設等整備促進事業費補助金の採択事業の決定について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:42.345685+00:00",
+    "fetched_at": "2026-12-25T01:05:19.945337+00:00",
     "hash": "9536cc8072731212dbbbc7a5cf70dc14cba8f6fad627d2581439281b3e122075",
     "pdfs": [
       {
@@ -9969,7 +9969,7 @@
     "title": "令和８年度高知県在宅医療提供体制整備事業費補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:46.631000+00:00",
+    "fetched_at": "2026-12-25T01:05:24.631871+00:00",
     "hash": "934cc7109306cffd26cf2901bae07d396f4f678a6e747aea29e73d348b49cd3a",
     "pdfs": [
       {
@@ -10683,7 +10683,7 @@
     "title": "ダム周辺環境整備事業交付金について［電気工水課］",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:28.556166+00:00",
+    "fetched_at": "2026-12-25T01:05:06.147743+00:00",
     "hash": "35d282be32155cc5c4e8de7eec7556bd90350327c63b7b2b8f0b2325a2bf59f4",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -10798,7 +10798,7 @@
   "https://www.pref.kochi.lg.jp/doc/2026030900040/": {
     "discovered_from": "https://www.pref.kochi.lg.jp/category/bunya/shigoto_sangyo/hojo_shien/",
     "discovered_at": "2026-10-29T14:29:17.850856+00:00",
-    "link_title": "令和８年度高知県中小企業等融資制度（県制度融資）について",
+    "link_title": "経営支援課のホームページ",
     "title": "令和８年度高知県中小企業等融資制度（県制度融資）について",
     "state": "candidate",
     "reason": "制度候補語を検出",
@@ -10913,7 +10913,7 @@
     "title": "県営水力発電所を活用した「高知家応援でんき」第2期（2025～2027年度)を受付しています［電気工水課］",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:06.164900+00:00",
+    "fetched_at": "2026-12-25T01:04:17.216149+00:00",
     "hash": "14c264226f881320470a0f9dd954878f4a194f0e4df307746987f148b5d44990",
     "pdfs": [
       {
@@ -10967,7 +10967,7 @@
     "source_name": "高知県",
     "html_extraction_version": 4,
     "last_error": "redirect outside source allowlist",
-    "failed_at": "2026-12-24T01:08:08.059577+00:00"
+    "failed_at": "2026-12-25T01:03:44.449809+00:00"
   },
   "https://www.chusho.meti.go.jp/sapoin/index.php/about/": {
     "source_id": "chusho",
@@ -10985,7 +10985,7 @@
     "title": "令和７年度高知県デジタル技術活用促進事業費補助金【一般枠】",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:13.570908+00:00",
+    "fetched_at": "2026-12-25T01:03:52.203047+00:00",
     "hash": "f7a91eb15ad809229c3b2697ff53a67ca77eb710c70807c6874240e6078ca9df",
     "pdfs": [
       {
@@ -11017,7 +11017,7 @@
     "title": "令和４年度 高知県デジタル化計画実行支援事業費補助金 募集",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:08.744287+00:00",
+    "fetched_at": "2026-12-25T01:03:45.251187+00:00",
     "hash": "40295bc8e611da339a2a5e9f3b0e64fe011700916e4b1784fa3ad79215ae632a",
     "pdfs": [
       {
@@ -11049,7 +11049,7 @@
     "title": "※9月分の募集はありません",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-24T01:08:20.404872+00:00",
+    "fetched_at": "2026-12-25T01:04:01.456151+00:00",
     "hash": "785fd8f6e7f4f471bb60e21e5ed10de9b2c29d43f334d2ebe8f25008e704ca5d",
     "pdfs": [
       {
@@ -11104,7 +11104,7 @@
     "title": "令和6年8月1日(木)から一般枠のみ追加募集します！ 【予算額：約1100万円】 ※令和4年度・令和5年度デジタル技術活用促進事業費補助金の交付を受けていない事業者に限り申請可能です。",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:18.388642+00:00",
+    "fetched_at": "2026-12-25T01:03:58.441882+00:00",
     "hash": "72cf5bd3ad5a6b1406185378c40ac9324cf9d6060156e562f104026cb1098de1",
     "pdfs": [
       {
@@ -11173,7 +11173,7 @@
     "title": "令和４年度新事業チャレンジ支援事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:23.532084+00:00",
+    "fetched_at": "2026-12-25T01:04:06.212291+00:00",
     "hash": "10c2039b21e6e06ca6d885c5c621850c0b31f3cb33dd373629ce77c6cb545dd3",
     "pdfs": [
       {
@@ -11221,7 +11221,7 @@
     "title": "新事業チャレンジ支援事業費補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:27.291067+00:00",
+    "fetched_at": "2026-12-25T01:04:11.486833+00:00",
     "hash": "2264fcabf96107538e5d89b3b550ab3d1e0551c8fed5c171737eacf6e1f45785",
     "pdfs": [
       {
@@ -11317,11 +11317,11 @@
   "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/about/": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/117/ijusienkin.html",
     "discovered_at": "2026-10-29T14:29:18.131478+00:00",
-    "link_title": "高知市二段階移住支援事業費補助金",
+    "link_title": "支援制度について",
     "title": "高知市二段階移住 支援事業費補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:20.470771+00:00",
+    "fetched_at": "2026-12-25T01:05:01.011422+00:00",
     "hash": "95e04d64c81a3887b1fa1338ac8979d2fd1bfad47f0d3e278f6b67ee88a62253",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11332,7 +11332,7 @@
   "https://www.city.kochi.kochi.jp/soshiki/117/uimagoturn.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/117/ijusienkin.html",
     "discovered_at": "2026-10-29T14:29:18.131482+00:00",
-    "link_title": "「高知市UI孫ターン支援事業費補助金」の支給について※転入前に、高知市移住・定住促進課への事前相談が必須となります。",
+    "link_title": "高知市ＵＩ孫ターン支援事業費補助金",
     "title": "「高知市UI孫ターン支援事業費補助金」の支給について※転入前に、高知市移住・定住促進課への事前相談が必須となります。",
     "state": "candidate",
     "reason": "制度候補語を検出",
@@ -11360,7 +11360,7 @@
   "https://www.city.kochi.kochi.jp/soshiki/150/shinseikatsu.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/117/ijusienkin.html",
     "discovered_at": "2026-10-29T14:29:18.131486+00:00",
-    "link_title": "結婚新生活支援事業費補助金",
+    "link_title": "高知市結婚新生活支援事業補助金",
     "title": "高知市結婚新生活支援事業補助金",
     "state": "candidate",
     "reason": "制度候補語を検出",
@@ -11462,7 +11462,7 @@
     "discovered_at": "2026-10-29T14:29:18.131496+00:00",
     "link_title": "地方創生移住支援事業（移住支援金）について",
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:10.030428+00:00"
+    "failed_at": "2026-12-25T01:03:47.193077+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/117/bocchirituushin.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/117/",
@@ -11471,12 +11471,16 @@
     "title": "高知市移住・定住情報「暮らすにぼっちり通信」",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:35.473353+00:00",
-    "hash": "ae9bb79c27e31d5c7c6dbc7a587329576608a807690af9587d3e558cf4b551cc",
+    "fetched_at": "2026-12-25T01:04:09.841751+00:00",
+    "hash": "370e5d459758e9a41ca369f6ac2b249fdc0104ca8ab4a07803cf34c41c000a8d",
     "pdfs": [
       {
+        "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/187578.pdf",
+        "title": "暮らすにぼっちり通信 令和8年11・12月号 [PDFファイル／4.68MB]"
+      },
+      {
         "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/185555.pdf",
-        "title": "暮らすにぼっちり通信 令和8年9・10月号 [PDFファイル／5.12MB]"
+        "title": "令和8年9・10月号 [PDFファイル／5.12MB]"
       },
       {
         "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/183252.pdf",
@@ -11758,7 +11762,7 @@
     "title": "令和8年度高知市移住・定住促進Web広告配信業務委託に関する契約の締結について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:37.234441+00:00",
+    "fetched_at": "2026-12-25T01:04:14.329515+00:00",
     "hash": "e75e5c1ffa70cf5aed7db43c783eaa69d2044004760798fdd7e1fedc2106d5b3",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11772,7 +11776,7 @@
     "title": "令和8年度高知市移住・定住促進Ｗｅｂ広告配信業務公募型プロポーザルの審査結果について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:42.179978+00:00",
+    "fetched_at": "2026-12-25T01:04:16.346017+00:00",
     "hash": "e14b9c0fa74e56f43d520a05b0157f633f10c286b55c25ca29ef026c8c174513",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11786,7 +11790,7 @@
     "title": "移住・定住関係のパンフレット等の一覧",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:43.860305+00:00",
+    "fetched_at": "2026-12-25T01:04:20.652365+00:00",
     "hash": "afa5ffda6ce3ff536b6cda45f8a59d88f0f5294cf56a5c57cdf17bcc10c49452",
     "pdfs": [
       {
@@ -11821,7 +11825,7 @@
     "title": "高知市移住PR動画「ぼっち、ぼっちりに。」第1話～第4話（最終話）公開中！",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:48.031707+00:00",
+    "fetched_at": "2026-12-25T01:04:21.759694+00:00",
     "hash": "f2c0703db83b1a654847c0130ce7a37ef24933c8c5b3ea2cf18b371aa0ae0078",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11835,7 +11839,7 @@
     "title": "「縁結び大学」に高知市の暮らし・仕事・支援情報が掲載されました！",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:50.223149+00:00",
+    "fetched_at": "2026-12-25T01:04:24.746910+00:00",
     "hash": "526e0cc1dc64d811929821e1fde5cc050c946f37f5d2fdea08b1f476f1d650cf",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11845,12 +11849,12 @@
   "https://www.city.kochi.kochi.jp/kochi-life/": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/117/",
     "discovered_at": "2026-10-29T14:29:18.157726+00:00",
-    "link_title": "高知市移住・定住ポータルサイト「こうちらいふ」",
+    "link_title": "高知市移住・定住特設サイト「こうちらいふ」",
     "title": "こうちらいふ｜高知市で暮らす高知市移住支援サイト",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:53.691935+00:00",
-    "hash": "1c4d6f0adf260bd02e6efed793c6ff4682929ec1b6c09a6b74ec7563e0f9f592",
+    "fetched_at": "2026-12-25T01:04:26.423111+00:00",
+    "hash": "c9d4d9b9c2b5f1484310d5c1326af0d1bfc73c826b6cf70924a5fbabe3fd5982",
     "pdfs": [],
     "source_id": "kochi_city",
     "source_level": "市",
@@ -11859,11 +11863,11 @@
   "https://www.city.kochi.kochi.jp/kochi-life/pages/interview.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/117/",
     "discovered_at": "2026-10-29T14:29:18.157736+00:00",
-    "link_title": "移住者インタビューについて",
+    "link_title": "移住者インタビューはこちら",
     "title": "移住者インタビュー - こうちらいふ",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:55.197859+00:00",
+    "fetched_at": "2026-12-25T01:04:31.041166+00:00",
     "hash": "c3077b25f21d623c21df6dbb05b2d2748ad2bbbc254ecf791125c0c8d1dd551c",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11877,7 +11881,7 @@
     "title": "高知市移住・定住情報ホームページ「こうちらいふ」について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:59.097149+00:00",
+    "fetched_at": "2026-12-25T01:04:34.213663+00:00",
     "hash": "ebec3334e92bbc895a826341d581950ce39f5382684c2a1ca3741380291d0887",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11891,7 +11895,7 @@
     "title": "よさこい移住プロジェクトとは - こうちらいふ",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:00.759870+00:00",
+    "fetched_at": "2026-12-25T01:04:35.537626+00:00",
     "hash": "dc9d8c1c4478baa40597d946a4cdaac50ccec8c7ec762625756ad25ae52c12ab",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11905,7 +11909,7 @@
     "title": "令和8年度高知市二段階移住プロモーション業務委託に関する契約の締結について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:03.606417+00:00",
+    "fetched_at": "2026-12-25T01:04:38.687875+00:00",
     "hash": "8eb768240f138916c21f6abfe3187c7f07fb7b7e3577845fbb09c06c28567773",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11919,7 +11923,7 @@
     "title": "令和8年度高知市二段階移住プロモーション業務公募型プロポーザルの審査結果について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:05.496273+00:00",
+    "fetched_at": "2026-12-25T01:04:40.497092+00:00",
     "hash": "799845344a7b2f99d4884fdb548518102e37e847e7ccfe650369563d7c9d4e8d",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11933,7 +11937,7 @@
     "title": "令和7年度高知市二段階移住プロモーション業務委託に関する契約の締結について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:08.495768+00:00",
+    "fetched_at": "2026-12-25T01:04:43.473415+00:00",
     "hash": "37445b20bc75df37bae32f5c50be3cc195e480e5caf912fd3c74203221e6ee9f",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11947,7 +11951,7 @@
     "title": "令和7年度高知市二段階移住プロモーション業務公募型プロポーザルの審査結果について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:09.795470+00:00",
+    "fetched_at": "2026-12-25T01:04:45.207960+00:00",
     "hash": "a3d9d534a3283d86b061203884883196db6db97b51c6f14ff8f44d8cf3b0bf50",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11961,7 +11965,7 @@
     "title": "「こうち二段階移住」プロモーション新動画と人気漫画家ミツコさんによる「こうちプチ移住旅」レポ漫画を公開しました！",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:12.763698+00:00",
+    "fetched_at": "2026-12-25T01:04:48.213004+00:00",
     "hash": "6433be881a0d0ce3d3c22d253a5b82cf9b54e46fe0b378f29d40053efb3d82bc",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11975,7 +11979,7 @@
     "title": "～愛のある移住のかたち。～こうち二段階移住特設サイト",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:14.269969+00:00",
+    "fetched_at": "2026-12-25T01:04:50.012993+00:00",
     "hash": "aaddec8cd994eee49f4f5a34c5b2e745c50d79e6be9e2a7339b287432dea41ba",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -11989,7 +11993,7 @@
     "title": "高知市地域おこし協力隊について（募集あり）",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:17.688628+00:00",
+    "fetched_at": "2026-12-25T01:04:52.700407+00:00",
     "hash": "a6165f437ed0aa4feee294ce43a636fb5ce443a412cc1f4908d433a5044579b3",
     "pdfs": [
       {
@@ -12028,7 +12032,7 @@
     "title": "【令和9年5月採用予定】高知市地域おこし協力隊を募集！ミッションは「高知市への移住・定住促進プロモーション業務」",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:18.800654+00:00",
+    "fetched_at": "2026-12-25T01:04:54.230592+00:00",
     "hash": "c424c2c55ce50425982d5e7d5f5711ecb1bcc8e7373da3dd977f2a25c79c5698",
     "pdfs": [
       {
@@ -12055,7 +12059,7 @@
     "title": "高知市移住・定住促進計画について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:22.023953+00:00",
+    "fetched_at": "2026-12-25T01:04:57.582807+00:00",
     "hash": "702ddfd5c8916bce89837011ae1900e0196f95bb7f2524f181a2fb20b31f5585",
     "pdfs": [
       {
@@ -12233,7 +12237,7 @@
     "title": "令和7年度までに認定を受けた木造除却補助金の提出書類（様式）",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:17:02.111547+00:00",
+    "fetched_at": "2026-12-25T01:04:42.279369+00:00",
     "hash": "bb8cdfc2f9b5a8c364639a45bdc3c0080a63ba004c8392889fc957dfc2993511",
     "pdfs": [
       {
@@ -12268,7 +12272,7 @@
     "title": "令和7年度までに認定を受けた耐震補助金の提出書類（様式）",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:17:06.588039+00:00",
+    "fetched_at": "2026-12-25T01:04:46.698973+00:00",
     "hash": "0a255ffad78d6a98c563f8f5abfd741c0556385de9f4e65f02952b7aa03db7b9",
     "pdfs": [
       {
@@ -12387,7 +12391,7 @@
     "title": "高知県中小企業耐震診断等支援事業リンク",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:30.984077+00:00",
+    "fetched_at": "2026-12-25T01:05:07.082241+00:00",
     "hash": "fcbb27a45f300894fee3c9ce611665645eb34beaef6d3c985be82d0a67201270",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -12397,7 +12401,7 @@
   "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/qa/": {
     "discovered_from": "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/about/",
     "discovered_at": "2026-10-29T14:29:50.998262+00:00",
-    "link_title": "補助金について",
+    "link_title": "補助金のQ&Aはこちら",
     "title": "補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
@@ -12413,8 +12417,8 @@
     "title": "耐震支援・情報提供",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:54:30.060009+00:00",
-    "hash": "37fe5b85afd5855a98d5445aefe2178fe1b76475d61dec53cc024f46a16e8243",
+    "fetched_at": "2026-12-25T01:04:01.891285+00:00",
+    "hash": "a1d08c132dba220c500e5c360797b0b063dabbf0bb1b87209e6a400dc30889f7",
     "pdfs": [],
     "source_id": "kochi_city",
     "source_level": "市",
@@ -12427,7 +12431,7 @@
     "title": "再生可能エネルギー等に関する支援",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:08:58.712438+00:00",
+    "fetched_at": "2026-12-25T01:04:15.028169+00:00",
     "hash": "86d2c1b371831d030cf91b29d3b34c66817222d84bfac63b93e4f6691dfabe3a",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -12441,7 +12445,7 @@
     "title": "よさこい移住人インタビュー - こうちらいふ",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-04T10:31:42.382458+00:00",
+    "fetched_at": "2026-12-25T01:04:29.847892+00:00",
     "hash": "5b99600d2c57790b19c230c731b24f50e1746c07a871fff9b2d8b0c959aac136",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -12496,7 +12500,7 @@
     "title": "高知県漁業就業支援事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:10.341629+00:00",
+    "fetched_at": "2026-12-25T01:04:21.089053+00:00",
     "hash": "c30d602524066831ae24ff8a2f817a72d8744c8dd22e9e52fccf553d95bfaeba",
     "pdfs": [
       {
@@ -12551,7 +12555,7 @@
     "title": "高知県水産業強化支援事業費補助金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:20.171027+00:00",
+    "fetched_at": "2026-12-25T01:04:25.976849+00:00",
     "hash": "660aac860b1d0b06f6a4c7b82e3a5b538d03f8f2481487d5960b960c4e187d90",
     "pdfs": [
       {
@@ -12578,7 +12582,7 @@
     "title": "高知県燃油等高騰緊急対策機器導入支援事業費補助金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:24.575663+00:00",
+    "fetched_at": "2026-12-25T01:04:27.788273+00:00",
     "hash": "bc72533fc7548840e9a99ecfc47bb2170135730717012d0d642af1621b38d2a4",
     "pdfs": [
       {
@@ -12597,7 +12601,7 @@
     "title": "高知県ものづくり省力化設備投資支援事業費補助金【一般枠】",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:32.136807+00:00",
+    "fetched_at": "2026-12-25T01:04:18.019751+00:00",
     "hash": "84018d85f5fa325aefb5323b6ec91bf11dcc74f0b1166fa3b6e6f6d5f9f01a38",
     "pdfs": [
       {
@@ -12625,7 +12629,7 @@
     "title": "高知県ものづくり省力化設備投資支援事業費補助金【DX推進枠】",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-24T01:08:33.629909+00:00",
+    "fetched_at": "2026-12-25T01:04:19.840753+00:00",
     "hash": "c4c4239f1f648fcf9860a449f119be63a8d24454d51aa8290a105ad81cd2149e",
     "pdfs": [
       {
@@ -12653,7 +12657,7 @@
     "title": "こうち二段階移住 ～愛のある移住のかたち。～",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:46.683648+00:00",
+    "fetched_at": "2026-12-25T01:05:22.448352+00:00",
     "hash": "4473232224c22ae12ac5f34b4811d917e42d32add8e887abbb842c22fcb5c6ac",
     "pdfs": [],
     "source_id": "kochi_city",
@@ -12719,11 +12723,11 @@
   "https://www.pref.kochi.lg.jp/doc/2024031400644/": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/40/syougakukin.html",
     "discovered_at": "2026-10-29T21:14:33.077927+00:00",
-    "link_title": "こうち奨学金返還支援事業について",
+    "link_title": "こうち奨学金返還支援事業について（高知県産業振興推進部産業政策課）",
     "title": "こうち奨学金返還支援事業について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:26.563469+00:00",
+    "fetched_at": "2026-12-25T01:04:30.338352+00:00",
     "hash": "e5d4439cd5835f0a6f869441ad97f082a09b24a3a5c83597f8daa5bab3840815",
     "pdfs": [
       {
@@ -12750,11 +12754,11 @@
   "https://www.pref.kochi.lg.jp/doc/2025021300043/": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/40/syougakukin.html",
     "discovered_at": "2026-10-29T21:14:33.077937+00:00",
-    "link_title": "各種募集情報（支援対象者の事前登録・登録企業）はこちら",
+    "link_title": "こうち奨学金返還支援事業・募集情報について（高知県産業振興推進部産業政策課）",
     "title": "こうち奨学金返還支援事業・募集情報について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:32.754653+00:00",
+    "fetched_at": "2026-12-25T01:04:31.805858+00:00",
     "hash": "a8096f03dc6f672040a7c65019275a9f73a67907e40f88ad742bd950298a3ce1",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -12768,7 +12772,7 @@
     "title": "高知県中小企業耐震診断等支援事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:32.287243+00:00",
+    "fetched_at": "2026-12-25T01:05:07.881188+00:00",
     "hash": "27f7a38bad3b4e10d578aec0f7f3968511190c649603d209d200d25edeeb66a0",
     "pdfs": [
       {
@@ -14490,7 +14494,7 @@
   "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/re_reportlist/list/single32.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/",
     "discovered_at": "2026-10-30T21:09:37.379012+00:00",
-    "link_title": "NEW! 動くことで見えてきた、 林業+αの生き方。 原田 翼考さん 二段階移住（二段階目） Iターン 梼原町",
+    "link_title": "動くことで見えてきた、 林業+αの生き方。 原田 翼考さん 二段階移住（二段階目） Iターン 梼原町",
     "title": "動くことで見えてきた、林業+αの生き方。｜移住レポート｜こうち二段階移住 ～愛のある移住のかたち。～",
     "state": "discovery",
     "reason": "発見元または対象外",
@@ -14504,7 +14508,7 @@
   "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/re_reportlist/list/single30.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/",
     "discovered_at": "2026-10-30T21:09:37.379027+00:00",
-    "link_title": "NEW! 「良い酒を届ける」という思いを胸に、高知の暮らしを味わう。 森川 颯斗さん 二段階移住（一段階目） Iターン 高知市",
+    "link_title": "「良い酒を届ける」という思いを胸に、高知の暮らしを味わう。 森川 颯斗さん 二段階移住（一段階目） Iターン 高知市",
     "title": "「良い酒を届ける」という思いを胸に、高知の暮らしを味わう。｜移住レポート｜こうち二段階移住 ～愛のある移住のかたち。～",
     "state": "discovery",
     "reason": "発見元または対象外",
@@ -14518,7 +14522,7 @@
   "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/report_list/single36.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/deeps/01/010999/renkei-nidankaiiju/",
     "discovered_at": "2026-10-30T21:09:37.379036+00:00",
-    "link_title": "NEW! 「ゆず」に魅せられ高知へ。 二段階移住で描く産地の未来 岡山 栄子さん 二段階移住（一段階目） Iターン 高知市",
+    "link_title": "「ゆず」に魅せられ高知へ。 二段階移住で描く産地の未来 岡山 栄子さん 二段階移住（一段階目） Iターン 高知市",
     "title": "「ゆず」に魅せられ高知へ。二段階移住で描く産地の未来｜移住レポート｜こうち二段階移住 ～愛のある移住のかたち。～",
     "state": "discovery",
     "reason": "発見元または対象外",
@@ -14569,7 +14573,7 @@
     "title": "大旺新洋おまち多目的広場の貸付けについて （貸付けに関する手引きを改正しました）",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:11.532929+00:00",
+    "fetched_at": "2026-12-25T01:04:51.573324+00:00",
     "hash": "7cb5a32ad108e2cce7953ea506a934d719db2b1f1f7546eaa78ff90c7558053c",
     "pdfs": [
       {
@@ -14742,7 +14746,7 @@
     "title": "高知市子どもまちづくり基金助成金事業「こうちこどもファンド」とは？",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:30.099367+00:00",
+    "fetched_at": "2026-12-25T01:05:10.376672+00:00",
     "hash": "6a42688edeaf216c725b436ea9f7c3453588799eb4019856859713f9772c2147",
     "pdfs": [
       {
@@ -15134,7 +15138,7 @@
     "title": "中途採用力向上セミナー開催及び個別フォロー支援実施のお知らせ",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:40.253444+00:00",
+    "fetched_at": "2026-12-25T01:04:40.066924+00:00",
     "hash": "58f69893705d9d1ee7021d803b6d161d971313dba9986578ac187695b0596517",
     "pdfs": [
       {
@@ -15177,11 +15181,11 @@
   "https://www.pref.kochi.lg.jp/doc/2024031900304/": {
     "discovered_from": "https://www.pref.kochi.lg.jp/doc/2024031400644/",
     "discovered_at": "2026-10-31T21:15:06.422253+00:00",
-    "link_title": "こうち奨学金返還支援事業・支援対象者事前登録後の各種手続きについて",
+    "link_title": "支援対象者の認定内容の変更",
     "title": "こうち奨学金返還支援事業・支援対象者事前登録後の各種手続きについて",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:35.221912+00:00",
+    "fetched_at": "2026-12-25T01:04:35.178255+00:00",
     "hash": "5be900dcf0818fc50a853643b54ea82bc1986e3761547198285fda3c6786a4c1",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -15195,7 +15199,7 @@
     "title": "企業の魅力発信支援事業（マッチング支援）について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:37.788246+00:00",
+    "fetched_at": "2026-12-25T01:04:36.696869+00:00",
     "hash": "ab03d8a56324279f3945a587d36d25f4b6cca4aaaf9e838b1f0f11fbf75dc764",
     "pdfs": [
       {
@@ -15277,7 +15281,7 @@
     "discovered_at": "2026-10-31T21:16:15.963772+00:00",
     "link_title": "高知県コンテナ苗生産基盤施設等整備事業費補助金交付要綱の一部改正について",
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-21T00:09:43.034751+00:00"
+    "failed_at": "2026-12-25T01:04:41.060967+00:00"
   },
   "https://www.pref.kochi.lg.jp/doc/2026030800012/": {
     "discovered_from": "https://www.pref.kochi.lg.jp/soshiki/030301/",
@@ -15383,7 +15387,7 @@
     "title": "高知県森の工場活性化対策事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:16:30.601402+00:00",
+    "fetched_at": "2026-12-25T01:03:42.207248+00:00",
     "hash": "75d97deb66a6e72aad4180a87c89f805a03b290fe6d29cbdae1466a4a495bd98",
     "pdfs": [
       {
@@ -15402,7 +15406,7 @@
     "title": "高知県林内路網アップグレード事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:16:34.948266+00:00",
+    "fetched_at": "2026-12-25T01:03:49.299301+00:00",
     "hash": "6a9dd4e0d1c4d369fd2e5a489f41be3b0ffce91e2641cc29bae9a4b05c26eef1",
     "pdfs": [
       {
@@ -15421,7 +15425,7 @@
     "title": "高知県森林資源再生支援事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:16:37.083604+00:00",
+    "fetched_at": "2026-12-25T01:03:55.621117+00:00",
     "hash": "d9cc64f0319f8d9175fc9dbbae7d09d7e5c353e016244751129a3ee98116f129",
     "pdfs": [
       {
@@ -15440,7 +15444,7 @@
     "title": "高知県森林資源再生支援事業実施要領の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:16:40.540849+00:00",
+    "fetched_at": "2026-12-25T01:04:00.552846+00:00",
     "hash": "b57b18918205b403e0c4e488c091ea3542e6555612b698a07813203f160c8dc6",
     "pdfs": [
       {
@@ -15459,7 +15463,7 @@
     "title": "高知県森林資源循環利用促進事業費補助金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-15T15:16:42.618510+00:00",
+    "fetched_at": "2026-12-25T01:04:02.735593+00:00",
     "hash": "cb11b7c25dec928b7f6626ce1c0147c98bd8c2b508aa55ce912d90cd04dae75d",
     "pdfs": [
       {
@@ -18615,7 +18619,7 @@
     "source_name": "高知市",
     "html_extraction_version": 4,
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:07.583300+00:00"
+    "failed_at": "2026-12-25T01:03:43.839874+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/24/chusankanhojokin.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/24/",
@@ -18624,7 +18628,7 @@
     "title": "高知市中山間地域介護サービス確保対策事業補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:16:43.663391+00:00",
+    "fetched_at": "2026-12-25T01:04:23.732471+00:00",
     "hash": "8cf5570d3c43606edab49caa0bf431ee2aab1fe61e8ad65aeaaa6d5c73cedcbb",
     "pdfs": [
       {
@@ -18667,7 +18671,7 @@
     "title": "スプリンクラー設備等、認知症高齢者グループホーム等の防災改修等、非常用自家発電設備、水害対策強化、給水設備、ブロック塀等改修、換気設備等の整備に係る補助金の協議について（令和8年度地域介護・福祉空間整備等施設整備交付金に係る一次協議）",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:15.982239+00:00",
+    "fetched_at": "2026-12-25T01:04:56.393905+00:00",
     "hash": "97e0d06ec0d8f7f3b8b956fd9da36b5565e7142c729ac63dcea79232d6dd18f0",
     "pdfs": [
       {
@@ -18814,7 +18818,7 @@
     "title": "令和6年2月からの介護職員処遇改善支援補助金について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:25.643969+00:00",
+    "fetched_at": "2026-12-25T01:05:05.641612+00:00",
     "hash": "1ea3ee6c70c7947f7ad19c7b14b9bb2c35bf908bcc07b42fa6067754f44c7496",
     "pdfs": [
       {
@@ -18847,7 +18851,7 @@
     "source_name": "高知市",
     "html_extraction_version": 4,
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:12.464105+00:00"
+    "failed_at": "2026-12-25T01:03:50.449508+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/25/sanzensango.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/25/",
@@ -18889,7 +18893,7 @@
     "title": "はり・きゅう・マッサージ施術費の助成制度のお知らせ",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:17:43.851873+00:00",
+    "fetched_at": "2026-12-25T01:05:19.415020+00:00",
     "hash": "01d186659a56a42c3cc9e82a142142812b87fd6dba4f9c360c2f77778fd4ad5e",
     "pdfs": [
       {
@@ -19219,7 +19223,7 @@
     "source_name": "高知市",
     "html_extraction_version": 4,
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:17.269461+00:00"
+    "failed_at": "2026-12-25T01:03:56.791029+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/36/koutisiseikatueiseikankeieigyousyabukkakoutoukyuutaisakukyuuhukinet.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/36/",
@@ -19236,7 +19240,7 @@
     "source_name": "高知市",
     "html_extraction_version": 4,
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:22.227986+00:00"
+    "failed_at": "2026-12-25T01:04:04.321353+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/37/daityougankobetukensin.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/37/",
@@ -21123,7 +21127,7 @@
     "discovered_at": "2026-11-07T21:06:00.558302+00:00",
     "link_title": "高知県農業政策課（多面的機能支払交付金）",
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:14.882413+00:00"
+    "failed_at": "2026-12-25T01:03:53.625773+00:00"
   },
   "https://www.city.kochi.kochi.jp/soshiki/91/08kaisei.html": {
     "discovered_from": "https://www.city.kochi.kochi.jp/soshiki/91/",
@@ -22450,7 +22454,7 @@
     "title": "保育士修学資金等貸付事業をご活用ください",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-21T00:10:43.328686+00:00",
+    "fetched_at": "2026-12-25T01:03:57.615960+00:00",
     "hash": "3abe3299f9ea903e90c58e266332cfb582496b32bb4e9f78273e7d823bc91599",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -22465,7 +22469,7 @@
     "title": "介護福祉士等に関する貸付制度について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:33:45.405283+00:00",
+    "fetched_at": "2026-12-25T01:04:24.343667+00:00",
     "hash": "e2cbc43368faac5975fbcb92a29358fb226da662cdef8d20de6facceb4b843f3",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -23506,7 +23510,7 @@
     "discovered_at": "2026-11-19T02:15:12.678667+00:00",
     "link_title": "業務改善助成金の制度拡充について",
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:05.089472+00:00"
+    "failed_at": "2026-12-25T01:03:40.083176+00:00"
   },
   "https://j-net21.smrj.go.jp/": {
     "source_id": "jnet21",
@@ -23542,7 +23546,7 @@
     "title": "令和８年度高知県中小企業設備資金利子補給制度要綱及び令和８年度高知県中小企業設備資金利子補給金交付要綱の制定について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:12.556023+00:00",
+    "fetched_at": "2026-12-25T01:04:22.566281+00:00",
     "hash": "f19945bef1cb3d2cacb171adda46bda2d07f37e68a477bfb61b745a52ee0bfff",
     "pdfs": [
       {
@@ -24223,8 +24227,8 @@
     "title": "各補助金の受付状況",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-15T15:16:52.987371+00:00",
-    "hash": "2ae11e0cadccb0af19322e2abedc3db8d9e6adc31b80e566b17e0d263dbf55bf",
+    "fetched_at": "2026-12-25T01:04:32.942138+00:00",
+    "hash": "96968760aefa1cca50b5444018fdeed615e088539aac410e98e3f18c460d7325",
     "pdfs": [],
     "source_id": "kochi_city",
     "source_level": "市",
@@ -24238,7 +24242,7 @@
     "title": "令和8年度第2回地域活性化住宅（子育て世帯向け）の入居者の募集について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-12T10:55:35.856436+00:00",
+    "fetched_at": "2026-12-25T01:05:11.628678+00:00",
     "hash": "207eaa33898c54bd078c9b16d08534dde1b0395b7a1b1a3139629e342f31d940",
     "pdfs": [
       {
@@ -24372,7 +24376,7 @@
     "title": "特別児童扶養手当について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-21T00:10:49.729512+00:00",
+    "fetched_at": "2026-12-25T01:04:05.215181+00:00",
     "hash": "9b315376654536530dabda8ec6aa945a9da9b4d78504ca86a39019196911fdab",
     "pdfs": [
       {
@@ -24412,7 +24416,7 @@
     "title": "障害児福祉手当について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:33:38.878496+00:00",
+    "fetched_at": "2026-12-25T01:04:19.193225+00:00",
     "hash": "accf9e22be730f20f359c684ed27ff13a6fb00c72cf8a3e6fc2851116b61b35d",
     "pdfs": [
       {
@@ -24464,7 +24468,7 @@
     "title": "高知県重度心身障害児療育手当について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:33:51.304740+00:00",
+    "fetched_at": "2026-12-25T01:04:29.013198+00:00",
     "hash": "4f20787cd0784b189c75bd4d0603204b6368b615e2654b6bf2f3140a2209d2b5",
     "pdfs": [],
     "source_id": "kochi_pref",
@@ -24479,7 +24483,7 @@
     "title": "特別障害者手当について",
     "state": "candidate",
     "reason": "制度候補語を検出",
-    "fetched_at": "2026-12-22T02:34:01.039183+00:00",
+    "fetched_at": "2026-12-25T01:04:37.937294+00:00",
     "hash": "704cd7582ab0c3395b43c3c1c6592d4cd6a4af2ad1a2db8218cf81358afb8b44",
     "pdfs": [
       {
@@ -24949,7 +24953,7 @@
     "source_name": "高知県",
     "html_extraction_version": 4,
     "last_error": "HTTP Error 404: Not Found",
-    "failed_at": "2026-12-24T01:08:12.699262+00:00"
+    "failed_at": "2026-12-25T01:03:51.173969+00:00"
   },
   "https://www.pref.kochi.lg.jp/doc/2026080300197/": {
     "discovered_from": "https://www.pref.kochi.lg.jp/soshiki/060301/",
@@ -25127,7 +25131,7 @@
     "title": "プロフェッショナル人材戦略拠点経営支援機関向けセミナー：（公財）高知県産業振興センター",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-24T01:08:07.244518+00:00",
+    "fetched_at": "2026-12-25T01:03:42.999035+00:00",
     "hash": "c4c20667069ee02c25b671f71788960a76083a34d41d95478f17184595fe7eaf",
     "pdfs": [],
     "source_id": "kochi_center",
@@ -25302,7 +25306,7 @@
     "title": "高知県移住支援事業負担金交付要綱の一部改正について",
     "state": "discovery",
     "reason": "発見元または対象外",
-    "fetched_at": "2026-12-21T00:09:49.545568+00:00",
+    "fetched_at": "2026-12-25T01:04:45.748644+00:00",
     "hash": "7ac9599f2b4e9dffad4e728af111069b94511bd14078357e514db987dd846bd8",
     "pdfs": [
       {
