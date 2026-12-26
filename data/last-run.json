@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-25T01:03:19.872159+00:00",
-  "visited": 123,
-  "candidates": 44,
+  "started_at": "2026-12-26T00:52:10.660814+00:00",
+  "visited": 127,
+  "candidates": 47,
   "errors": [
     {
       "source_id": "chusho",
@@ -54,18 +54,8 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source_id": "kochi_city",
-      "url": "https://www.city.kochi.kochi.jp/soshiki/186/taiyoukoukouhukettei.html",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "source_id": "kochi_pref",
       "url": "https://www.pref.kochi.lg.jp/soshiki/162201/2014051900187.html",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source_id": "kochi_city",
-      "url": "https://www.city.kochi.kochi.jp/soshiki/186/r7tikudentikouhukettei.html",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -77,21 +67,9 @@
       "source_id": "kochi_city",
       "url": "https://www.city.kochi.kochi.jp/soshiki/36/koutisiseikatueiseikankeieigyousyabukkakoutoukyuutaisakukyuuhukinet.html",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source_id": "kochi_city",
-      "url": "https://www.city.kochi.kochi.jp/soshiki/186/r7koukouritsu.html",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source_id": "kochi_pref",
-      "url": "https://www.pref.kochi.lg.jp/doc/2019061100114/",
-      "error": "HTTP Error 404: Not Found"
     }
   ],
-  "changed": [
-    "52c3038c4053e48d"
-  ],
+  "changed": [],
   "new": [],
   "scope": "高知市・高知県・中小企業庁・高知県産業振興センター・高知商工会議所の登録した巡回元。全件収集は確認中。",
   "sources": {
@@ -99,9 +77,9 @@
       "name": "高知市",
       "level": "市",
       "attempted": 60,
-      "visited": 51,
-      "candidates": 13,
-      "started_at": "2026-12-25T01:03:19.876046+00:00",
+      "visited": 54,
+      "candidates": 16,
+      "started_at": "2026-12-26T00:52:10.665542+00:00",
       "lane_counts": {
         "new_candidate": 1,
         "discovery": 39,
@@ -114,9 +92,9 @@
       "name": "高知県",
       "level": "県",
       "attempted": 60,
-      "visited": 54,
+      "visited": 55,
       "candidates": 18,
-      "started_at": "2026-12-25T01:03:20.731456+00:00",
+      "started_at": "2026-12-26T00:52:11.392799+00:00",
       "lane_counts": {
         "new_candidate": 3,
         "discovery": 37,
@@ -131,7 +109,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-25T01:03:21.684943+00:00",
+      "started_at": "2026-12-26T00:52:12.107812+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -146,7 +124,7 @@
       "attempted": 18,
       "visited": 18,
       "candidates": 13,
-      "started_at": "2026-12-25T01:03:21.840619+00:00",
+      "started_at": "2026-12-26T00:52:12.295971+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 5,
@@ -161,7 +139,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-25T01:03:22.447266+00:00",
+      "started_at": "2026-12-26T00:52:12.925012+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -171,8 +149,8 @@
       "error": "<urlopen error timed out>"
     }
   },
-  "finished_at": "2026-12-25T01:05:24.696456+00:00",
+  "finished_at": "2026-12-26T00:54:04.632249+00:00",
   "attempted": 138,
   "total_records": 462,
-  "remaining_queue": 317
+  "remaining_queue": 290
 }

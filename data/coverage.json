@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T01:05:24.725310+00:00",
+  "generated_at": "2026-12-26T00:54:04.665870+00:00",
   "unresolved_count": 31,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2026-12-25T01:03:50.189487+00:00",
+      "fetched_at": "2026-12-26T00:52:38.811677+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -22,7 +22,7 @@
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2026-12-25T01:04:01.456151+00:00",
+      "fetched_at": "2026-12-26T00:52:48.441276+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -188,7 +188,7 @@
     },
     {
       "url": "https://www.pref.kochi.lg.jp/doc/2025040100211/",
-      "title": "高知県中山間地域商業等機能維持支援事業費補助金交付要綱について",
+      "title": "中山間地域商業等機能維持支援事業費補助金",
       "discovered_from": "https://www.pref.kochi.lg.jp/soshiki/150401/",
       "fetched_at": "2026-12-23T01:01:02.688422+00:00",
       "state": "fetched_not_listed",
@@ -196,7 +196,7 @@
     },
     {
       "url": "https://www.pref.kochi.lg.jp/doc/2022022200327/",
-      "title": "商店街等振興計画推進事業費補助金について",
+      "title": "商店街等振興計画推進事業費補助金",
       "discovered_from": "https://www.pref.kochi.lg.jp/soshiki/150401/",
       "fetched_at": "2026-12-23T01:01:04.759373+00:00",
       "state": "fetched_not_listed",
@@ -246,7 +246,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2026030500356/",
       "title": "中山間地域商業等機能維持支援事業費補助金",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026110200190/",
-      "fetched_at": "2026-12-22T02:33:41.437946+00:00",
+      "fetched_at": "2026-12-26T00:53:09.048991+00:00",
       "state": "fetched_not_listed",
       "error": null
     }
