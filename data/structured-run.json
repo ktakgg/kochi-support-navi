@@ -1,26 +1,24 @@
 {
-  "started_at": "2026-12-28T00:31:54.787426+00:00",
+  "started_at": "2026-12-29T03:26:37.683908+00:00",
   "sources": {
     "jgrants": {
-      "state": "ready",
+      "state": "unavailable",
       "transport": "api",
-      "visited": 34,
-      "items": 30,
+      "visited": 0,
+      "items": 0,
       "errors": [],
-      "checked_at": "2026-12-28T00:31:54.789215+00:00",
-      "listed_relevant": 1945,
-      "pending_details": 0,
-      "published_items": 199
+      "checked_at": "2026-12-29T03:26:37.686670+00:00",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     "jnet21": {
       "state": "ready",
       "transport": "rss",
       "visited": 1,
-      "items": 0,
-      "checked_at": "2026-12-28T00:33:17.804504+00:00",
-      "feed_items": 35,
+      "items": 1,
+      "checked_at": "2026-12-29T03:26:38.244037+00:00",
+      "feed_items": 31,
       "note": "RSSは新着のみ。対象地域が全国・四国地方・高知県の補助金等を抽出。"
     }
   },
-  "finished_at": "2026-12-28T00:33:18.812433+00:00"
+  "finished_at": "2026-12-29T03:26:39.138413+00:00"
 }
