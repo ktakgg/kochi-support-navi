@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-29T03:26:39.372094+00:00",
+  "started_at": "2026-12-30T01:45:19.881954+00:00",
   "visited": 124,
   "candidates": 45,
   "errors": [
@@ -94,7 +94,7 @@
       "attempted": 60,
       "visited": 51,
       "candidates": 14,
-      "started_at": "2026-12-29T03:26:39.378151+00:00",
+      "started_at": "2026-12-30T01:45:19.887395+00:00",
       "lane_counts": {
         "new_candidate": 1,
         "discovery": 39,
@@ -109,7 +109,7 @@
       "attempted": 60,
       "visited": 55,
       "candidates": 18,
-      "started_at": "2026-12-29T03:26:40.027644+00:00",
+      "started_at": "2026-12-30T01:45:20.645965+00:00",
       "lane_counts": {
         "new_candidate": 3,
         "discovery": 37,
@@ -124,7 +124,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-29T03:26:40.778181+00:00",
+      "started_at": "2026-12-30T01:45:21.315579+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -139,7 +139,7 @@
       "attempted": 18,
       "visited": 18,
       "candidates": 13,
-      "started_at": "2026-12-29T03:26:40.903737+00:00",
+      "started_at": "2026-12-30T01:45:21.438482+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 5,
@@ -154,7 +154,7 @@
       "attempted": 0,
       "visited": 0,
       "candidates": 0,
-      "started_at": "2026-12-29T03:26:41.357282+00:00",
+      "started_at": "2026-12-30T01:45:22.141263+00:00",
       "lane_counts": {
         "new_candidate": 0,
         "discovery": 0,
@@ -164,8 +164,8 @@
       "error": "<urlopen error timed out>"
     }
   },
-  "finished_at": "2026-12-29T03:28:33.247308+00:00",
+  "finished_at": "2026-12-30T01:47:29.096571+00:00",
   "attempted": 138,
   "total_records": 463,
-  "remaining_queue": 376
+  "remaining_queue": 364
 }

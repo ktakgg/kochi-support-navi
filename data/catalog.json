@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:28:33.247308+00:00",
+  "generated_at": "2026-12-30T01:47:29.096571+00:00",
   "scope": "高知市・高知県・中小企業庁・高知県産業振興センター・高知商工会議所の登録した巡回元。全件収集は確認中。",
   "records": [
     {
@@ -14,7 +14,7 @@
         "省エネ・環境"
       ],
       "source_updated_at": "更新日：2026年10月21日更新",
-      "fetched_at": "2026-12-19T23:45:03.918046+00:00",
+      "fetched_at": "2026-12-30T01:47:13.484236+00:00",
       "hash": "1935a17bf6a73462347fd48c58724335f5ae5f2a81b14cbdba734d86f630cc2a",
       "pdfs": [],
       "review_state": "pending",
@@ -33,7 +33,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "1935a17bf6a73462347fd48c58724335f5ae5f2a81b14cbdba734d86f630cc2a",
-        "fetched_at": "2026-12-19T23:45:03.918046+00:00",
+        "fetched_at": "2026-12-30T01:47:13.484236+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -58,7 +58,7 @@
         "住まい"
       ],
       "source_updated_at": "更新日：2026年7月30日更新",
-      "fetched_at": "2026-12-19T23:45:13.163469+00:00",
+      "fetched_at": "2026-12-30T01:47:23.546869+00:00",
       "hash": "acd688df4b0715b95da906436df5d0d63d5ab4e7086a131d766c94c4ffbea057",
       "pdfs": [
         {
@@ -154,7 +154,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "acd688df4b0715b95da906436df5d0d63d5ab4e7086a131d766c94c4ffbea057",
-        "fetched_at": "2026-12-19T23:45:13.163469+00:00",
+        "fetched_at": "2026-12-30T01:47:23.546869+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -1901,7 +1901,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年7月28日",
-      "fetched_at": "2026-12-29T03:27:08.545257+00:00",
+      "fetched_at": "2026-12-30T01:45:54.847110+00:00",
       "hash": "56386cc60aca31d145d0573ea43a3870057ecb8c8180d8bfe1880cca5137b2ef",
       "pdfs": [
         {
@@ -1933,7 +1933,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "56386cc60aca31d145d0573ea43a3870057ecb8c8180d8bfe1880cca5137b2ef",
-        "fetched_at": "2026-12-29T03:27:08.545257+00:00",
+        "fetched_at": "2026-12-30T01:45:54.847110+00:00",
         "sections": [
           {
             "heading": "申請の流れ",
@@ -2065,7 +2065,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:10.340889+00:00",
+      "fetched_at": "2026-12-30T01:45:57.005502+00:00",
       "hash": "f39a480338e8e6daafea1af16573bbb2cd185f5449fa8425e61475380559b8dc",
       "pdfs": [
         {
@@ -2109,7 +2109,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "f39a480338e8e6daafea1af16573bbb2cd185f5449fa8425e61475380559b8dc",
-        "fetched_at": "2026-12-29T03:27:10.340889+00:00",
+        "fetched_at": "2026-12-30T01:45:57.005502+00:00",
         "sections": [
           {
             "heading": "補助制度概要",
@@ -2151,7 +2151,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:15.913946+00:00",
+      "fetched_at": "2026-12-30T01:46:04.026655+00:00",
       "hash": "9aecacdcdbb719a18b4bed8f89ef4aff477d6c58b93c9b2e9bc022b02ac504ba",
       "pdfs": [
         {
@@ -2195,7 +2195,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "9aecacdcdbb719a18b4bed8f89ef4aff477d6c58b93c9b2e9bc022b02ac504ba",
-        "fetched_at": "2026-12-29T03:27:15.913946+00:00",
+        "fetched_at": "2026-12-30T01:46:04.026655+00:00",
         "sections": [
           {
             "heading": "県内に本社又は主たる事業所を有する中小企業及び中堅企業（個人事業主含む）で 以下のいずれかに該当する者 ○新型コロナウイルス感染症の影響によって 売上高が10％以上又は営業利益額が15%以上減少 （令和2年4月以降の連続する6ヶ月のうち、任意の3ヶ月とコロナ以前の同3ヶ月を比較） ○原油価格・物価高騰等の影響によって 売上高が5％以上又は営業利益額が7.5%以上減少 （令和4年1月以降の連続する6ヶ月のうち、任意の3ヶ月と原油高等等以前の同3ヶ月を比較）",
@@ -2272,7 +2272,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:19.525834+00:00",
+      "fetched_at": "2026-12-30T01:46:09.095686+00:00",
       "hash": "371f220bdf2e571f04b4c8cf2f7ce994cd52b1cc160303b3ade392825f32dc9f",
       "pdfs": [
         {
@@ -2308,7 +2308,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "371f220bdf2e571f04b4c8cf2f7ce994cd52b1cc160303b3ade392825f32dc9f",
-        "fetched_at": "2026-12-29T03:27:19.525834+00:00",
+        "fetched_at": "2026-12-30T01:46:09.095686+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -2370,7 +2370,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:23.236315+00:00",
+      "fetched_at": "2026-12-30T01:46:15.949803+00:00",
       "hash": "3d22aad8caf17a3795645220f635f2229206e66384011bab9ff20a5527f60d1f",
       "pdfs": [
         {
@@ -2406,7 +2406,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "3d22aad8caf17a3795645220f635f2229206e66384011bab9ff20a5527f60d1f",
-        "fetched_at": "2026-12-29T03:27:23.236315+00:00",
+        "fetched_at": "2026-12-30T01:46:15.949803+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -12992,7 +12992,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2025年10月14日",
-      "fetched_at": "2026-12-27T00:22:22.075400+00:00",
+      "fetched_at": "2026-12-30T01:47:19.846610+00:00",
       "hash": "d2ea143a5221fdf170d99db81d9a2fff2404630d6607e2ad18b0dd24222db4ea",
       "pdfs": [
         {
@@ -13016,7 +13016,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "d2ea143a5221fdf170d99db81d9a2fff2404630d6607e2ad18b0dd24222db4ea",
-        "fetched_at": "2026-12-27T00:22:22.075400+00:00",
+        "fetched_at": "2026-12-30T01:47:19.846610+00:00",
         "sections": [
           {
             "heading": "高知県放置自動車適正処理推進事業費補助金交付要綱について",
@@ -13041,7 +13041,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:01.411705+00:00",
+      "fetched_at": "2026-12-30T01:45:45.039943+00:00",
       "hash": "40295bc8e611da339a2a5e9f3b0e64fe011700916e4b1784fa3ad79215ae632a",
       "pdfs": [
         {
@@ -13077,7 +13077,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "40295bc8e611da339a2a5e9f3b0e64fe011700916e4b1784fa3ad79215ae632a",
-        "fetched_at": "2026-12-29T03:27:01.411705+00:00",
+        "fetched_at": "2026-12-30T01:45:45.039943+00:00",
         "sections": [
           {
             "heading": "募集期間",
@@ -13122,7 +13122,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:06.489538+00:00",
+      "fetched_at": "2026-12-30T01:45:51.446544+00:00",
       "hash": "f7a91eb15ad809229c3b2697ff53a67ca77eb710c70807c6874240e6078ca9df",
       "pdfs": [
         {
@@ -13158,7 +13158,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "f7a91eb15ad809229c3b2697ff53a67ca77eb710c70807c6874240e6078ca9df",
-        "fetched_at": "2026-12-29T03:27:06.489538+00:00",
+        "fetched_at": "2026-12-30T01:45:51.446544+00:00",
         "sections": [
           {
             "heading": "補助制度概要",
@@ -13327,7 +13327,7 @@
         "住まい"
       ],
       "source_updated_at": "更新日：2026年3月16日更新",
-      "fetched_at": "2026-12-19T23:44:29.202073+00:00",
+      "fetched_at": "2026-12-30T01:46:40.434594+00:00",
       "hash": "a90ffee451e33a1c4c8c757e63bf721e7c7fd88ffc8e99d8193ca7f092938408",
       "pdfs": [
         {
@@ -13367,7 +13367,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "a90ffee451e33a1c4c8c757e63bf721e7c7fd88ffc8e99d8193ca7f092938408",
-        "fetched_at": "2026-12-19T23:44:29.202073+00:00",
+        "fetched_at": "2026-12-30T01:46:40.434594+00:00",
         "sections": [
           {
             "heading": "制度概要",
@@ -13449,7 +13449,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:12.175135+00:00",
+      "fetched_at": "2026-12-30T01:45:58.992327+00:00",
       "hash": "72cf5bd3ad5a6b1406185378c40ac9324cf9d6060156e562f104026cb1098de1",
       "pdfs": [
         {
@@ -13513,7 +13513,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "72cf5bd3ad5a6b1406185378c40ac9324cf9d6060156e562f104026cb1098de1",
-        "fetched_at": "2026-12-29T03:27:12.175135+00:00",
+        "fetched_at": "2026-12-30T01:45:58.992327+00:00",
         "sections": [
           {
             "heading": "電力・ガス・食料品等の価格高騰によって実質的な賃金が減少している中、給与等の増額を行う県内中小企業者等のデジタル技術への投資を通じた生産性を向上させる取り組みを支援します。",
@@ -13617,7 +13617,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:17.759499+00:00",
+      "fetched_at": "2026-12-30T01:46:06.068330+00:00",
       "hash": "10c2039b21e6e06ca6d885c5c621850c0b31f3cb33dd373629ce77c6cb545dd3",
       "pdfs": [
         {
@@ -13669,7 +13669,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "10c2039b21e6e06ca6d885c5c621850c0b31f3cb33dd373629ce77c6cb545dd3",
-        "fetched_at": "2026-12-29T03:27:17.759499+00:00",
+        "fetched_at": "2026-12-30T01:46:06.068330+00:00",
         "sections": [
           {
             "heading": "２．補助対象者について",
@@ -13894,7 +13894,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:21.334941+00:00",
+      "fetched_at": "2026-12-30T01:46:13.596415+00:00",
       "hash": "2264fcabf96107538e5d89b3b550ab3d1e0551c8fed5c171737eacf6e1f45785",
       "pdfs": [
         {
@@ -13946,7 +13946,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "2264fcabf96107538e5d89b3b550ab3d1e0551c8fed5c171737eacf6e1f45785",
-        "fetched_at": "2026-12-29T03:27:21.334941+00:00",
+        "fetched_at": "2026-12-30T01:46:13.596415+00:00",
         "sections": [
           {
             "heading": "本補助金には、「再構築枠」と「一般枠」の２つの補助メニューがあります。同一事業者が同時に両方の枠に申請することはできませんので、いずれか１つに申請してください。",
@@ -14078,7 +14078,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:25.108025+00:00",
+      "fetched_at": "2026-12-30T01:46:18.610029+00:00",
       "hash": "62254db4803d9d51c483282fc1e7b547d2776e701d0bc402500eb23af2ed863b",
       "pdfs": [],
       "review_state": "pending",
@@ -14097,7 +14097,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "62254db4803d9d51c483282fc1e7b547d2776e701d0bc402500eb23af2ed863b",
-        "fetched_at": "2026-12-29T03:27:25.108025+00:00",
+        "fetched_at": "2026-12-30T01:46:18.610029+00:00",
         "sections": [
           {
             "heading": "製造業を対象に、中小企業者等が行う「生産性の向上や業務の効率化をめざした設備投資」を支援します",
@@ -14211,7 +14211,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:26.606761+00:00",
+      "fetched_at": "2026-12-30T01:46:20.674998+00:00",
       "hash": "84018d85f5fa325aefb5323b6ec91bf11dcc74f0b1166fa3b6e6f6d5f9f01a38",
       "pdfs": [
         {
@@ -14243,7 +14243,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "84018d85f5fa325aefb5323b6ec91bf11dcc74f0b1166fa3b6e6f6d5f9f01a38",
-        "fetched_at": "2026-12-29T03:27:26.606761+00:00",
+        "fetched_at": "2026-12-30T01:46:20.674998+00:00",
         "sections": [
           {
             "heading": "補助対象者",
@@ -14290,7 +14290,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-29T03:27:28.503130+00:00",
+      "fetched_at": "2026-12-30T01:46:22.493089+00:00",
       "hash": "c4c4239f1f648fcf9860a449f119be63a8d24454d51aa8290a105ad81cd2149e",
       "pdfs": [
         {
@@ -14322,7 +14322,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c4c4239f1f648fcf9860a449f119be63a8d24454d51aa8290a105ad81cd2149e",
-        "fetched_at": "2026-12-29T03:27:28.503130+00:00",
+        "fetched_at": "2026-12-30T01:46:22.493089+00:00",
         "sections": [
           {
             "heading": "補助対象者",
@@ -14747,7 +14747,7 @@
         "地域・防災"
       ],
       "source_updated_at": null,
-      "fetched_at": "2026-12-27T00:21:23.822195+00:00",
+      "fetched_at": "2026-12-30T01:46:21.745068+00:00",
       "hash": "e1f774e1920776f5ac83aa5533e1c103271bc52c0cb64ecc6f4973e0c2133433",
       "pdfs": [
         {
@@ -14783,7 +14783,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "e1f774e1920776f5ac83aa5533e1c103271bc52c0cb64ecc6f4973e0c2133433",
-        "fetched_at": "2026-12-27T00:21:23.822195+00:00",
+        "fetched_at": "2026-12-30T01:46:21.745068+00:00",
         "sections": []
       },
       "keywords": [
@@ -14803,7 +14803,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年10月29日",
-      "fetched_at": "2026-12-27T00:21:40.594250+00:00",
+      "fetched_at": "2026-12-30T01:46:36.427339+00:00",
       "hash": "3a066ab4f4b019549f6f43ecc11d4461eee0be051b563dd48a8a01906d684722",
       "pdfs": [
         {
@@ -14835,7 +14835,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "3a066ab4f4b019549f6f43ecc11d4461eee0be051b563dd48a8a01906d684722",
-        "fetched_at": "2026-12-27T00:21:40.594250+00:00",
+        "fetched_at": "2026-12-30T01:46:36.427339+00:00",
         "sections": [
           {
             "heading": "１　補助対象経費及び補助率等",
@@ -14864,7 +14864,7 @@
         "省エネ・環境"
       ],
       "source_updated_at": "更新日：2026年04月21日",
-      "fetched_at": "2026-12-27T00:21:59.090964+00:00",
+      "fetched_at": "2026-12-30T01:46:55.259028+00:00",
       "hash": "d134ec394ac07ea7aabb57c12ba7bc4e12b270a27e9f84242b35b8afe0c901d7",
       "pdfs": [
         {
@@ -14896,7 +14896,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "d134ec394ac07ea7aabb57c12ba7bc4e12b270a27e9f84242b35b8afe0c901d7",
-        "fetched_at": "2026-12-27T00:21:59.090964+00:00",
+        "fetched_at": "2026-12-30T01:46:55.259028+00:00",
         "sections": [
           {
             "heading": "4 規則等の概要",
@@ -15496,7 +15496,7 @@
         "子育て・教育"
       ],
       "source_updated_at": "更新日：2026年05月14日",
-      "fetched_at": "2026-12-27T00:22:13.186629+00:00",
+      "fetched_at": "2026-12-30T01:47:09.599145+00:00",
       "hash": "83a30cac0022e2a405d3400cb58a59bbcf9f85d738f9988a8c2b054eeb3b8a40",
       "pdfs": [
         {
@@ -15528,7 +15528,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "83a30cac0022e2a405d3400cb58a59bbcf9f85d738f9988a8c2b054eeb3b8a40",
-        "fetched_at": "2026-12-27T00:22:13.186629+00:00",
+        "fetched_at": "2026-12-30T01:47:09.599145+00:00",
         "sections": [
           {
             "heading": "１．事業概要",
@@ -16047,7 +16047,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年10月23日",
-      "fetched_at": "2026-12-26T00:54:00.174941+00:00",
+      "fetched_at": "2026-12-30T01:45:58.029546+00:00",
       "hash": "c57ab39f96e8fbd4779161112ab54f0870ecfd827a51e11e7c8c3aa0bdd9b571",
       "pdfs": [
         {
@@ -16127,7 +16127,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c57ab39f96e8fbd4779161112ab54f0870ecfd827a51e11e7c8c3aa0bdd9b571",
-        "fetched_at": "2026-12-26T00:54:00.174941+00:00",
+        "fetched_at": "2026-12-30T01:45:58.029546+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -16210,7 +16210,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年03月30日",
-      "fetched_at": "2026-12-27T00:21:49.847480+00:00",
+      "fetched_at": "2026-12-30T01:46:45.805347+00:00",
       "hash": "ace75057f73cb2a6e12910f96d5dedb61ca20ef1ea975df1b7033302db5a73de",
       "pdfs": [
         {
@@ -16234,7 +16234,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "ace75057f73cb2a6e12910f96d5dedb61ca20ef1ea975df1b7033302db5a73de",
-        "fetched_at": "2026-12-27T00:21:49.847480+00:00",
+        "fetched_at": "2026-12-30T01:46:45.805347+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -16277,7 +16277,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年07月06日",
-      "fetched_at": "2026-12-27T00:22:03.566976+00:00",
+      "fetched_at": "2026-12-30T01:46:59.778346+00:00",
       "hash": "c6d4f335b50f7521d4c4d0a15482da737e81abc55fbcb18c4086922e8f6a314a",
       "pdfs": [
         {
@@ -16301,7 +16301,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c6d4f335b50f7521d4c4d0a15482da737e81abc55fbcb18c4086922e8f6a314a",
-        "fetched_at": "2026-12-27T00:22:03.566976+00:00",
+        "fetched_at": "2026-12-30T01:46:59.778346+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -16324,7 +16324,7 @@
         "その他"
       ],
       "source_updated_at": "公開日 2026年04月06日",
-      "fetched_at": "2026-12-27T00:22:17.695482+00:00",
+      "fetched_at": "2026-12-30T01:47:14.736995+00:00",
       "hash": "499abbaa3b121bd81ff834195cf71e67d024e4d970c8b110089b636c789538b0",
       "pdfs": [
         {
@@ -16360,7 +16360,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "499abbaa3b121bd81ff834195cf71e67d024e4d970c8b110089b636c789538b0",
-        "fetched_at": "2026-12-27T00:22:17.695482+00:00",
+        "fetched_at": "2026-12-30T01:47:14.736995+00:00",
         "sections": [
           {
             "heading": "7 規則等の概要",
@@ -16383,7 +16383,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年06月25日",
-      "fetched_at": "2026-12-27T00:22:26.569395+00:00",
+      "fetched_at": "2026-12-30T01:47:24.685821+00:00",
       "hash": "7d50771f5b73c582e536a85250ce5df67741f67f50e60006ebbf0a5f9588f9c1",
       "pdfs": [
         {
@@ -16427,7 +16427,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "7d50771f5b73c582e536a85250ce5df67741f67f50e60006ebbf0a5f9588f9c1",
-        "fetched_at": "2026-12-27T00:22:26.569395+00:00",
+        "fetched_at": "2026-12-30T01:47:24.685821+00:00",
         "sections": []
       },
       "keywords": [],
@@ -16788,7 +16788,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2022年9月30日更新",
-      "fetched_at": "2026-12-19T23:44:54.387749+00:00",
+      "fetched_at": "2026-12-30T01:47:03.654166+00:00",
       "hash": "b309ac947f41d4e8aff77e3c68ebc5df184ac5b474149f9929b10029db59ee24",
       "pdfs": [
         {
@@ -16812,7 +16812,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "b309ac947f41d4e8aff77e3c68ebc5df184ac5b474149f9929b10029db59ee24",
-        "fetched_at": "2026-12-19T23:44:54.387749+00:00",
+        "fetched_at": "2026-12-30T01:47:03.654166+00:00",
         "sections": []
       },
       "keywords": [
@@ -17011,7 +17011,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2022年4月1日更新",
-      "fetched_at": "2026-12-19T23:44:59.047294+00:00",
+      "fetched_at": "2026-12-30T01:47:08.163020+00:00",
       "hash": "010122c828d6c2268f79dd4d1d37a94b415478bca741cfdc790af0632266dffa",
       "pdfs": [
         {
@@ -17035,7 +17035,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "010122c828d6c2268f79dd4d1d37a94b415478bca741cfdc790af0632266dffa",
-        "fetched_at": "2026-12-19T23:44:59.047294+00:00",
+        "fetched_at": "2026-12-30T01:47:08.163020+00:00",
         "sections": []
       },
       "keywords": [
@@ -17054,7 +17054,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2021年10月12日更新",
-      "fetched_at": "2026-12-19T23:45:08.355531+00:00",
+      "fetched_at": "2026-12-30T01:47:18.867349+00:00",
       "hash": "70424c02f70ea2c9efc5f33a91e589b04327a37172bd112bfbb1f09ada5c9b3c",
       "pdfs": [
         {
@@ -17078,7 +17078,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "70424c02f70ea2c9efc5f33a91e589b04327a37172bd112bfbb1f09ada5c9b3c",
-        "fetched_at": "2026-12-19T23:45:08.355531+00:00",
+        "fetched_at": "2026-12-30T01:47:18.867349+00:00",
         "sections": []
       },
       "keywords": [
@@ -17097,7 +17097,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2021年4月1日更新",
-      "fetched_at": "2026-12-19T23:45:17.217558+00:00",
+      "fetched_at": "2026-12-30T01:47:28.202326+00:00",
       "hash": "d03484aa0a63437781ddfb6f1c67b8b14c9fc103c1512031cd166ab94c302413",
       "pdfs": [
         {
@@ -17121,7 +17121,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "d03484aa0a63437781ddfb6f1c67b8b14c9fc103c1512031cd166ab94c302413",
-        "fetched_at": "2026-12-19T23:45:17.217558+00:00",
+        "fetched_at": "2026-12-30T01:47:28.202326+00:00",
         "sections": []
       },
       "keywords": [
@@ -20076,7 +20076,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年1月22日更新",
-      "fetched_at": "2026-12-19T00:07:48.756051+00:00",
+      "fetched_at": "2026-12-30T01:46:31.105524+00:00",
       "hash": "d1ead2c25e7cf26f7fbe90fc1da180f792fb676ad4b29fe8cd53049d96cd38a5",
       "pdfs": [],
       "review_state": "pending",
@@ -20095,7 +20095,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "d1ead2c25e7cf26f7fbe90fc1da180f792fb676ad4b29fe8cd53049d96cd38a5",
-        "fetched_at": "2026-12-19T00:07:48.756051+00:00",
+        "fetched_at": "2026-12-30T01:46:31.105524+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -20118,7 +20118,7 @@
         "その他"
       ],
       "source_updated_at": "更新日：2026年1月22日更新",
-      "fetched_at": "2026-12-19T23:44:40.542421+00:00",
+      "fetched_at": "2026-12-30T01:46:49.675562+00:00",
       "hash": "52301887232954906566b2bc01807b39dba117566be2666d1749a6b649e339af",
       "pdfs": [
         {
@@ -20146,7 +20146,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "52301887232954906566b2bc01807b39dba117566be2666d1749a6b649e339af",
-        "fetched_at": "2026-12-19T23:44:40.542421+00:00",
+        "fetched_at": "2026-12-30T01:46:49.675562+00:00",
         "sections": [
           {
             "heading": "下水道接続工事の補助制度 / 水洗便所改造資金助成制度 / 1　助成対象となる方の要件",
@@ -20171,7 +20171,7 @@
         "住まい"
       ],
       "source_updated_at": "更新日：2026年1月22日更新",
-      "fetched_at": "2026-12-19T23:44:49.577205+00:00",
+      "fetched_at": "2026-12-30T01:46:58.752874+00:00",
       "hash": "102c94f3fa10e39174ad9ccde953d6db5aea3deeabed6f3dea5dcd8c21462e79",
       "pdfs": [
         {
@@ -20199,7 +20199,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "102c94f3fa10e39174ad9ccde953d6db5aea3deeabed6f3dea5dcd8c21462e79",
-        "fetched_at": "2026-12-19T23:44:49.577205+00:00",
+        "fetched_at": "2026-12-30T01:46:58.752874+00:00",
         "sections": [
           {
             "heading": "1　助成制度の概要",
@@ -20715,7 +20715,7 @@
         "子育て・教育"
       ],
       "source_updated_at": "更新日：2025年11月28日",
-      "fetched_at": "2026-12-27T00:22:31.317370+00:00",
+      "fetched_at": "2026-12-30T01:47:29.004437+00:00",
       "hash": "7e307958640c1368366ba2dafe8ac030d7794f49e91d6c6880429a278ea3161d",
       "pdfs": [
         {
@@ -20763,7 +20763,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "7e307958640c1368366ba2dafe8ac030d7794f49e91d6c6880429a278ea3161d",
-        "fetched_at": "2026-12-27T00:22:31.317370+00:00",
+        "fetched_at": "2026-12-30T01:47:29.004437+00:00",
         "sections": [
           {
             "heading": "制度の概要",
@@ -21811,7 +21811,7 @@
         "地域・防災"
       ],
       "source_updated_at": "更新日：2026年1月23日更新",
-      "fetched_at": "2026-12-19T00:07:44.539532+00:00",
+      "fetched_at": "2026-12-30T01:46:26.372353+00:00",
       "hash": "ae6b29b6d1737e4e2686cf393bebfc7d3fb0771a383989f895b9b5130ec635cf",
       "pdfs": [
         {
@@ -21843,7 +21843,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "ae6b29b6d1737e4e2686cf393bebfc7d3fb0771a383989f895b9b5130ec635cf",
-        "fetched_at": "2026-12-19T00:07:44.539532+00:00",
+        "fetched_at": "2026-12-30T01:46:26.372353+00:00",
         "sections": []
       },
       "keywords": [],
@@ -21860,7 +21860,7 @@
         "地域・防災"
       ],
       "source_updated_at": "更新日：2022年2月1日更新",
-      "fetched_at": "2026-12-19T00:07:53.581249+00:00",
+      "fetched_at": "2026-12-30T01:46:35.482794+00:00",
       "hash": "b65da88bb1989b99429cb95108d9ec1790e4f32b05915c9759f4e28f45fe6030",
       "pdfs": [
         {
@@ -21892,7 +21892,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "b65da88bb1989b99429cb95108d9ec1790e4f32b05915c9759f4e28f45fe6030",
-        "fetched_at": "2026-12-19T00:07:53.581249+00:00",
+        "fetched_at": "2026-12-30T01:46:35.482794+00:00",
         "sections": []
       },
       "keywords": [],
@@ -21909,7 +21909,7 @@
         "地域・防災"
       ],
       "source_updated_at": "更新日：2022年2月1日更新",
-      "fetched_at": "2026-12-19T23:44:35.725510+00:00",
+      "fetched_at": "2026-12-30T01:46:45.228996+00:00",
       "hash": "d4ebfbcaa8a58af34a284ff8fac735c9ae036ada8dff2af8876657cd44c49393",
       "pdfs": [
         {
@@ -21941,7 +21941,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "d4ebfbcaa8a58af34a284ff8fac735c9ae036ada8dff2af8876657cd44c49393",
-        "fetched_at": "2026-12-19T23:44:35.725510+00:00",
+        "fetched_at": "2026-12-30T01:46:45.228996+00:00",
         "sections": []
       },
       "keywords": [],
@@ -21958,7 +21958,7 @@
         "地域・防災"
       ],
       "source_updated_at": "更新日：2022年2月1日更新",
-      "fetched_at": "2026-12-19T23:44:45.104822+00:00",
+      "fetched_at": "2026-12-30T01:46:54.153488+00:00",
       "hash": "37e435e0e3709904a304982662f949bfd02fbefe364746845290789822e17b31",
       "pdfs": [
         {
@@ -21990,7 +21990,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "37e435e0e3709904a304982662f949bfd02fbefe364746845290789822e17b31",
-        "fetched_at": "2026-12-19T23:44:45.104822+00:00",
+        "fetched_at": "2026-12-30T01:46:54.153488+00:00",
         "sections": []
       },
       "keywords": [],
@@ -24392,7 +24392,7 @@
         "地域・防災"
       ],
       "source_updated_at": "公開日 2025年06月20日",
-      "fetched_at": "2026-12-27T00:21:29.740797+00:00",
+      "fetched_at": "2026-12-30T01:46:26.980324+00:00",
       "hash": "50facd1a1d47347c3f30fafe5af4ab1398e5208be02b27f265cb31c39a19bd1a",
       "pdfs": [
         {
@@ -24424,7 +24424,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "50facd1a1d47347c3f30fafe5af4ab1398e5208be02b27f265cb31c39a19bd1a",
-        "fetched_at": "2026-12-27T00:21:29.740797+00:00",
+        "fetched_at": "2026-12-30T01:46:26.980324+00:00",
         "sections": []
       },
       "keywords": [
@@ -24656,7 +24656,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年12月07日",
-      "fetched_at": "2026-12-26T00:54:04.575676+00:00",
+      "fetched_at": "2026-12-30T01:46:05.156679+00:00",
       "hash": "68c661e000701b4a47a02925fb115779b64c48686598e061554e2b92958591f2",
       "pdfs": [],
       "review_state": "pending",
@@ -24675,7 +24675,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "68c661e000701b4a47a02925fb115779b64c48686598e061554e2b92958591f2",
-        "fetched_at": "2026-12-26T00:54:04.575676+00:00",
+        "fetched_at": "2026-12-30T01:46:05.156679+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -24716,7 +24716,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年11月04日",
-      "fetched_at": "2026-12-27T00:21:35.561434+00:00",
+      "fetched_at": "2026-12-30T01:46:31.680760+00:00",
       "hash": "95a3ee9e801aed375a00fde876b904be151efb1923fffb27bbb5e5fb89b2b420",
       "pdfs": [],
       "review_state": "pending",
@@ -24735,7 +24735,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "95a3ee9e801aed375a00fde876b904be151efb1923fffb27bbb5e5fb89b2b420",
-        "fetched_at": "2026-12-27T00:21:35.561434+00:00",
+        "fetched_at": "2026-12-30T01:46:31.680760+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -24814,7 +24814,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2026年11月06日",
-      "fetched_at": "2026-12-27T00:21:45.156481+00:00",
+      "fetched_at": "2026-12-30T01:46:41.379169+00:00",
       "hash": "c9b3eb4668240a0d2261a6c6aafd9c92ab58ae7836bae8ef6a7ecfe2ddbc0eb8",
       "pdfs": [],
       "review_state": "pending",
@@ -24833,7 +24833,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c9b3eb4668240a0d2261a6c6aafd9c92ab58ae7836bae8ef6a7ecfe2ddbc0eb8",
-        "fetched_at": "2026-12-27T00:21:45.156481+00:00",
+        "fetched_at": "2026-12-30T01:46:41.379169+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -24868,7 +24868,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年02月06日",
-      "fetched_at": "2026-12-27T00:21:54.696379+00:00",
+      "fetched_at": "2026-12-30T01:46:50.341711+00:00",
       "hash": "c5007ac7d53391ac3f3be7c2972b42e0b52e6a9e6f40b96ee2e148a403b9456d",
       "pdfs": [],
       "review_state": "pending",
@@ -24887,7 +24887,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "c5007ac7d53391ac3f3be7c2972b42e0b52e6a9e6f40b96ee2e148a403b9456d",
-        "fetched_at": "2026-12-27T00:21:54.696379+00:00",
+        "fetched_at": "2026-12-30T01:46:50.341711+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -24922,7 +24922,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "更新日：2025年12月03日",
-      "fetched_at": "2026-12-27T00:22:08.110150+00:00",
+      "fetched_at": "2026-12-30T01:47:04.331680+00:00",
       "hash": "f5b887717eb0af7186b91622fcc1728ca68003e8b435dd8ff541087f12c3fd6b",
       "pdfs": [
         {
@@ -25006,7 +25006,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "f5b887717eb0af7186b91622fcc1728ca68003e8b435dd8ff541087f12c3fd6b",
-        "fetched_at": "2026-12-27T00:22:08.110150+00:00",
+        "fetched_at": "2026-12-30T01:47:04.331680+00:00",
         "sections": [
           {
             "heading": "令和７ 年度高知県中小企業等融資制度（県制度融資）について",
@@ -26469,7 +26469,7 @@
         "創業・事業支援"
       ],
       "source_updated_at": "公開日 2026年11月04日",
-      "fetched_at": "2026-12-27T00:21:17.856944+00:00",
+      "fetched_at": "2026-12-30T01:46:15.200941+00:00",
       "hash": "dc3158e2378e52cd86877aed91a9f43338841f6920363a27e2e737f4991fbd80",
       "pdfs": [],
       "review_state": "pending",
@@ -26488,7 +26488,7 @@
       "html_extraction": {
         "version": 4,
         "source_hash": "dc3158e2378e52cd86877aed91a9f43338841f6920363a27e2e737f4991fbd80",
-        "fetched_at": "2026-12-27T00:21:17.856944+00:00",
+        "fetched_at": "2026-12-30T01:46:15.200941+00:00",
         "sections": [
           {
             "heading": "4 補助対象事業",
@@ -26839,7 +26839,7 @@
       "hash": "201a5d8e73f9f3c81253a292fa5c6cfb64ff8c6caf60720a3de109320800175d",
       "summary": "【厚生労働省】（全国）産業雇用安定助成金（災害特例人材確保支援コース）の助成対象期間が令和9年12月31日まで1年間延長されました。\n令和8年中に計画届を提出済みの場合で、令和9年中も助成金を活用するためには、原則、令和9年2月28日までに手続きが必要となります。\n【産業雇用安定助成金（災害特例人材確保支援コース）】\n令和6年能登半島地震の影響で事業活動の一時的な縮小を余儀なくされた事業主が、在籍型出向により労働者の雇用を維持する場合に、出向元・出向先の双方の事業主に対して、出向期間中の賃金の一部を助成します。\n\n変更届の提出期間：令和9年2月28日まで\n支給申請書の提出期間：「判定基礎期間」の末日の翌日から2か月以内\n\n申込方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
       "source_updated_at": "2026-12-28T18:30:00+09:00",
-      "fetched_at": "2026-12-29T03:26:39.125788+00:00",
+      "fetched_at": "2026-12-30T01:45:19.639665+00:00",
       "data_kind": "rss",
       "review_state": "pending",
       "checked_at": null,
