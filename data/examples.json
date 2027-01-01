@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:28:45.005291+00:00",
+  "generated_at": "2027-01-01T01:46:33.044896+00:00",
   "scope": "Jグランツ一覧APIのうち高知県・四国・全国以外が対象の制度。チラシ作成時の他地域の参考事例。一覧項目のみで詳細条件は未確認。",
   "records": {
     "jg-a0W2x000007CrSAEA0": {
@@ -8041,51 +8041,6 @@
       ],
       "source_name": "Jグランツ（デジタル庁）",
       "last_listed_at": "2026-12-28T00:32:04.133677+00:00"
-    },
-    "jg-a0WJ200000CDViKMAX": {
-      "id": "ex-a0WJ200000CDViKMAX",
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDViKMAX",
-      "title": "令和７年度　東京都入退院時連携支援事業補助金",
-      "target_area": "東京都",
-      "amount": "上限 2,700,000円",
-      "rounds": [
-        {
-          "start": "2025-11-13T15:00:00.000Z",
-          "end": "2025-12-31T14:59:00.000Z"
-        }
-      ],
-      "source_name": "Jグランツ（デジタル庁）",
-      "last_listed_at": "2026-12-28T00:31:58.613064+00:00"
-    },
-    "jg-a0WJ200000CDU2YMAX": {
-      "id": "ex-a0WJ200000CDU2YMAX",
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDU2YMAX",
-      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和7年度）",
-      "target_area": "福岡県",
-      "amount": "上限 200,000円",
-      "rounds": [
-        {
-          "start": "2025-06-30T23:30:00.000Z",
-          "end": "2025-12-31T08:15:00.000Z"
-        }
-      ],
-      "source_name": "Jグランツ（デジタル庁）",
-      "last_listed_at": "2026-12-28T00:31:58.619231+00:00"
-    },
-    "jg-a0WJ200000CDPJQMA5": {
-      "id": "ex-a0WJ200000CDPJQMA5",
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDPJQMA5",
-      "title": "令和８年度　東京都臨海副都心にぎわい・活力創出事業",
-      "target_area": "東京都",
-      "amount": null,
-      "rounds": [
-        {
-          "start": "2025-04-02T00:00:00.000Z",
-          "end": "2025-12-31T08:00:00.000Z"
-        }
-      ],
-      "source_name": "Jグランツ（デジタル庁）",
-      "last_listed_at": "2026-12-28T00:31:58.615423+00:00"
     }
   }
 }
