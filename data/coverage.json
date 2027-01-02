@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T01:48:24.310211+00:00",
+  "generated_at": "2027-01-02T01:50:40.876460+00:00",
   "unresolved_count": 31,
   "unresolved": [
     {
       "url": "https://www.joho-kochi.or.jp/center/kochi-fund-top.php",
       "title": "令和8年度事業戦略等推進事業費補助金のご案内",
       "discovered_from": "https://www.joho-kochi.or.jp/",
-      "fetched_at": "2027-01-01T01:46:58.876399+00:00",
+      "fetched_at": "2027-01-02T01:49:04.108520+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -22,7 +22,7 @@
       "url": "https://www.joho-kochi.or.jp/digital/hojokin_r4b.php",
       "title": "R4補正デジタル技術活用促進事業費補助金のページこちらから（現在受付終了）",
       "discovered_from": "https://www.joho-kochi.or.jp/digital/hojokin.php",
-      "fetched_at": "2027-01-01T01:47:08.326427+00:00",
+      "fetched_at": "2027-01-02T01:49:14.965317+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -86,7 +86,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2023032900542/",
       "title": "高知県医師養成奨学貸付金",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/Shogakukin/",
-      "fetched_at": "2026-12-30T01:46:58.317095+00:00",
+      "fetched_at": "2027-01-02T01:50:34.123617+00:00",
       "state": "fetched_not_listed",
       "error": null
     },
@@ -246,7 +246,7 @@
       "url": "https://www.pref.kochi.lg.jp/doc/2026030500356/",
       "title": "中山間地域商業等機能維持支援事業費補助金",
       "discovered_from": "https://www.pref.kochi.lg.jp/doc/2026110200190/",
-      "fetched_at": "2026-12-29T03:28:30.281884+00:00",
+      "fetched_at": "2027-01-02T01:49:30.631769+00:00",
       "state": "fetched_not_listed",
       "error": null
     }
